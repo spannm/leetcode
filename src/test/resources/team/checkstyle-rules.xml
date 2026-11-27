@@ -9,10 +9,6 @@
     <property name="fileExtensions" value="java, properties, xml"/>
     <property name="tabWidth" value="4"/>
 
-    <!-- Excludes all 'module-info.java' files -->
-    <module name="BeforeExecutionExclusionFileFilter">
-        <property name="fileNamePattern" value="module\-info\.java$"/>
-    </module>
     <module name="FileTabCharacter"/>
     <module name="LineLength">
         <property name="fileExtensions" value="java"/>
@@ -20,12 +16,6 @@
         <property name="ignorePattern" value="@version|@see|@todo|TODO"/>
     </module>
     <module name="NewlineAtEndOfFile"/>
-    <module name="RegexpSingleline">
-        <property name="format" value="\s+$"/>
-        <property name="minimum" value="0"/>
-        <property name="maximum" value="0"/>
-        <property name="message" value="Line has trailing spaces."/>
-    </module>
     <module name="RegexpMultiline">
         <property name="format" value="(?s:(\r\n|\r).*)"/>
         <property name="message" value="Line has CRLF or CR line ending."/>
@@ -34,43 +24,87 @@
         <property name="format" value="\n{3,}"/>
         <property name="message" value="Do not leave more than one open line."/>
     </module>
-
-    <module name="SuppressWarningsFilter"/>
+    <module name="RegexpMultiline">
+        <property name="format"
+                  value="@(?:Parameterized)?Test(?:\s*\(.*?\))?\s+(?:@[a-zA-Z]+(?:\s*\(.*?\))?\s+)*@DisplayName"/>
+        <property name="message"
+                  value="Annotation order violation: @DisplayName must come BEFORE @Test/@ParameterizedTest"/>
+    </module>
+    <module name="RegexpSingleline">
+        <property name="format" value="\s+$"/>
+        <property name="minimum" value="0"/>
+        <property name="maximum" value="0"/>
+        <property name="message" value="Line has trailing spaces."/>
+    </module>
     <module name="Translation"/>
     <module name="UniqueProperties"/>
+
+    <!-- Excludes all 'module-info.java' files -->
+    <module name="BeforeExecutionExclusionFileFilter">
+        <property name="fileNamePattern" value="module\-info\.java$"/>
+    </module>
+    <module name="SuppressionSingleFilter">
+        <property name="checks" value="JavadocMethod|MissingJavadocMethod|MissingJavadocType"/>
+        <property name="files" value="[\\/]src[\\/]test[\\/]"/>
+    </module>
+    <module name="SuppressWarningsFilter"/>
 
     <module name="TreeWalker">
         <module name="ArrayTypeStyle"/>
         <module name="AvoidNestedBlocks"/>
+        <!-- module name="AvoidStarImport"/ -->
         <module name="CatchParameterName">
-            <property name="format" value="(^_ex[a-zA-Z0-9]*$)|(^_[a-z][a-zA-Z0-9]*Exception$)"/>
+            <property name="format" value="^_?(ex[a-zA-Z0-9]*|[a-z][a-zA-Z0-9]+Exception|ignored)$"/>
         </module>
         <module name="ConstantName"/>
-        <module name="DeclarationOrder"/>
+        <!-- module name="CyclomaticComplexity">
+            <property name="switchBlockAsSingleDecisionPoint" value="true"/>
+        </module -->
+        <!-- module name="DeclarationOrder"/ -->
         <module name="EmptyBlock"/>
         <module name="EmptyForInitializerPad"/>
         <module name="EmptyForIteratorPad"/>
         <module name="EmptyStatement"/>
         <module name="EqualsAvoidNull"/>
         <module name="EqualsHashCode"/>
-        <module name="GenericWhitespace"/>
         <module name="FinalClass"/>
-        <module name="HiddenField"/>
+        <module name="GenericWhitespace"/>
+        <!-- module name="HiddenField"/ -->
         <module name="HideUtilityClassConstructor"/>
         <module name="IllegalImport"/>
         <module name="IllegalInstantiation"/>
         <module name="ImportOrder">
-            <property name="groups" value="/^(?!javaf?x?\.).+/,java,javax"/>
+            <property name="groups" value="/^(?!(?:jakarta|javaf?x?)\.).+/,jakarta,java,javafx,javax"/>
             <property name="ordered" value="true"/>
             <property name="option" value="top"/>
             <property name="separated" value="true"/>
             <property name="separatedStaticGroups" value="true"/>
-            <property name="staticGroups" value="/^(?!javaf?x?\.).+/,java,javax"/>
+            <property name="staticGroups" value="/^(?!(?:jakarta|javaf?x?)\.).+/,jakarta,java,javafx,javax"/>
             <property name="sortStaticImportsAlphabetically" value="true"/>
         </module>
-        <!--module name="InnerAssignment"/-->
-        <!--module name="InnerTypeLast"/-->
+        <module name="Indentation">
+            <property name="basicOffset" value="4"/>
+            <property name="braceAdjustment" value="0"/>
+            <property name="caseIndent" value="4"/>
+            <property name="throwsIndent" value="4"/>
+            <property name="arrayInitIndent" value="4"/>
+            <property name="lineWrappingIndentation" value="4"/>
+        </module>
+        <module name="InnerAssignment"/>
+        <!-- module name="InnerTypeLast"/ -->
         <module name="InterfaceIsType"/>
+        <module name="InvalidJavadocPosition"/>
+        <module name="JavadocBlockTagLocation"/>
+        <module name="JavadocContentLocation"/>
+        <module name="JavadocMethod">
+            <property name="accessModifiers" value="public, protected"/>
+            <property name="allowMissingParamTags" value="false"/>
+            <property name="allowMissingReturnTag" value="false"/>
+            <property name="validateThrows" value="false"/>
+            <!-- annotation elements describe themselves, no @return needed -->
+            <property name="tokens" value="METHOD_DEF, CTOR_DEF, COMPACT_CTOR_DEF"/>
+        </module>
+        <module name="JavadocMissingLeadingAsterisk"/>
         <module name="LeftCurly"/>
         <module name="LocalFinalVariableName">
             <property name="format" value="^[a-z][a-zA-Z0-9]*$"/>
@@ -78,31 +112,48 @@
         <module name="LocalVariableName">
             <property name="format" value="(^[a-z][a-zA-Z0-9]*$)|(^[ijk]$)"/>
         </module>
-        <module name="MemberName"/>
+        <module name="MemberName">
+            <property name="format" value="^[a-z][a-zA-Z0-9]*$"/>
+        </module>
         <module name="MethodLength">
-            <property name="max" value="400"/>
+            <property name="max" value="100"/>
             <property name="countEmpty" value="false"/>
         </module>
         <module name="MethodName"/>
         <module name="MethodParamPad"/>
         <module name="MissingDeprecated"/>
+        <!-- solutions are not a public API, Javadoc is optional -->
+        <!-- module name="MissingJavadocMethod"/ -->
+        <module name="MissingJavadocPackage"/>
+        <!-- module name="MissingJavadocType"/ -->
         <module name="MissingOverride"/>
         <module name="MissingSwitchDefault"/>
         <module name="ModifierOrder"/>
+        <!-- MultipleStringLiterals disabled: extracting constants only to avoid duplicate
+             literals rarely improves readability -->
+        <!-- module name="MultipleStringLiterals">
+            <property name="allowedDuplicates" value="3"/>
+        </module -->
         <module name="MutableException"/>
         <module name="NeedBraces"/>
         <module name="NoClone"/>
         <module name="NoFinalizer"/>
+        <module name="NonEmptyAtclauseDescription"/>
         <module name="NoWhitespaceAfter"/>
         <module name="NoWhitespaceBefore"/>
+        <!-- module name="NPathComplexity"/ -->
         <module name="OneStatementPerLine"/>
         <module name="OneTopLevelClass"/>
         <module name="OperatorWrap"/>
         <module name="OuterTypeFilename"/>
-        <module name="PackageName"/>
-        <!--module name="ParameterAssignment"/-->
+        <!-- module name="OverloadMethodsDeclarationOrder"/ -->
+        <module name="PackageName">
+            <property name="format" value="^[a-z]+(?:\.[a-z0-9]+)*$"/>
+        </module>
+        <!-- reassigning parameters is common and concise in algorithm code -->
+        <!-- module name="ParameterAssignment"/ -->
         <module name="ParameterName">
-            <property name="format" value="^_?[a-zA-Z0-9]*$"/>
+            <property name="format" value="^_?[a-z][a-zA-Z0-9]*$"/>
         </module>
         <module name="ParameterNumber">
             <property name="max" value="10"/>
@@ -110,6 +161,25 @@
         <module name="ParenPad"/>
         <module name="RedundantImport"/>
         <module name="RedundantModifier"/>
+        <module name="RegexpSinglelineJava">
+            <property name="format" value="\s+$"/>
+            <property name="message" value="Line has trailing whitespace."/>
+        </module>
+        <module name="RegexpSinglelineJava">
+            <property name="id" value="asciiPunctuation"/>
+            <property name="format" value="[&#x2013;&#x2014;&#x2018;&#x2019;&#x201C;&#x201D;&#x2026;&#x2192;&#x2212;]"/>
+            <property name="message" value="Use ASCII punctuation instead of typographic dashes, quotes, arrows or ellipses."/>
+        </module>
+        <module name="RegexpSinglelineJava">
+            <property name="format" value="(\(|, )final |^\s{8,}final [\w&lt;&gt;\[\]?]+ \w+ ="/>
+            <property name="ignoreComments" value="true"/>
+            <property name="message" value="No final on parameters or local variables."/>
+        </module>
+        <module name="RegexpSinglelineJava">
+            <property name="format" value="new \w*(Exception|Error)\((?!String\.format)[^;]*(&quot;\s*\+|\+\s*&quot;)"/>
+            <property name="ignoreComments" value="true"/>
+            <property name="message" value="Build exception messages with String.format, not string concatenation."/>
+        </module>
         <module name="RightCurly"/>
         <module name="SimplifyBooleanExpression"/>
         <module name="SimplifyBooleanReturn"/>
@@ -118,24 +188,13 @@
         <module name="SuperClone"/>
         <module name="SuperFinalize"/>
         <module name="SuppressWarningsHolder"/>
-        <module name="SuppressionCommentFilter"/>
-        <!--module name="TodoComment"/-->
-        <module name="TypeName"/>
-        <module name="TypeName">
-            <property name="format" value="^([A-Z][a-zA-Z0-9]+IF|I[A-Z][a-zA-Z0-9]+)$"/>
-            <property name="tokens" value="INTERFACE_DEF"/>
-            <message key="name.invalidPattern" value="Interface name ''{0}'' must match pattern ''{1}''."/>
-        </module>
-        <module name="TypeName">
-            <property name="format" value="^[A-Z][a-zA-Z0-9]+$"/>
-            <property name="tokens" value="CLASS_DEF"/>
-            <message key="name.invalidPattern" value="Class name ''{0}'' must match pattern ''{1}''."/>
-        </module>
+        <!-- module name="TodoComment"/ -->
         <module name="TypecastParenPad"/>
+        <module name="TypeName"/>
         <module name="UnusedImports"/>
         <module name="UpperEll"/>
         <module name="VariableDeclarationUsageDistance">
-            <property name="allowedDistance" value="5"/>
+            <property name="allowedDistance" value="10"/>
         </module>
         <module name="VisibilityModifier"/>
         <module name="WhitespaceAfter"/>
@@ -147,11 +206,7 @@
             <property name="allowEmptyTypes" value="true"/>
         </module>
 
-        <module name="RegexpSinglelineJava">
-            <property name="format" value="\s+$"/>
-            <property name="message" value="Line has trailing whitespace."/>
-        </module>
-
+        <module name="SuppressWithNearbyCommentFilter"/>
     </module>
 
 </module>
