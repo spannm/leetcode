@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0767 extends LeetcodeProblem {
 
-    String reorganizeString(final String _s) {
-        final int len = _s.length();
+    @SuppressWarnings("PMD.UnusedAssignment")
+    String reorganizeString(String _s) {
+        int len = _s.length();
 
         int[] freq = new int[26]; // to Store Frequency of each alphabet
         char[] arr = _s.toCharArray();
@@ -49,7 +50,7 @@ class Problem0767 extends LeetcodeProblem {
 
         }
 
-        final String result = String.valueOf(res);
+        String result = String.valueOf(res);
 
         freq = null;
         arr = null;

@@ -13,12 +13,12 @@ import java.util.Queue;
  */
 class Problem1161 extends LeetcodeProblem {
 
-    static int maxLevelSum(final TreeNode _root) {
+    static int maxLevelSum(TreeNode _root) {
         if (_root == null) {
             return 0;
         }
 
-        final Queue<TreeNode> q = new LinkedList<>();
+        Queue<TreeNode> q = new LinkedList<>();
         q.add(_root);
 
         int lvl = 0;
@@ -28,7 +28,7 @@ class Problem1161 extends LeetcodeProblem {
         while (!q.isEmpty()) {
             lvl++;
             int lvlSum = 0;
-            final int qsize = q.size();
+            int qsize = q.size();
             for (int i = 0; i < qsize; i++) {
                 TreeNode node = q.poll();
                 lvlSum += node.val;

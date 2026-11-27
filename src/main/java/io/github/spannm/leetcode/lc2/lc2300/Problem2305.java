@@ -7,12 +7,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2305 extends LeetcodeProblem {
 
-    int distributeCookies(final int[] _cookies, final int _nbChildren) {
-        final int[] children = new int[_nbChildren];
+    int distributeCookies(int[] _cookies, int _nbChildren) {
+        int[] children = new int[_nbChildren];
         return backTrack(_cookies, 0, children);
     }
 
-    static int backTrack(final int[] _cookies, final int _bag, final int[] _children) {
+    static int backTrack(int[] _cookies, int _bag, int[] _children) {
         int ans = Integer.MAX_VALUE;
         for (int i = 0; i < _children.length; i++) {
             _children[i] += _cookies[_bag];

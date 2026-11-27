@@ -3,7 +3,8 @@ package io.github.spannm.leetcode.lc0.lc0300;
 import io.github.spannm.leetcode.LeetcodeProblem;
 import io.github.spannm.leetcode.dep.NestedInteger;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0385 extends LeetcodeProblem {
 
@@ -11,7 +12,7 @@ class Problem0385 extends LeetcodeProblem {
         if (_s == null || _s.isEmpty()) {
             return new NestedInteger();
         }
-        Stack<NestedInteger> workStack = new Stack<>();
+        Deque<NestedInteger> workStack = new ArrayDeque<>();
         NestedInteger result = null;
         StringBuilder sb = new StringBuilder();
         int i = 0;
@@ -54,7 +55,7 @@ class Problem0385 extends LeetcodeProblem {
                         i++;
                     }
                     int num = Integer.parseInt(sb.toString());
-                    NestedInteger ni = null;
+                    NestedInteger ni;
                     if (!workStack.isEmpty()) {
                         ni = workStack.pop();
                     } else {

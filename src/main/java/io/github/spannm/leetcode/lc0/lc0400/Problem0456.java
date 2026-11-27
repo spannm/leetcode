@@ -10,6 +10,7 @@ import java.util.LinkedList;
  */
 class Problem0456 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     boolean find132pattern(int[] _nums) {
         Deque<Integer> stack = new LinkedList<>();
 

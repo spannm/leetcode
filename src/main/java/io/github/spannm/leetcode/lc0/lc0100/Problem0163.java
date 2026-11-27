@@ -13,7 +13,7 @@ class Problem0163 extends LeetcodeProblem {
     List<String> findMissingRanges(int[] _nums, int _lower, int _upper) {
         List<String> result = new ArrayList<>();
         long low = (long) _lower - 1;
-        long up = 0;
+        long up;
         for (int i = 0; i <= _nums.length; i++) {
             if (i == _nums.length) {
                 up = (long) _upper + 1;

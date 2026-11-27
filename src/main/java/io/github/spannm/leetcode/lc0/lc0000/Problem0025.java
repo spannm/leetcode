@@ -22,7 +22,7 @@ class Problem0025 extends LeetcodeProblem {
         }
 
         ListNode prev = null;
-        ListNode next = null;
+        ListNode next;
         ListNode newHead = null;
         ListNode tail1 = null;
         ListNode tail2 = _head;

@@ -12,8 +12,8 @@ import java.util.stream.LongStream;
  */
 class Problem0018 extends LeetcodeProblem {
 
-    List<List<Integer>> fourSum(int[] _nums, final int _target) {
-        final int len = _nums.length;
+    List<List<Integer>> fourSum(int[] _nums, int _target) {
+        int len = _nums.length;
         if (len <= 4) {
             if (len == 4 && Arrays.stream(_nums).mapToLong(i -> i).sum() == _target) {
                 return List.of(Arrays.stream(_nums).boxed().toList());

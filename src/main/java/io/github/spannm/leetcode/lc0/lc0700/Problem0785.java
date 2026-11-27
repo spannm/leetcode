@@ -12,8 +12,8 @@ import java.util.Deque;
 class Problem0785 extends LeetcodeProblem {
 
     static boolean isBipartite(int[][] _graph) {
-        final int len = _graph.length;
-        final int[] colors = new int[len];
+        int len = _graph.length;
+        int[] colors = new int[len];
         Arrays.fill(colors, -1);
 
         for (int i = 0; i < len; i++) {
@@ -25,10 +25,10 @@ class Problem0785 extends LeetcodeProblem {
         return true;
     }
 
-    static boolean bfs(final int _node, final int[][] _graph, final int[] _colors) {
+    static boolean bfs(int _node, int[][] _graph, int[] _colors) {
         _colors[_node] = 0;
 
-        final Deque<Integer> q = new ArrayDeque<>();
+        Deque<Integer> q = new ArrayDeque<>();
         q.add(_node);
 
         while (!q.isEmpty()) {

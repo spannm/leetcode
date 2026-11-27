@@ -9,16 +9,16 @@ import java.util.stream.IntStream;
  */
 class Problem2448 extends LeetcodeProblem {
 
-    final long minCost(final int[] _nums, final int[] _cost) {
+    final long minCost(int[] _nums, int[] _cost) {
         int l = 0;
         int r = 1000000;
 
         while (l <= r) {
-            final int mid = (l + r) / 2;
-            final long p1 = calcCost(mid - 1, _nums, _cost);
-            final long p2 = calcCost(mid, _nums, _cost);
+            int mid = (l + r) / 2;
+            long p1 = calcCost(mid - 1, _nums, _cost);
+            long p2 = calcCost(mid, _nums, _cost);
             if (p1 >= p2) {
-                final long p3 = calcCost(mid + 1, _nums, _cost);
+                long p3 = calcCost(mid + 1, _nums, _cost);
                 if (p3 >= p2) {
                     return p2;
                 }

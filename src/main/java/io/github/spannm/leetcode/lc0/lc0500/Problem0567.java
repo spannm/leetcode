@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0567 extends LeetcodeProblem {
 
     boolean checkInclusion(String _sub, String _container) {
-        final int subLen = _sub.length();
-        final int clen = _container.length();
+        int subLen = _sub.length();
+        int clen = _container.length();
 
         if (subLen > clen) {
             return false;

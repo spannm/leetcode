@@ -8,9 +8,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1035 extends LeetcodeProblem {
 
     static int maxUncrossedLines(int[] _nums1, int[] _nums2) {
-        final int len1 = _nums1.length;
-        final int len2 = _nums2.length;
-        final int[][] dp = new int[len1 + 1][len2 + 1];
+        int len1 = _nums1.length;
+        int len2 = _nums2.length;
+        int[][] dp = new int[len1 + 1][len2 + 1];
 
         for (int i1 = 0; i1 < len1; i1++) {
             for (int i2 = 0; i2 < len2; i2++) {

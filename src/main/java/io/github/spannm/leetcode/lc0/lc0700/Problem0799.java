@@ -7,7 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0799 extends LeetcodeProblem {
 
-    double champagneTower(final int _poured, final int _queryRow, final int _queryGlass) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    double champagneTower(int _poured, int _queryRow, int _queryGlass) {
         double[][] dp = new double[_queryRow + 2][_queryRow + 2];
         dp[0][0] = _poured;
         for (int row = 0; row <= _queryRow; row++) {

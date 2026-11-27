@@ -14,9 +14,9 @@ class Problem1271 extends LeetcodeProblem {
             if (!set.contains(c)) {
                 return "ERROR";
             } else if (c == '1') {
-                sb.append("I");
+                sb.append('I');
             } else if (c == '0') {
-                sb.append("O");
+                sb.append('O');
             } else {
                 sb.append(Character.toUpperCase(c));
             }

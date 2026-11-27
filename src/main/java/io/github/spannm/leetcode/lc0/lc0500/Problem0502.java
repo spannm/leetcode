@@ -27,7 +27,7 @@ class Problem0502 extends LeetcodeProblem {
         int availCapital = _initialCapital;
 
         for (int projCount = 1; projCount <= _maxProjects; projCount++) {
-            final int finAvailableCapital = availCapital;
+            int finAvailableCapital = availCapital;
             java.util.Optional<Project> mostProfitableDoableProj = cpList.stream()
                 .filter(cp -> finAvailableCapital >= cp.reqCapital).findFirst();
             if (mostProfitableDoableProj.isEmpty()) {

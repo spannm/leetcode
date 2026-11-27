@@ -9,6 +9,7 @@ import java.util.Arrays;
  */
 class Problem0389 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     char findTheDifference(String _s, String _t) {
         char[] s = _s.toCharArray();
         Arrays.sort(s);

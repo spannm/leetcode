@@ -36,7 +36,8 @@ class Problem0887 extends LeetcodeProblem {
                 r = mid - 1;
             }
         }
-        return f[_i][_j] = Math.max(dfs(l - 1, _j - 1), dfs(_i - l, _j)) + 1;
+        f[_i][_j] = Math.max(dfs(l - 1, _j - 1), dfs(_i - l, _j)) + 1;
+        return f[_i][_j];
     }
 
 }

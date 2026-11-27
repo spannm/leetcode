@@ -9,8 +9,8 @@ import java.util.stream.IntStream;
  */
 class Problem0837 extends LeetcodeProblem {
 
-    static double new21Game(final int _n, final int _k, final int _maxPts) {
-        final double[] dp = new double[_n + 1];
+    static double new21Game(int _n, int _k, int _maxPts) {
+        double[] dp = new double[_n + 1];
         dp[0] = 1;
         double sum = _k > 0 ? 1 : 0;
         for (int i = 1; i <= _n; i++) {

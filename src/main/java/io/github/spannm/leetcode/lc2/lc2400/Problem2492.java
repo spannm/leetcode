@@ -11,7 +11,7 @@ class Problem2492 extends LeetcodeProblem {
 
     int minScore(int _n, int[][] _roads) {
 
-        final Map<Integer, Map<Integer, Integer>> graph = new LinkedHashMap<>();
+        Map<Integer, Map<Integer, Integer>> graph = new LinkedHashMap<>();
         for (int[] road : _roads) {
             Integer u = road[0];
             Integer v = road[1];

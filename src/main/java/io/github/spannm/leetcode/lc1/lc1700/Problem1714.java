@@ -10,7 +10,7 @@ class Problem1714 extends LeetcodeProblem {
     int[] solve(int[] nums, int[][] queries) {
         int n = nums.length;
         int m = (int) Math.sqrt(n);
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[][] suf = new int[m + 1][n + 1];
         for (int i = 1; i <= m; i++) {
             for (int j = n - 1; j >= 0; j--) {

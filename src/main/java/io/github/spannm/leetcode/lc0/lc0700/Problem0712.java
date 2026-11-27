@@ -10,13 +10,14 @@ import java.util.stream.IntStream;
  */
 class Problem0712 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minimumDeleteSum(String _s1, String _s2) {
-        final int len1 = _s1.length();
-        final int len2 = _s2.length();
+        int len1 = _s1.length();
+        int len2 = _s2.length();
 
         Integer[][] dp = new Integer[len1][len2];
 
-        final int minSum = calc(_s1, _s2, len1, len2, 0, 0, dp);
+        int minSum = calc(_s1, _s2, len1, len2, 0, 0, dp);
 
         _s1 = null;
         _s2 = null;
@@ -26,10 +27,10 @@ class Problem0712 extends LeetcodeProblem {
         return minSum;
     }
 
-    static int calc(final String _s1, final String _s2,
-        final int _len1, final int _len2,
-        final int _idx1, final int _idx2,
-        final Integer[][] _dp) {
+    static int calc(String _s1, String _s2,
+        int _len1, int _len2,
+        int _idx1, int _idx2,
+        Integer[][] _dp) {
 
         if (_idx1 == _len1) {
             return IntStream.range(_idx2, _len2).map(_s2::charAt).sum();

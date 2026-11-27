@@ -36,10 +36,8 @@ class Problem1152 extends LeetcodeProblem {
             if (sequenceCountMap.get(sequence) > count) {
                 result = sequence;
                 count = sequenceCountMap.get(sequence);
-            } else if (count == sequenceCountMap.get(sequence)) {
-                if (sequence.compareTo(result) < 0) {
-                    result = sequence;
-                }
+            } else if (count == sequenceCountMap.get(sequence) && sequence.compareTo(result) < 0) {
+                result = sequence;
             }
         }
         return List.of(result.split("->"));

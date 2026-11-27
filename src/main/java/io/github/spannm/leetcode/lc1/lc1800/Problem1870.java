@@ -8,7 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1870 extends LeetcodeProblem {
 
-    int minSpeedOnTime(int[] _dist, final double _hour) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int minSpeedOnTime(int[] _dist, double _hour) {
         int l = 0;
         int r = 10000000;
         int minSpeed = -1;
@@ -38,7 +39,7 @@ class Problem1870 extends LeetcodeProblem {
 
         double time = 0.0;
 
-        final int count = _dist.length;
+        int count = _dist.length;
 
         for (int i = 0; i < count; i++) {
             double t = _dist[i] / (double) _speed;

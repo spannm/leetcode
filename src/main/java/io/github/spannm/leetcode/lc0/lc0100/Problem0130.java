@@ -11,13 +11,13 @@ import java.util.Queue;
 class Problem0130 extends LeetcodeProblem {
 
     void solve(char[][] _board) {
-        int nbRows = _board.length;
         int nbCols = _board[0].length;
         if (nbCols == 0) {
             return;
         }
+        int nbRows = _board.length;
 
-        final int[] dirs = new int[] {0, 1, 0, -1, 0};
+        int[] dirs = new int[] {0, 1, 0, -1, 0};
         Queue<int[]> queue = new LinkedList<>();
 
         for (int c = 0; c < nbCols; c++) {

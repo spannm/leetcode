@@ -10,7 +10,7 @@ import java.util.Arrays;
  */
 class Problem0744 extends LeetcodeProblem {
 
-    static char nextGreatestLetter(final char[] _letters, final char _target) {
+    static char nextGreatestLetter(char[] _letters, char _target) {
         char first = _letters[0];
         Arrays.sort(_letters);
         for (char l : _letters) {

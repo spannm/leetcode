@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc2.lc2700;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -13,7 +14,7 @@ class Problem2763 extends LeetcodeProblem {
         int n = nums.length;
         int ans = 0;
         for (int i = 0; i < n; i++) {
-            TreeMap<Integer, Integer> tm = new TreeMap<>();
+            NavigableMap<Integer, Integer> tm = new TreeMap<>();
             int cnt = 0;
             for (int j = i; j < n; j++) {
                 Integer k = tm.ceilingKey(nums[j]);

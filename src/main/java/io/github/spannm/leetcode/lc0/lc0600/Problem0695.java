@@ -10,8 +10,8 @@ class Problem0695 extends LeetcodeProblem {
     int maxAreaOfIsland(int[][] _grid) {
 
         // find islands from top left
-        final int nbRows = _grid.length;
-        final int nbCols = _grid[0].length;
+        int nbRows = _grid.length;
+        int nbCols = _grid[0].length;
 
         boolean[][] seen = new boolean[nbRows][nbCols];
         int maxArea = 0;
@@ -31,7 +31,7 @@ class Problem0695 extends LeetcodeProblem {
         return maxArea;
     }
 
-    int calcIslandSize(int _row, int _col, final int[][] _grid, final int _nbRows, final int _nbCols, boolean[][] _seen) {
+    int calcIslandSize(int _row, int _col, int[][] _grid, int _nbRows, int _nbCols, boolean[][] _seen) {
         if (_row < 0 || _row >= _nbRows) {
             return 0;
         } else if (_col < 0 || _col >= _nbCols) {

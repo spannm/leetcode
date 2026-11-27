@@ -10,6 +10,7 @@ import java.util.Arrays;
  */
 class Problem1647 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minDeletions(String _s) {
         int[] freq = new int[26];
         for (char c : _s.toCharArray()) {

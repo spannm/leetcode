@@ -19,7 +19,7 @@ class Problem2098 extends LeetcodeProblem {
         if (ans % 2 == 0) {
             return ans;
         }
-        final int inf = 1 << 29;
+        int inf = 1 << 29;
         int mx1 = -inf;
         int mx2 = -inf;
         for (int i = 0; i < n - k; i++) {

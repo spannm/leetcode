@@ -31,7 +31,8 @@ class Problem1223 extends LeetcodeProblem {
             }
         }
         ans %= 1000000007;
-        return f[_i][_j][_x] = (int) ans;
+        f[_i][_j][_x] = (int) ans;
+        return f[_i][_j][_x];
     }
 
 }

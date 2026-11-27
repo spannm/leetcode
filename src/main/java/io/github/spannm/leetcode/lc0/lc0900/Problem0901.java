@@ -2,15 +2,16 @@ package io.github.spannm.leetcode.lc0.lc0900;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0901 extends LeetcodeProblem {
 
     static class StockSpanner {
-        private final Stack<int[]> stack;
+        private final Deque<int[]> stack;
 
         StockSpanner() {
-            stack = new Stack<>();
+            stack = new ArrayDeque<>();
         }
 
         int next(int _price) {

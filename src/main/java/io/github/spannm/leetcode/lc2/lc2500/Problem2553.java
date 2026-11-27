@@ -15,7 +15,7 @@ class Problem2553 extends LeetcodeProblem {
                 num = num / 10;
             }
         }
-        final int[] digits = new int[n];
+        int[] digits = new int[n];
         for (int i = _nums.length - 1; i >= 0; i--) {
             int currentNum = _nums[i];
             while (currentNum > 0) {

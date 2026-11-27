@@ -9,8 +9,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2140 extends LeetcodeProblem {
 
     long mostPoints(int[][] _questions) {
-        final int len = _questions.length;
-        final long[] pointsAt = new long[len + 1];
+        int len = _questions.length;
+        long[] pointsAt = new long[len + 1];
 
         for (int qd = len - 1; qd >= 0; qd--) {
             int fut = _questions[qd][1] + qd + 1;

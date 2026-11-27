@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1955 extends LeetcodeProblem {
 
     int countSpecialSubsequences(int[] nums) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int n = nums.length;
         int[] f = new int[3];
         f[0] = nums[0] == 0 ? 1 : 0;

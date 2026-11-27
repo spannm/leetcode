@@ -4,11 +4,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 class Problem2034 extends LeetcodeProblem {
     static class StockPrice {
-        private final TreeSet<Integer>      treeSet;
+        private final NavigableSet<Integer>      treeSet;
         private final Map<Integer, Integer> map;
         private final Map<Integer, Integer> countMap;
         private int                         current;

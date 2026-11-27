@@ -13,7 +13,7 @@ class Problem1472 extends LeetcodeProblem {
 
     static class BrowserHistory {
         private List<String> history = new ArrayList<>();
-        private int          index   = -1;
+        private int          index;
 
         BrowserHistory(String _homepage) {
             Objects.requireNonNull(_homepage, "Home page required");

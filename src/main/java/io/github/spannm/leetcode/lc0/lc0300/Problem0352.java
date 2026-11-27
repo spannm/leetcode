@@ -2,13 +2,14 @@ package io.github.spannm.leetcode.lc0.lc0300;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem0352 extends LeetcodeProblem {
 
     static class SummaryRanges {
 
-        private final TreeMap<Integer, Interval> tmap;
+        private final NavigableMap<Integer, Interval> tmap;
 
         SummaryRanges() {
             tmap = new TreeMap<>();

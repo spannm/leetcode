@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1818 extends LeetcodeProblem {
 
     int minAbsoluteSumDiff(int[] nums1, int[] nums2) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[] nums = nums1.clone();
         Arrays.sort(nums);
         int s = 0;

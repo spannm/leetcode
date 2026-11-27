@@ -38,8 +38,7 @@ class Problem1258 extends LeetcodeProblem {
     private String formWord(String[] _words) {
         StringBuilder sb = new StringBuilder();
         for (String word : _words) {
-            sb.append(word);
-            sb.append(" ");
+            sb.append(word).append(' ');
         }
         return sb.substring(0, sb.length() - 1);
     }

@@ -25,7 +25,7 @@ class Problem0166 extends LeetcodeProblem {
             return sb.toString();
         }
 
-        sb.append(".");
+        sb.append('.');
         long remainder = num % deno;
 
         Map<Long, Integer> map = new HashMap<>();
@@ -39,7 +39,7 @@ class Problem0166 extends LeetcodeProblem {
         }
         if (remainder != 0) {
             sb.insert(map.get(remainder), "(")
-                .append(")");
+                .append(')');
         }
         return sb.toString();
     }

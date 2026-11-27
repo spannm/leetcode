@@ -10,7 +10,7 @@ import java.util.Arrays;
  */
 class Problem1658 extends LeetcodeProblem {
 
-    int minOperations(final int[] _nums, final int _x) {
+    int minOperations(int[] _nums, int _x) {
         int sum = Arrays.stream(_nums).sum();
         int target = sum - _x;
         int len = _nums.length;

@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem2681 extends LeetcodeProblem {
 
     int sumOfPower(int[] nums) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         Arrays.sort(nums);
         long ans = 0;
         long p = 0;

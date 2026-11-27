@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1465 extends LeetcodeProblem {
 
     int maxArea(int h, int w, int[] horizontalCuts, int[] verticalCuts) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         Arrays.sort(horizontalCuts);
         Arrays.sort(verticalCuts);
         int m = horizontalCuts.length;

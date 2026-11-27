@@ -38,10 +38,8 @@ class Problem2959 extends LeetcodeProblem {
             int ok = 1;
             for (int i = 0; i < n && ok == 1; i++) {
                 for (int j = 0; j < n && ok == 1; j++) {
-                    if ((mask >> i & 1) == 1 && (mask >> j & 1) == 1) {
-                        if (g[i][j] > maxDistance) {
-                            ok = 0;
-                        }
+                    if ((mask >> i & 1) == 1 && (mask >> j & 1) == 1 && g[i][j] > maxDistance) {
+                        ok = 0;
                     }
                 }
             }

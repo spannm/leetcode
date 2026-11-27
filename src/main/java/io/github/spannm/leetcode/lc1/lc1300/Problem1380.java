@@ -11,10 +11,8 @@ class Problem1380 extends LeetcodeProblem {
         List<Integer> result = new ArrayList<>();
         for (int[] element : _matrix) {
             for (int j = 0; j < _matrix[0].length; j++) {
-                if (luckyInRow(element[j], element)) {
-                    if (luckyInColumn(element[j], _matrix, j)) {
-                        result.add(element[j]);
-                    }
+                if (luckyInRow(element[j], element) && luckyInColumn(element[j], _matrix, j)) {
+                    result.add(element[j]);
                 }
             }
         }

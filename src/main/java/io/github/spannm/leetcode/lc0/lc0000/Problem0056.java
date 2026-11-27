@@ -11,6 +11,7 @@ import java.util.List;
  */
 class Problem0056 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[][] merge(int[][] _intervals) {
         List<int[]> list = new ArrayList<>();
         Arrays.sort(_intervals, (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(b[1], a[1])); // to
@@ -27,7 +28,7 @@ class Problem0056 extends LeetcodeProblem {
             }
             list.add(new int[] {start, end});
         }
-        int[][] arr = list.toArray(new int[list.size()][2]);
+        int[][] arr = list.toArray(new int[0][]);
         _intervals = null;
         list = null;
         return arr;

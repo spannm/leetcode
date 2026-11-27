@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc1.lc1900;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -15,7 +16,7 @@ class Problem1982 extends LeetcodeProblem {
             m = Math.min(m, x);
         }
         m = -m;
-        TreeMap<Integer, Integer> tm = new TreeMap<>();
+        NavigableMap<Integer, Integer> tm = new TreeMap<>();
         for (int x : sums) {
             tm.merge(x + m, 1, Integer::sum);
         }

@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc2.lc2400;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.Arrays;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 /**
@@ -19,7 +20,7 @@ class Problem2454 extends LeetcodeProblem {
             arr[i] = new int[] {nums[i], i};
         }
         Arrays.sort(arr, (a, b) -> a[0] == b[0] ? a[1] - b[1] : b[0] - a[0]);
-        TreeSet<Integer> ts = new TreeSet<>();
+        NavigableSet<Integer> ts = new TreeSet<>();
         for (int[] pair : arr) {
             int i = pair[1];
             Integer j = ts.higher(i);

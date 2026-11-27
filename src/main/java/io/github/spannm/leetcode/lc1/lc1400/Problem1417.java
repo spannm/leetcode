@@ -46,19 +46,16 @@ class Problem1417 extends LeetcodeProblem {
             StringBuilder sb = new StringBuilder();
             if (characterList.size() > numberList.size()) {
                 for (int i = 0; i < characterList.size() - 1; i++) {
-                    sb.append(characterList.get(i));
-                    sb.append(numberList.get(i));
+                    sb.append(characterList.get(i)).append(numberList.get(i));
                 }
                 sb.append(characterList.get(characterList.size() - 1));
             } else if (characterList.size() == numberList.size()) {
                 for (int i = 0; i < numberList.size(); i++) {
-                    sb.append(numberList.get(i));
-                    sb.append(characterList.get(i));
+                    sb.append(numberList.get(i)).append(characterList.get(i));
                 }
             } else {
                 for (int i = 0; i < numberList.size() - 1; i++) {
-                    sb.append(numberList.get(i));
-                    sb.append(characterList.get(i));
+                    sb.append(numberList.get(i)).append(characterList.get(i));
                 }
                 sb.append(numberList.get(numberList.size() - 1));
             }

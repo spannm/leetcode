@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem1825 extends LeetcodeProblem {
@@ -16,9 +17,9 @@ class Problem1825 extends LeetcodeProblem {
         private int                             size1;
         private int                             size3;
         private final Deque<Integer>            q   = new ArrayDeque<>();
-        private final TreeMap<Integer, Integer> lo  = new TreeMap<>();
-        private final TreeMap<Integer, Integer> mid = new TreeMap<>();
-        private final TreeMap<Integer, Integer> hi  = new TreeMap<>();
+        private final NavigableMap<Integer, Integer> lo  = new TreeMap<>();
+        private final NavigableMap<Integer, Integer> mid = new TreeMap<>();
+        private final NavigableMap<Integer, Integer> hi  = new TreeMap<>();
 
         MKAverage(int _m, int _k) {
             m = _m;

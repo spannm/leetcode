@@ -10,7 +10,7 @@ class Problem2909 extends LeetcodeProblem {
     int minimumSum(int[] nums) {
         int n = nums.length;
         int[] right = new int[n + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         right[n] = inf;
         for (int i = n - 1; i >= 0; i--) {
             right[i] = Math.min(right[i + 1], nums[i]);

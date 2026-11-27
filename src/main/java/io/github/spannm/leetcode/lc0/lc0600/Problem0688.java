@@ -7,9 +7,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0688 extends LeetcodeProblem {
 
-    double knightProbability(final int _n, final int _k, final int _row, final int _col) {
-        final int[][] moves = {{-2, -1}, {-2, 1}, {-1, -2}, {-1, 2}, {1, -2}, {1, 2}, {2, -1}, {2, 1}};
-        final double moveCount = moves.length;
+    @SuppressWarnings("PMD.UnusedAssignment")
+    double knightProbability(int _n, int _k, int _row, int _col) {
+        int[][] moves = {{-2, -1}, {-2, 1}, {-1, -2}, {-1, 2}, {1, -2}, {1, 2}, {2, -1}, {2, 1}};
+        double moveCount = moves.length;
 
         double[][] currBoard;
         double[][] nextBoard = new double[_n][_n];

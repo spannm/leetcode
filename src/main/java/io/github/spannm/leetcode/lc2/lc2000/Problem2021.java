@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc2.lc2000;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -10,7 +11,7 @@ import java.util.TreeMap;
 class Problem2021 extends LeetcodeProblem {
 
     int brightestPosition(int[][] lights) {
-        TreeMap<Integer, Integer> d = new TreeMap<>();
+        NavigableMap<Integer, Integer> d = new TreeMap<>();
         for (var x : lights) {
             int l = x[0] - x[1];
             int r = x[0] + x[1];

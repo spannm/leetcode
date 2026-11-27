@@ -28,7 +28,7 @@ class Problem2407 extends LeetcodeProblem {
         private int v;
     }
 
-    static class SegmentTree {
+    static final class SegmentTree {
         private final Node[] tr;
 
         SegmentTree(int _n) {

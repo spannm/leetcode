@@ -11,7 +11,7 @@ class Problem0490 extends LeetcodeProblem {
         if (_start[0] == _destination[0] && _destination[0] == _destination[1]) {
             return true;
         }
-        final int[] directions = new int[] {-1, 0, 1, 0, -1};
+        int[] directions = new int[] {-1, 0, 1, 0, -1};
         Queue<Point> queue = new LinkedList<>();
         queue.offer(new Point(_start[0], _start[1]));
         int nbRows = _maze.length;

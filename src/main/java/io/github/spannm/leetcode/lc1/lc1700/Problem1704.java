@@ -8,11 +8,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1704 extends LeetcodeProblem {
 
-    boolean halvesAreAlike(final String _str) {
-        final int len = _str.length();
-        final int half = len / 2;
+    boolean halvesAreAlike(String _str) {
+        int len = _str.length();
+        int half = len / 2;
 
-        final char[] arr = _str.toCharArray();
+        char[] arr = _str.toCharArray();
         int count = 0;
         for (int i = 0; i < len; i++) {
             if (arr[i] == 'a' || arr[i] == 'e' || arr[i] == 'i' || arr[i] == 'o' || arr[i] == 'u'

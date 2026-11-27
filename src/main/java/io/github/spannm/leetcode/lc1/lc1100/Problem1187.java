@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc1.lc1100;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableSet;
 import java.util.TreeSet;
 import java.util.stream.IntStream;
 
@@ -11,10 +12,10 @@ import java.util.stream.IntStream;
  */
 class Problem1187 extends LeetcodeProblem {
 
-    static int makeArrayIncreasing(final int[] _a, final int[] _b) {
-        final TreeSet<Integer> set = new TreeSet<>(IntStream.of(_b).boxed().toList());
-        final int blen = _b.length;
-        final int[] dp = new int[blen + 1];
+    static int makeArrayIncreasing(int[] _a, int[] _b) {
+        NavigableSet<Integer> set = new TreeSet<>(IntStream.of(_b).boxed().toList());
+        int blen = _b.length;
+        int[] dp = new int[blen + 1];
         dp[0] = -1;
 
         for (int k : _a) {

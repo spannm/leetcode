@@ -14,21 +14,21 @@ class Problem1569 extends LeetcodeProblem {
 
     private static final int MOD = 1000000007;
 
-    static int numOfWays(final int[] _nums) {
-        final int sz = _nums.length;
+    static int numOfWays(int[] _nums) {
+        int sz = _nums.length;
         if (sz <= 2) {
             return 0;
         }
         return countWays(Arrays.stream(_nums).boxed().toList(), sz) - 1;
     }
 
-    private static int countWays(final List<Integer> _nums, final int _size) {
+    private static int countWays(List<Integer> _nums, int _size) {
         if (_size <= 2) {
             return 1;
         }
 
-        final List<Integer> left = new ArrayList<>();
-        final List<Integer> right = new ArrayList<>();
+        List<Integer> left = new ArrayList<>();
+        List<Integer> right = new ArrayList<>();
         int root = _nums.get(0);
 
         for (int i = 1; i < _size; i++) {
@@ -45,8 +45,8 @@ class Problem1569 extends LeetcodeProblem {
         return (int) (comb(_size - 1, left.size()) % MOD * (countLeft % MOD) % MOD * (countRight % MOD) % MOD);
     }
 
-    private static long comb(final int _n, final int _k) {
-        final long[][] dp = new long[_n + 1][_k + 1];
+    private static long comb(int _n, int _k) {
+        long[][] dp = new long[_n + 1][_k + 1];
         for (int i = 0; i <= _n; i++) {
             dp[i][0] = 1;
             for (int j = 1; j <= Math.min(i, _k); j++) {

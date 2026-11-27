@@ -14,7 +14,7 @@ class Problem1269 extends LeetcodeProblem {
         int[] prev = new int[n];
         curr[0] = 1;
         prev[0] = 1;
-        final int mod = 1000000007;
+        int mod = 1000000007;
 
         for (int i1 = 1; i1 <= _steps; i1++) {
             for (int i2 = 0; i2 < n; i2++) {

@@ -23,7 +23,7 @@ class Problem0482 extends LeetcodeProblem {
                 sb.append('-');
             }
         }
-        if (sb.length() > 1 && sb.substring(sb.length() - 1).equals("-")) {
+        if (sb.length() > 1 && sb.charAt(sb.length() - 1) == '-') {
             return sb.reverse().substring(1);
         }
         return sb.reverse().toString();

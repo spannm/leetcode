@@ -3,13 +3,14 @@ package io.github.spannm.leetcode.lc1.lc1500;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableSet;
 
 class Problem1500 extends LeetcodeProblem {
 
     static class FileSharing {
         private final int                        chunks;
         private int                              cur;
-        private final TreeSet<Integer>           reused;
+        private final NavigableSet<Integer>           reused;
         private final Map<Integer, Set<Integer>> userChunks;
 
         FileSharing(int _m) {

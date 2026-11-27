@@ -4,7 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 class Problem0308 extends LeetcodeProblem {
 
-    static class NumMatrix {
+    static final class NumMatrix {
         private final int[][] nums;
         private final int[][] tree;
         private final int     height;

@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem0164 extends LeetcodeProblem {
 
     int maximumGap(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len < 2) {
             return 0;
         }

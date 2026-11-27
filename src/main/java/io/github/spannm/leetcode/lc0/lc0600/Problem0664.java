@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0664 extends LeetcodeProblem {
 
-    int strangePrinter(final String _s) {
-        final int len = _s.length();
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int strangePrinter(String _s) {
+        int len = _s.length();
         if (len == 1) {
             return 1;
         }

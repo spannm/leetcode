@@ -22,8 +22,8 @@ class Problem1252 extends LeetcodeProblem {
     }
 
     private void addOneToColumn(int[][] _matrix, int _columnIndex) {
-        for (int i = 0; i < _matrix.length; i++) {
-            _matrix[i][_columnIndex] += 1;
+        for (int[] row : _matrix) {
+            row[_columnIndex] += 1;
         }
     }
 

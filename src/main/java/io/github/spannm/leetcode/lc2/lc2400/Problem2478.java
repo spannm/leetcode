@@ -19,10 +19,8 @@ class Problem2478 extends LeetcodeProblem {
         f[0][0] = 1;
         g[0][0] = 1;
         for (int i = 1; i <= n; i++) {
-            if (i >= minLength && !prime(s.charAt(i - 1)) && (i == n || prime(s.charAt(i)))) {
-                if (k >= 0) {
-                    System.arraycopy(g[i - minLength], 0, f[i], 1, k);
-                }
+            if (i >= minLength && !prime(s.charAt(i - 1)) && (i == n || prime(s.charAt(i))) && k >= 0) {
+                System.arraycopy(g[i - minLength], 0, f[i], 1, k);
             }
             for (int j = 0; j <= k; j++) {
                 g[i][j] = (g[i - 1][j] + f[i][j]) % MOD;

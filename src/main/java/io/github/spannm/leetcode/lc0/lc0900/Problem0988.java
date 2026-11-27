@@ -40,7 +40,6 @@ class Problem0988 extends LeetcodeProblem {
         }
         dfs(_root.left, _path, _paths, _map);
         dfs(_root.right, _path, _paths, _map);
-        _path = _path.substring(0, _path.length() - 1);
     }
 
 }

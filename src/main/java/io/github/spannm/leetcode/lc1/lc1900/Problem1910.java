@@ -8,10 +8,8 @@ class Problem1910 extends LeetcodeProblem {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < _s.length(); i++) {
             sb.append(_s.charAt(i));
-            if (sb.length() >= _part.length()) {
-                if (sb.substring(sb.length() - _part.length()).equals(_part)) {
-                    sb.setLength(sb.length() - _part.length());
-                }
+            if (sb.length() >= _part.length() && sb.substring(sb.length() - _part.length()).equals(_part)) {
+                sb.setLength(sb.length() - _part.length());
             }
         }
         return sb.toString();

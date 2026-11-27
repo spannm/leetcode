@@ -9,7 +9,7 @@ class Problem0499 extends LeetcodeProblem {
 
     String findShortestWay(int[][] _maze, int[] _ball, int[] _hole) {
 
-        final int[] directions = new int[] {-1, 0, 1, 0, -1};
+        int[] directions = new int[] {-1, 0, 1, 0, -1};
         Queue<Point> heap = new PriorityQueue<>();
         heap.offer(new Point(_ball[0], _ball[1], 0, ""));
         int nbRows = _maze.length;

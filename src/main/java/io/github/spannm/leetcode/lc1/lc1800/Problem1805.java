@@ -11,7 +11,7 @@ class Problem1805 extends LeetcodeProblem {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < _word.length(); i++) {
             if (!Character.isDigit(_word.charAt(i))) {
-                sb.append(" ");
+                sb.append(' ');
             } else {
                 sb.append(_word.charAt(i));
             }

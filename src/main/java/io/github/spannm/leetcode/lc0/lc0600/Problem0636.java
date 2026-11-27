@@ -18,7 +18,7 @@ class Problem0636 extends LeetcodeProblem {
                 result[stack.peek()] += Integer.parseInt(parts[2]) - prevTime;
             }
             prevTime = Integer.parseInt(parts[2]);
-            if (parts[1].equals("start")) {
+            if ("start".equals(parts[1])) {
                 stack.addFirst(Integer.parseInt(parts[0]));
             } else {
                 prevTime++;

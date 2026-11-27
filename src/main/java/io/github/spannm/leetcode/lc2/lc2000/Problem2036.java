@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2036 extends LeetcodeProblem {
 
     long maximumAlternatingSubarraySum(int[] nums) {
-        final long inf = 1L << 60;
+        long inf = 1L << 60;
         long ans = -inf;
         long f = -inf;
         long g = -inf;

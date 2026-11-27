@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc3.lc3000;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 /**
@@ -13,8 +14,8 @@ class Problem3013 extends LeetcodeProblem {
         long result = Long.MAX_VALUE;
         long sum = 0L;
         int len = nums.length;
-        TreeSet<Integer> set1 = new TreeSet<>((a, b) -> nums[a] == nums[b] ? a - b : nums[a] - nums[b]);
-        TreeSet<Integer> set2 = new TreeSet<>((a, b) -> nums[a] == nums[b] ? a - b : nums[a] - nums[b]);
+        NavigableSet<Integer> set1 = new TreeSet<>((a, b) -> nums[a] == nums[b] ? a - b : nums[a] - nums[b]);
+        NavigableSet<Integer> set2 = new TreeSet<>((a, b) -> nums[a] == nums[b] ? a - b : nums[a] - nums[b]);
         for (int i = 1; i < len; i++) {
             set1.add(i);
             sum += nums[i];

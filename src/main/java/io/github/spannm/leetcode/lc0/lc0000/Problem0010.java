@@ -12,8 +12,8 @@ class Problem0010 extends LeetcodeProblem {
     }
 
     boolean isMatch(String _str, int _idxStr, String _pattern, int _idxPattern) {
-        final int lenStr = _str.length();
-        final int lenPattern = _pattern.length();
+        int lenStr = _str.length();
+        int lenPattern = _pattern.length();
         if (_idxPattern == lenPattern) { // since * in p can match 0 of previous char, so empty string(i==sn) may match
                                          // p
             return _idxStr == lenStr;

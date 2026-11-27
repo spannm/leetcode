@@ -34,7 +34,8 @@ class Problem0813 extends LeetcodeProblem {
             double t = (s[j + 1] - s[_i]) * 1.0 / (j - _i + 1) + dfs(j + 1, _k - 1);
             ans = Math.max(ans, t);
         }
-        return f[_i][_k] = ans;
+        f[_i][_k] = ans;
+        return f[_i][_k];
     }
 
 }

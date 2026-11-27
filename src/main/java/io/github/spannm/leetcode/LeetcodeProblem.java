@@ -11,7 +11,7 @@ public abstract class LeetcodeProblem {
         if (_o == null) {
             return "null";
         } else if (_o.getClass().isArray()) {
-            final int len = java.lang.reflect.Array.getLength(_o);
+            int len = java.lang.reflect.Array.getLength(_o);
             Object[] arr = new Object[len];
             for (int i = 0; i < len; i++) {
                 arr[i] = java.lang.reflect.Array.get(_o, i);

@@ -7,7 +7,7 @@ import java.util.Arrays;
 class Problem1626 extends LeetcodeProblem {
 
     int bestTeamScore(int[] _scores, int[] _ages) {
-        final int len = _scores.length;
+        int len = _scores.length;
         int[][] players = new int[len][2];
         for (int i = 0; i < len; i++) {
             players[i][0] = _ages[i];

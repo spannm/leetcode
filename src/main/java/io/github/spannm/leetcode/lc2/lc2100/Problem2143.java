@@ -15,7 +15,7 @@ class Problem2143 extends LeetcodeProblem {
         int s2 = Arrays.stream(nums2).sum();
         int[][] f = new int[n][s1 + s2 + 1];
         int ans = 0;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         for (int i = 0; i < n; i++) {
             int a = nums1[i];
             int b = nums2[i];

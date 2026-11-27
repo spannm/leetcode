@@ -11,12 +11,12 @@ class Problem0427 extends LeetcodeProblem {
         return constructImpl(_grid, 0, 0, _grid.length);
     }
 
-    Node constructImpl(final int[][] _grid, final int _x, final int _y, final int _len) {
+    Node constructImpl(int[][] _grid, int _x, int _y, int _len) {
         if (_len == 1) {
             return new Node(_grid[_x][_y] != 0, true, null, null, null, null);
         }
 
-        final int halfLen = _len / 2;
+        int halfLen = _len / 2;
         Node node = new Node();
         Node topLeft = constructImpl(_grid, _x, _y, halfLen);
         Node topRight = constructImpl(_grid, _x, _y + halfLen, halfLen);

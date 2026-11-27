@@ -23,7 +23,7 @@ class Problem0986 extends LeetcodeProblem {
                 j++;
             }
         }
-        return list.toArray(new int[list.size()][2]);
+        return list.toArray(new int[0][]);
     }
 
 }

@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc0.lc0700;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem0729 extends LeetcodeProblem {
 
     static class MyCalendar {
-        private final TreeMap<Integer, Integer> calendar;
+        private final NavigableMap<Integer, Integer> calendar;
 
         MyCalendar() {
             calendar = new TreeMap<>();

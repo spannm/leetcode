@@ -10,7 +10,7 @@ import java.util.stream.IntStream;
  */
 class Problem0043 extends LeetcodeProblem {
 
-    String multiply(final String _num1, final String _num2) {
+    String multiply(String _num1, String _num2) {
         if (_num1.chars().allMatch(c -> c == '0') || _num2.chars().allMatch(c1 -> c1 == '0')) {
             return "0";
         }

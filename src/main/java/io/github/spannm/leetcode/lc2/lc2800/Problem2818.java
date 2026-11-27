@@ -9,7 +9,7 @@ import java.util.*;
  */
 class Problem2818 extends LeetcodeProblem {
 
-    private final int mod = (int) 1e9 + 7;
+    private static final int MOD = (int) 1e9 + 7;
 
     int maximumScore(List<Integer> nums, int k) {
         int n = nums.size();
@@ -53,10 +53,10 @@ class Problem2818 extends LeetcodeProblem {
             int r = right[i];
             long cnt = (long) (i - l) * (r - i);
             if (cnt <= k) {
-                ans = ans * qpow(x, cnt) % mod;
+                ans = ans * qpow(x, cnt) % MOD;
                 k -= cnt;
             } else {
-                ans = ans * qpow(x, k) % mod;
+                ans = ans * qpow(x, k) % MOD;
                 break;
             }
         }
@@ -83,9 +83,9 @@ class Problem2818 extends LeetcodeProblem {
         long ans = 1;
         for (; n > 0; n >>= 1) {
             if ((n & 1) == 1) {
-                ans = ans * a % mod;
+                ans = ans * a % MOD;
             }
-            a = a * a % mod;
+            a = a * a % MOD;
         }
         return (int) ans;
     }

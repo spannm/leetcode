@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc1.lc1900;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.Map;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -11,7 +12,7 @@ import java.util.TreeMap;
 class Problem1902 extends LeetcodeProblem {
 
     int maxDepthBST(int[] order) {
-        TreeMap<Integer, Integer> tm = new TreeMap<>();
+        NavigableMap<Integer, Integer> tm = new TreeMap<>();
         tm.put(0, 0);
         tm.put(Integer.MAX_VALUE, 0);
         tm.put(order[0], 1);

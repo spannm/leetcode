@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc2.lc2500;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableSet;
 
 class Problem2590 extends LeetcodeProblem {
 
@@ -24,7 +25,7 @@ class Problem2590 extends LeetcodeProblem {
 
     static class TodoList {
         private int                               taskId = 1;
-        private final Map<Integer, TreeSet<Task>> tasks  = new HashMap<>();
+        private final Map<Integer, NavigableSet<Task>> tasks  = new HashMap<>();
 
         int addTask(int _userId, String _taskDescription, int _dueDate, List<String> _tags) {
             Task task = new Task(taskId++, _taskDescription, _dueDate, new HashSet<>(_tags));

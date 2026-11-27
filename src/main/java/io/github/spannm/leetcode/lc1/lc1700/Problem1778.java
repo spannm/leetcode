@@ -18,6 +18,7 @@ class Problem1778 extends LeetcodeProblem {
     private static final int[]  DIRS = {-1, 0, 1, 0, -1};
     private static final int    N    = 1010;
     private Set<Integer>        s;
+    @SuppressWarnings("PMD.SingularField") // assigned in dfs()
     private int[]               target;
 
     int findShortestPath(GridMaster _master) {

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0189 extends LeetcodeProblem {
 
     void rotate(int[] _nums, int _steps) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len == 0) {
             return;
         }

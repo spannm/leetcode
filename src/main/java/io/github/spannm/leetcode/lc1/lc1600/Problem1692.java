@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1692 extends LeetcodeProblem {
 
     int waysToDistribute(int n, int k) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[][] f = new int[n + 1][k + 1];
         f[0][0] = 1;
         for (int i = 1; i <= n; i++) {

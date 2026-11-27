@@ -12,7 +12,7 @@ class Problem2915 extends LeetcodeProblem {
 
     int lengthOfLongestSubsequence(List<Integer> nums, int target) {
         int[] f = new int[target + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         Arrays.fill(f, -inf);
         f[0] = 0;
         for (int x : nums) {

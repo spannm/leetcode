@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0335 extends LeetcodeProblem {
 
     boolean isSelfCrossing(int[] _x) {
-        final int len = _x.length;
+        int len = _x.length;
         if (len <= 3) {
             return false;
         }

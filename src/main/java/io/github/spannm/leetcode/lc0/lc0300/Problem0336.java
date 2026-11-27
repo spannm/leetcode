@@ -10,7 +10,7 @@ import java.util.Map;
 class Problem0336 extends LeetcodeProblem {
 
     List<List<Integer>> palindromePairs(String[] _words) {
-        final int nbWords = _words.length;
+        int nbWords = _words.length;
         List<List<Integer>> pairs = new ArrayList<>();
         Map<String, Integer> map = new HashMap<>();
         for (int i = 0; i < nbWords; i++) {

@@ -10,9 +10,9 @@ import java.util.Arrays;
  */
 class Problem1502 extends LeetcodeProblem {
 
-    static boolean canMakeArithmeticProgression(final int[] _arr) {
+    static boolean canMakeArithmeticProgression(int[] _arr) {
         Arrays.sort(_arr);
-        final int diff = _arr[1] - _arr[0];
+        int diff = _arr[1] - _arr[0];
         for (int i = 1; i < _arr.length; i++) {
             if (diff != _arr[i] - _arr[i - 1]) {
                 return false;

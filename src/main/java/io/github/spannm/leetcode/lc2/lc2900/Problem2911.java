@@ -13,7 +13,7 @@ class Problem2911 extends LeetcodeProblem {
         int n = s.length();
         int[][] g = new int[n + 1][n + 1];
         int[][] f = new int[n + 1][k + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int i = 0; i <= n; i++) {
             Arrays.fill(g[i], inf);
             Arrays.fill(f[i], inf);

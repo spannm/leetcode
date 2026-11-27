@@ -42,7 +42,8 @@ class Problem0019 extends LeetcodeProblem {
                 break;
             }
             count++;
-        } while ((node = node.next) != null);
+            node = node.next;
+        } while (node != null);
 
         return _head;
     }

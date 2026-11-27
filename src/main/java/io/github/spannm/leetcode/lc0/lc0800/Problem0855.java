@@ -4,17 +4,18 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 class Problem0855 extends LeetcodeProblem {
 
     static class ExamRoom {
         private final int                   n;
-        private final TreeSet<int[]>        ts    = new TreeSet<>((a, b) -> {
-                                                      int d1 = dist(a);
-                                                      int d2 = dist(b);
-                                                      return d1 == d2 ? a[0] - b[0] : d2 - d1;
-                                                  });
+        private final NavigableSet<int[]>   ts    = new TreeSet<>((a, b) -> {
+            int d1 = dist(a);
+            int d2 = dist(b);
+            return d1 == d2 ? a[0] - b[0] : d2 - d1;
+        });
         private final Map<Integer, Integer> left  = new HashMap<>();
         private final Map<Integer, Integer> right = new HashMap<>();
 

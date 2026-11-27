@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2433 extends LeetcodeProblem {
 
     int[] findArray(int[] _pref) {
-        final int len = _pref.length;
+        int len = _pref.length;
         int[] arr = new int[len];
         arr[0] = _pref[0];
         int arrResult = arr[0];

@@ -48,7 +48,8 @@ class Problem1563 extends LeetcodeProblem {
                 ans = Math.max(ans, Math.max(a + dfs(i, k), b + dfs(k + 1, j)));
             }
         }
-        return f[i][j] = ans;
+        f[i][j] = ans;
+        return f[i][j];
     }
 
 }

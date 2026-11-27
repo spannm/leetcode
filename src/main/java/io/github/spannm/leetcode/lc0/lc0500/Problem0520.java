@@ -8,7 +8,7 @@ class Problem0520 extends LeetcodeProblem {
 
     boolean detectCapitalUse(String _word) {
         Objects.requireNonNull(_word, "Word required");
-        final int len = _word.length();
+        int len = _word.length();
 
         if (len < 1 || len > 100) {
             throw new IllegalArgumentException("Invalid word length");

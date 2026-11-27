@@ -13,12 +13,12 @@ class Problem1011 extends LeetcodeProblem {
 
     // Function to find the least weight capacity of a boat
     // to ship all the weights within _days days
-    int shipWithinDays(final int[] _weights, final int _days) {
-        final IntSummaryStatistics summaryStats = IntStream.of(_weights).summaryStatistics();
-        final int nbWeights = (int) summaryStats.getCount();
+    int shipWithinDays(int[] _weights, int _days) {
+        IntSummaryStatistics summaryStats = IntStream.of(_weights).summaryStatistics();
+        int nbWeights = (int) summaryStats.getCount();
 
         // Stores the total weights to be shipped
-        final int totalWeightToShip = (int) summaryStats.getSum();
+        int totalWeightToShip = (int) summaryStats.getSum();
 
         // Stores the maximum weight in the array that has to be shipped
         int fromCapacity = summaryStats.getMax();
@@ -32,7 +32,7 @@ class Problem1011 extends LeetcodeProblem {
         while (fromCapacity <= toCapacity) {
 
             // Store the middle value
-            final int candidateCapacity = fromCapacity + (toCapacity - fromCapacity) / 2;
+            int candidateCapacity = fromCapacity + (toCapacity - fromCapacity) / 2;
 
             // Update search space, depending on whether candidate capacity can be shipped
             if (canShip(_weights, nbWeights, _days, candidateCapacity)) {

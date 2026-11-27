@@ -8,10 +8,8 @@ class Problem1763 extends LeetcodeProblem {
         String longest = "";
         for (int i = 0; i < _s.length() - 1; i++) {
             for (int j = i; j <= _s.length(); j++) {
-                if (isNiceString(_s.substring(i, j))) {
-                    if (longest.length() < j - i) {
-                        longest = _s.substring(i, j);
-                    }
+                if (isNiceString(_s.substring(i, j)) && longest.length() < j - i) {
+                    longest = _s.substring(i, j);
                 }
             }
         }

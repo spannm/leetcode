@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1043 extends LeetcodeProblem {
 
     int maxSumAfterPartitioning(int[] _arr, int _k) {
-        final int len = _arr.length;
+        int len = _arr.length;
         int[] dp = new int[len];
         for (int i = 0; i < len; i++) {
             int curMax = 0;

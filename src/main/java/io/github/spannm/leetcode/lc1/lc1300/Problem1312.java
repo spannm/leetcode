@@ -16,10 +16,10 @@ class Problem1312 extends LeetcodeProblem {
     }
 
     static int calc(String _str) {
-        final int len = _str.length();
-        final char[] input = _str.toCharArray();
-        final char[] reversed = new char[len];
-        final int[][] dp = new int[len + 1][len + 1];
+        int len = _str.length();
+        char[] input = _str.toCharArray();
+        char[] reversed = new char[len];
+        int[][] dp = new int[len + 1][len + 1];
 
         for (int i = len - 1; i >= 0; i--) {
             reversed[len - i - 1] = input[i];

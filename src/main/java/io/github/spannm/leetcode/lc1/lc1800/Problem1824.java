@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1824 extends LeetcodeProblem {
 
     int minSideJumps(int[] obstacles) {
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[] f = {1, 0, 1};
         for (int i = 1; i < obstacles.length; i++) {
             for (int j = 0; j < 3; j++) {

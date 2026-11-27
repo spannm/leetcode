@@ -10,10 +10,10 @@ import java.util.Arrays;
  */
 class Problem1601 extends LeetcodeProblem {
 
-    static int maximumRequests(final int _nbBuildings, final int[][] _requests) {
+    static int maximumRequests(int _nbBuildings, int[][] _requests) {
 
         int max = 0;
-        final int[] counts = new int[_nbBuildings];
+        int[] counts = new int[_nbBuildings];
 
         for (int mask = 0; mask < 1 << _requests.length; mask++) {
 

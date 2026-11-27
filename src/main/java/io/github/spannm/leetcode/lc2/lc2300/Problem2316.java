@@ -14,7 +14,7 @@ class Problem2316 extends LeetcodeProblem {
     long countPairs(int _nodeCount, int[][] _edges) {
 
         @SuppressWarnings("unchecked")
-        final List<Integer>[] graph = new List[_nodeCount];
+        List<Integer>[] graph = new List[_nodeCount];
         for (int n = 0; n < _nodeCount; n++) {
             graph[n] = new ArrayList<>();
         }
@@ -23,7 +23,7 @@ class Problem2316 extends LeetcodeProblem {
             graph[edge[1]].add(edge[0]);
         }
 
-        final boolean[] visited = new boolean[_nodeCount];
+        boolean[] visited = new boolean[_nodeCount];
         long sum = (long) _nodeCount * (_nodeCount - 1) / 2;
 
         for (int i = 0; i < _nodeCount; i++) {

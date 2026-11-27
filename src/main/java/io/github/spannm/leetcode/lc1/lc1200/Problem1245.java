@@ -14,6 +14,7 @@ class Problem1245 extends LeetcodeProblem {
 
     private Map<Integer, Set<Integer>> g;
     private boolean[]                  vis;
+    @SuppressWarnings("PMD.SingularField") // assigned in dfs()
     private int                        next;
     private int                        ans;
 

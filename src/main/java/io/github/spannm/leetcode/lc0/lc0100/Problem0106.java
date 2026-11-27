@@ -21,14 +21,14 @@ class Problem0106 extends LeetcodeProblem {
             return null;
         }
 
-        final int rootVal = _postOrder[_postEnd];
+        int rootVal = _postOrder[_postEnd];
 
         int rootIndex = IntStream.rangeClosed(_inStart, _inEnd)
             .filter(i -> _inOrder[i] == rootVal)
             .findFirst().orElse(0);
 
-        final int leftSz = rootIndex - _inStart;
-        final int rightSz = _inEnd - rootIndex;
+        int leftSz = rootIndex - _inStart;
+        int rightSz = _inEnd - rootIndex;
 
         return new TreeNode(rootVal,
             buildTreeRecurse(_inOrder, _inStart, rootIndex - 1,

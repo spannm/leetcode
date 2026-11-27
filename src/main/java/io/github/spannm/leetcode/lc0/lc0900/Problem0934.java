@@ -12,7 +12,7 @@ class Problem0934 extends LeetcodeProblem {
     private static final int[][] DIRECTIONS = {{-1, 0}, {0, 1}, {1, 0}, {0, -1}};
 
     static int shortestBridge(int[][] _grid) {
-        final int len = _grid.length;
+        int len = _grid.length;
 
         for (int x = 0; x < len; x++) {
             for (int y = 0; y < len; y++) {

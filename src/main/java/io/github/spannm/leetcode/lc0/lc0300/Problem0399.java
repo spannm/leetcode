@@ -10,10 +10,10 @@ import java.util.*;
 class Problem0399 extends LeetcodeProblem {
 
     static double[] calcEquation(List<List<String>> _equations, double[] _values, List<List<String>> _queries) {
-        final int esz = _equations.size();
-        final int qsz = _queries.size();
-        final Map<String, List<Pair>> graph = new HashMap<>();
-        final double[] qAnswers = new double[qsz];
+        int esz = _equations.size();
+        int qsz = _queries.size();
+        Map<String, List<Pair>> graph = new HashMap<>();
+        double[] qAnswers = new double[qsz];
 
         for (int i = 0; i < esz; i++) {
             String u = _equations.get(i).get(0);
@@ -35,10 +35,10 @@ class Problem0399 extends LeetcodeProblem {
         return qAnswers;
     }
 
-    static double dfs(final String _source,
-        final String _dest,
-        final Set<String> _vis,
-        final Map<String, List<Pair>> _graph) {
+    static double dfs(String _source,
+        String _dest,
+        Set<String> _vis,
+        Map<String, List<Pair>> _graph) {
 
         _vis.add(_source);
         if (_source.equals(_dest)) {

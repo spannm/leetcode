@@ -9,11 +9,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2366 extends LeetcodeProblem {
 
     long minimumReplacement(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         long res = 0;
-        int x = 0;
-        int a = 0;
-        int b = 0;
+        int x;
+        int a;
+        int b;
         for (int i = len - 1; i >= 1; i--) {
             a = _nums[i];
             b = _nums[i - 1];

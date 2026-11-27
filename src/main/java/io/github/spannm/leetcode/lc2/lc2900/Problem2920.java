@@ -48,7 +48,8 @@ class Problem2920 extends LeetcodeProblem {
                 }
             }
         }
-        return f[_i][_j] = Math.max(a, b);
+        f[_i][_j] = Math.max(a, b);
+        return f[_i][_j];
     }
 
 }

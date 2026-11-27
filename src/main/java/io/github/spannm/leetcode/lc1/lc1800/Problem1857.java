@@ -10,8 +10,8 @@ import java.util.*;
  */
 class Problem1857 extends LeetcodeProblem {
 
-    int largestPathValue(final String _colors, final int[][] _edges) {
-        final int nbColors = _colors.length();
+    int largestPathValue(String _colors, int[][] _edges) {
+        int nbColors = _colors.length();
         int[] indegrees = new int[nbColors];
 
         List<List<Integer>> graph = new ArrayList<>(nbColors);

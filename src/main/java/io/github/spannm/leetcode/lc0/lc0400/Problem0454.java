@@ -10,6 +10,7 @@ import java.util.Map;
  */
 class Problem0454 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int fourSumCount(int[] _nums1, int[] _nums2, int[] _nums3, int[] _nums4) {
         Map<Integer, Integer> counts = new HashMap<>();
         for (int n1 : _nums1) {

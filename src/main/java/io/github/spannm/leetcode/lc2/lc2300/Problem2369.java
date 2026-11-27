@@ -8,6 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2369 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     boolean validPartition(int[] _nums) {
         int len = _nums.length;
         boolean[] dp = new boolean[len + 1];

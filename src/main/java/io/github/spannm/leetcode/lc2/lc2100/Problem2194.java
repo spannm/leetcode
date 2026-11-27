@@ -18,8 +18,7 @@ class Problem2194 extends LeetcodeProblem {
         for (char startChar = start; startChar <= end; startChar++) {
             for (int c = num1; c <= num2; c++) {
                 sb.setLength(0);
-                sb.append(startChar);
-                sb.append(c);
+                sb.append(startChar).append(c);
                 ans.add(sb.toString());
             }
         }

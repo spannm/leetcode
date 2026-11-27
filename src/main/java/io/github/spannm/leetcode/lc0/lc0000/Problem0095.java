@@ -11,13 +11,13 @@ import java.util.List;
  */
 class Problem0095 extends LeetcodeProblem {
 
-    List<TreeNode> generateTrees(final int _totalNodes) {
+    List<TreeNode> generateTrees(int _totalNodes) {
         List<TreeNode> result = generateTrees(1, _totalNodes);
         System.gc();
         return result;
     }
 
-    private static List<TreeNode> generateTrees(final int _val, final int _totalNodes) {
+    private static List<TreeNode> generateTrees(int _val, int _totalNodes) {
         List<TreeNode> result = new ArrayList<>();
         if (_val > _totalNodes) {
             result.add(null);

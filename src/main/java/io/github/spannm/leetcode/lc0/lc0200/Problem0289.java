@@ -26,10 +26,8 @@ class Problem0289 extends LeetcodeProblem {
                     if (liveCellsCount <= 3 && liveCellsCount >= 2) {
                         next[i][j] = 1;
                     }
-                } else if (_board[i][j] == 0) {
-                    if (liveCellsCount == 3) {
-                        next[i][j] = 1;
-                    }
+                } else if (_board[i][j] == 0 && liveCellsCount == 3) {
+                    next[i][j] = 1;
                 }
             }
         }

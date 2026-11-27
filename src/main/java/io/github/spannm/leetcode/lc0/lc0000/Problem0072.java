@@ -8,14 +8,14 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0072 extends LeetcodeProblem {
 
     int minDistance(String _word1, String _word2) {
-        final int len1 = _word1.length();
-        final int len2 = _word2.length();
+        int len1 = _word1.length();
+        int len2 = _word2.length();
 
         if (len1 == len2 && _word1.equals(_word2)) {
             return 0;
         }
 
-        final int[][] arr = new int[len1 + 1][len2 + 1];
+        int[][] arr = new int[len1 + 1][len2 + 1];
 
         // Initialize first column and row
         for (int c = 1; c <= len1; c++) {

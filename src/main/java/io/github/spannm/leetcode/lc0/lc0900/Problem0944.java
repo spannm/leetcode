@@ -11,7 +11,7 @@ class Problem0944 extends LeetcodeProblem {
         int nbRows = _grid.length;
         int nbCols = _grid[0].length;
         int minutes = 0;
-        int fresh0 = 0;
+        int fresh0;
         int fresh = 0;
 
         for (int[] ints : _grid) {

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2348 extends LeetcodeProblem {
 
     long zeroFilledSubarray(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len <= 1) {
             if (len == 1) {
                 return _nums[0] == 0 ? 1 : 0;

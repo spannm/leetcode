@@ -15,9 +15,9 @@ class Problem0912 extends LeetcodeProblem {
         if (_len < 2) {
             return;
         }
-        final int mid = _len / 2;
-        final int[] left = new int[mid];
-        final int[] right = new int[_len - mid];
+        int mid = _len / 2;
+        int[] left = new int[mid];
+        int[] right = new int[_len - mid];
 
         System.arraycopy(_arr, 0, left, 0, mid);
         if (_len - mid >= 0) {

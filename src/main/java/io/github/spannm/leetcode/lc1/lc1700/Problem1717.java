@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc1.lc1700;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem1717 extends LeetcodeProblem {
 
     int maximumGain(String _s, int _x, int _y) {
-        Stack<Character> stack1 = new Stack<>();
+        Deque<Character> stack1 = new ArrayDeque<>();
         int big = Math.max(_x, _y);
         int small = big == _x ? _y : _x;
         char first = _x == big ? 'a' : 'b';
@@ -21,7 +22,7 @@ class Problem1717 extends LeetcodeProblem {
                 stack1.push(c);
             }
         }
-        Stack<Character> stack2 = new Stack<>();
+        Deque<Character> stack2 = new ArrayDeque<>();
         while (!stack1.isEmpty()) {
             char c = stack1.pop();
             if (c == second && !stack2.isEmpty() && stack2.peek() == first) {

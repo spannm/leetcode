@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0012 extends LeetcodeProblem {
 
-    String intToRoman(final int _num) {
+    String intToRoman(int _num) {
         int[] digits = {_num / 1000, _num / 100 % 10, _num / 10 % 10, _num % 10};
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < digits.length; i++) {

@@ -11,8 +11,8 @@ import java.util.Queue;
  */
 class Problem2462 extends LeetcodeProblem {
 
-    long totalCost(final int[] _costs, final int _hireCount, final int _n) {
-        final int len = _costs.length;
+    long totalCost(int[] _costs, int _hireCount, int _n) {
+        int len = _costs.length;
 
         Queue<int[]> q = new PriorityQueue<>((a, b) -> {
             if (a[0] == b[0]) {

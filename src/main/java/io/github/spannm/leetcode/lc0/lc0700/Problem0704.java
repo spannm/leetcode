@@ -7,10 +7,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0704 extends LeetcodeProblem {
 
-    int search(final int[] _nums, final int _target) {
+    int search(int[] _nums, int _target) {
         int low = 0;
         int high = _nums.length - 1;
-        int mid = 0;
+        int mid;
 
         while (low <= high) {
             mid = low + high >>> 1;

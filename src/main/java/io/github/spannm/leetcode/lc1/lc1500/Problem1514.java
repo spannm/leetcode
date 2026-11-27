@@ -11,14 +11,14 @@ class Problem1514 extends LeetcodeProblem {
 
     static double maxProbability(int _n, int[][] _edges, double[] _succProb, int _start, int _end) {
 
-        final Map<Integer, Map<Integer, Double>> g = new HashMap<>();
+        Map<Integer, Map<Integer, Double>> g = new HashMap<>();
         for (int i = 0; i < _edges.length; i++) {
             int[] e = _edges[i];
             g.computeIfAbsent(e[0], m -> new HashMap<>()).put(e[1], _succProb[i]);
             g.computeIfAbsent(e[1], m -> new HashMap<>()).put(e[0], _succProb[i]);
         }
         Queue<double[]> q = new PriorityQueue<>(Comparator.comparingDouble(a -> -a[0]));
-        final double[] prob = new double[_n];
+        double[] prob = new double[_n];
         q.offer(new double[] {1, _start});
 
         while (!q.isEmpty()) {

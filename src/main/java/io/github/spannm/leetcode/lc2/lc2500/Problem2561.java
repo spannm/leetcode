@@ -19,11 +19,11 @@ class Problem2561 extends LeetcodeProblem {
         int mi = 1 << 30;
         List<Integer> nums = new ArrayList<>();
         for (var e : cnt.entrySet()) {
-            int x = e.getKey();
             int v = e.getValue();
             if (v % 2 != 0) {
                 return -1;
             }
+            int x = e.getKey();
             for (int i = Math.abs(v) / 2; i > 0; i--) {
                 nums.add(x);
             }

@@ -30,10 +30,8 @@ class Problem1408 extends LeetcodeProblem {
         Set<String> set = new HashSet<>();
         for (String word : _words) {
             for (String word2 : _words) {
-                if (!word.equals(word2) && word.length() < word2.length()) {
-                    if (word2.contains(word)) {
-                        set.add(word);
-                    }
+                if (!word.equals(word2) && word.length() < word2.length() && word2.contains(word)) {
+                    set.add(word);
                 }
             }
         }

@@ -2,7 +2,9 @@ package io.github.spannm.leetcode.lc0.lc0000;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Deque;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -13,16 +15,16 @@ import java.util.stream.Collectors;
 class Problem0004 extends LeetcodeProblem {
 
     double findMedianSortedArrays(int[] _nums1, int[] _nums2) {
-        LinkedList<Integer> l1 = Arrays.stream(_nums1).boxed().collect(Collectors.toCollection(LinkedList::new));
-        LinkedList<Integer> l2 = Arrays.stream(_nums2).boxed().collect(Collectors.toCollection(LinkedList::new));
+        Deque<Integer> l1 = Arrays.stream(_nums1).boxed().collect(Collectors.toCollection(LinkedList::new));
+        Deque<Integer> l2 = Arrays.stream(_nums2).boxed().collect(Collectors.toCollection(LinkedList::new));
 
         // merge sorted arrays into one
-        final LinkedList<Integer> merged = new LinkedList<>();
+        List<Integer> merged = new ArrayList<>();
         while (!l1.isEmpty() && !l2.isEmpty()) {
             if (l1.getFirst() <= l2.getFirst()) {
-                merged.addLast(l1.removeFirst());
+                merged.add(l1.removeFirst());
             } else {
-                merged.addLast(l2.removeFirst());
+                merged.add(l2.removeFirst());
             }
         }
         merged.addAll(l1);
@@ -35,13 +37,13 @@ class Problem0004 extends LeetcodeProblem {
         return median;
     }
 
-    List<Integer> merge(LinkedList<Integer> _l1, LinkedList<Integer> _l2) {
-        LinkedList<Integer> merged = new LinkedList<>();
+    List<Integer> merge(Deque<Integer> _l1, Deque<Integer> _l2) {
+        List<Integer> merged = new ArrayList<>();
         while (!_l1.isEmpty() && !_l2.isEmpty()) {
             if (_l1.getFirst() <= _l2.getFirst()) {
-                merged.addLast(_l1.removeFirst());
+                merged.add(_l1.removeFirst());
             } else {
-                merged.addLast(_l2.removeFirst());
+                merged.add(_l2.removeFirst());
             }
         }
         merged.addAll(_l1);

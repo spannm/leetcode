@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc0.lc0600;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0682 extends LeetcodeProblem {
 
     int calPoints(String[] _ops) {
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
         int sum = 0;
         int firstLast = Integer.MIN_VALUE;
         int secondLast = Integer.MIN_VALUE;

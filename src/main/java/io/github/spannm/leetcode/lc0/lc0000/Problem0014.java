@@ -11,7 +11,7 @@ class Problem0014 extends LeetcodeProblem {
         if (_arr == null) {
             return "";
         }
-        final int len = _arr.length;
+        int len = _arr.length;
         if (len <= 1) {
             return len == 0 ? "" : _arr[0];
         }

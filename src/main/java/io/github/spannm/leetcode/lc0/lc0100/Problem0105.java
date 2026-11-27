@@ -13,7 +13,8 @@ import java.util.stream.IntStream;
  */
 class Problem0105 extends LeetcodeProblem {
 
-    TreeNode buildTree(int[] _preorder, final int[] _inorder) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    TreeNode buildTree(int[] _preorder, int[] _inorder) {
         Map<Integer, Integer> inorderMap = IntStream.range(0, _inorder.length).boxed().collect(Collectors.toMap(i -> _inorder[i], i -> i));
         TreeNode result = buildTree(_preorder, 0, _preorder.length - 1, inorderMap, 0, _inorder.length - 1);
         _preorder = null;

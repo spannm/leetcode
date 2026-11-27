@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1359 extends LeetcodeProblem {
 
-    int countOrders(final int _orderCount) {
-        final int mod = 1_000_000_000 + 7;
+    int countOrders(int _orderCount) {
+        int mod = 1_000_000_000 + 7;
         long dp = 1;
 
         for (int i = 2; i <= _orderCount; i++) {

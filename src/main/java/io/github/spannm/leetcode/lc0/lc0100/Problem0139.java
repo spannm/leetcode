@@ -11,6 +11,7 @@ import java.util.Map;
  */
 class Problem0139 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     boolean wordBreak(String _str, List<String> _words) {
 
         List<String> words = _words.stream().filter(_str::contains).toList();
@@ -25,7 +26,7 @@ class Problem0139 extends LeetcodeProblem {
         return result;
     }
 
-    static boolean isPossible(final String _target, final List<String> _words, final Map<String, Boolean> _memo) {
+    static boolean isPossible(String _target, List<String> _words, Map<String, Boolean> _memo) {
 
         if (_memo.containsKey(_target)) {
             return _memo.get(_target);
@@ -36,12 +37,10 @@ class Problem0139 extends LeetcodeProblem {
         }
 
         for (String word : _words) {
-            if (_target.startsWith(word)) {
-                if (isPossible(_target.substring(word.length()), _words, _memo)) {
+            if (_target.startsWith(word) && isPossible(_target.substring(word.length()), _words, _memo)) {
 
-                    _memo.put(_target, true);
-                    return true;
-                }
+                _memo.put(_target, true);
+                return true;
             }
         }
 

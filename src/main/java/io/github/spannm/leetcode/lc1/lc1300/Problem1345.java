@@ -15,13 +15,13 @@ import java.util.*;
 class Problem1345 extends LeetcodeProblem {
 
     int minJumps(int[] _arr) {
-        final int len = _arr.length;
+        int len = _arr.length;
 
         if (len == 1) {
             return 0;
         }
 
-        final Map<Integer, List<Integer>> map = new HashMap<>();
+        Map<Integer, List<Integer>> map = new HashMap<>();
         int step = 0;
 
         for (int i = 0; i < len; i++) {

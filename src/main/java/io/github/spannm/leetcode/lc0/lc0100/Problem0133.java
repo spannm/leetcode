@@ -23,7 +23,7 @@ class Problem0133 extends LeetcodeProblem {
             return null;
         }
 
-        final Map<Node, Node> mp = new HashMap<>();
+        Map<Node, Node> mp = new HashMap<>();
         Node clone = new Node(_node.val);
         mp.put(_node, clone);
 
@@ -42,7 +42,7 @@ class Problem0133 extends LeetcodeProblem {
         return clone;
     }
 
-    static Node cloneGraphDfs(final Node _node, final Map<Node, Node> _dfsMap) {
+    static Node cloneGraphDfs(Node _node, Map<Node, Node> _dfsMap) {
         if (_node == null) {
             return null;
         }

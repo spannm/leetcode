@@ -8,13 +8,13 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0242 extends LeetcodeProblem {
 
     boolean isAnagram(String _s, String _t) {
-        final int len = _s.length();
+        int len = _s.length();
         if (len != _t.length()) {
             return false;
         }
-        final char[] arrs = _s.toCharArray();
+        char[] arrs = _s.toCharArray();
         java.util.Arrays.sort(arrs);
-        final char[] arrt = _t.toCharArray();
+        char[] arrt = _t.toCharArray();
         java.util.Arrays.sort(arrt);
 
         for (int i = 0; i < len; i++) {

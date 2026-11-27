@@ -11,7 +11,7 @@ class Problem0435 extends LeetcodeProblem {
 
     static int eraseOverlapIntervals(int[][] _intervals) {
         java.util.Arrays.sort(_intervals, Comparator.comparingInt(a -> a[1]));
-        final int len = _intervals.length;
+        int len = _intervals.length;
         int end = _intervals[0][1];
         int count = 1;
 

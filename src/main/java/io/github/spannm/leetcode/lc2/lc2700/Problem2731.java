@@ -18,7 +18,7 @@ class Problem2731 extends LeetcodeProblem {
         Arrays.sort(arr);
         long ans = 0;
         long sum = 0;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         for (int i = 0; i < n; i++) {
             ans = (ans + i * arr[i] - sum) % mod;
             sum += arr[i];

@@ -19,7 +19,7 @@ class Problem1000 extends LeetcodeProblem {
             s[i] = s[i - 1] + _stones[i - 1];
         }
         int[][][] f = new int[len + 1][len + 1][_k + 1];
-        final int inf = 1 << 20;
+        int inf = 1 << 20;
         for (int[][] g : f) {
             for (int[] e : g) {
                 Arrays.fill(e, inf);

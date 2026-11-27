@@ -10,7 +10,7 @@ import java.util.List;
 class Problem2897 extends LeetcodeProblem {
 
     int maxSum(List<Integer> nums, int k) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[] cnt = new int[31];
         for (int x : nums) {
             for (int i = 0; i < 31; i++) {

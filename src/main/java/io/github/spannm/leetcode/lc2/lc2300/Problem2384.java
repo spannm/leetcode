@@ -15,7 +15,7 @@ class Problem2384 extends LeetcodeProblem {
         String mid = "";
         for (int i = 9; i >= 0; i--) {
             if (cnt[i] % 2 == 1) {
-                mid += i;
+                mid = String.valueOf(i);
                 cnt[i]--;
                 break;
             }

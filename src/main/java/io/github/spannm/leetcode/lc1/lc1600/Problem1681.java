@@ -37,7 +37,7 @@ class Problem1681 extends LeetcodeProblem {
             }
         }
         int[] f = new int[1 << n];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         Arrays.fill(f, inf);
         f[0] = 0;
         for (int i = 0; i < 1 << n; i++) {

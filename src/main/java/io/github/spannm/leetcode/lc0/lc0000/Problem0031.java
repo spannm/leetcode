@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0031 extends LeetcodeProblem {
 
     void nextPermutation(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int i = len - 2;
         while (i >= 0 && _nums[i] >= _nums[i + 1]) {
             i--;

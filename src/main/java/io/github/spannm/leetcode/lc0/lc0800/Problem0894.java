@@ -20,7 +20,7 @@ class Problem0894 extends LeetcodeProblem {
             return List.of(new TreeNode(0));
         }
 
-        final List<TreeNode> result = new ArrayList<>();
+        List<TreeNode> result = new ArrayList<>();
         for (int i = 1; i < _n; i += 2) {
             List<TreeNode> left = allPossibleFBT(i);
             List<TreeNode> right = allPossibleFBT(_n - i);

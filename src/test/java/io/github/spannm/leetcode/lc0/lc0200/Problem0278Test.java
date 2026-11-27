@@ -13,8 +13,8 @@ class Problem0278Test extends LeetcodeBaseTest {
         "100; 50"
     })
     void test(
-        final int _version,
-        final int _badVersion) {
+        int _version,
+        int _badVersion) {
         assertEquals(_badVersion, new Problem0278() {
             @Override
             public boolean isBadVersionImpl(int _version) {

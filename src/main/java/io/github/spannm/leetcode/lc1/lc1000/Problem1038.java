@@ -10,7 +10,8 @@ class Problem1038 extends LeetcodeProblem {
         if (_root.right != null) {
             bstToGst(_root.right);
         }
-        greaterSum = _root.val = greaterSum + _root.val;
+        _root.val = greaterSum + _root.val;
+        greaterSum = _root.val;
         if (_root.left != null) {
             bstToGst(_root.left);
         }

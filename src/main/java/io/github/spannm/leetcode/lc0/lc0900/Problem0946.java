@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0946 extends LeetcodeProblem {
 
-    boolean validateStackSequences(final int[] _arrPushed, final int[] _arrPopped) {
-        final int[] stack = new int[_arrPushed.length];
+    boolean validateStackSequences(int[] _arrPushed, int[] _arrPopped) {
+        int[] stack = new int[_arrPushed.length];
         int idxStack = -1;
 
         int idxPop = 0;

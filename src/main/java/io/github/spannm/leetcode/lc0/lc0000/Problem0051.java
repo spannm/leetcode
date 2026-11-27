@@ -33,7 +33,7 @@ class Problem0051 extends LeetcodeProblem {
     }
 
     static boolean isValid(List<Integer> _col, int _next) {
-        final int row = _col.size();
+        int row = _col.size();
         for (int i = 0; i < row; i++) {
             if (_next == _col.get(i)
                 || i - row == _col.get(i) - _next
@@ -45,7 +45,7 @@ class Problem0051 extends LeetcodeProblem {
     }
 
     static List<String> drawBoard(List<Integer> _cols) {
-        final List<String> board = new ArrayList<>();
+        List<String> board = new ArrayList<>();
 
         for (int i = 0; i < _cols.size(); i++) {
             StringBuilder row = new StringBuilder();

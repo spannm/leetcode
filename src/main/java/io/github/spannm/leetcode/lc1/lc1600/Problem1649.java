@@ -14,7 +14,7 @@ class Problem1649 extends LeetcodeProblem {
         }
         BinaryIndexedTree tree = new BinaryIndexedTree(m);
         int ans = 0;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         for (int i = 0; i < instructions.length; i++) {
             int x = instructions[i];
             int cost = Math.min(tree.query(x - 1), i - tree.query(x));

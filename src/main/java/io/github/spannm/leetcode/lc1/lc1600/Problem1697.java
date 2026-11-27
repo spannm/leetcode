@@ -11,11 +11,11 @@ import java.util.Comparator;
  */
 class Problem1697 extends LeetcodeProblem {
 
-    boolean[] distanceLimitedPathsExist(final int _n, final int[][] _edgeList, final int[][] _queries) {
-        final int edgeLen = _edgeList.length;
-        final int qLen = _queries.length;
+    boolean[] distanceLimitedPathsExist(int _n, int[][] _edgeList, int[][] _queries) {
+        int edgeLen = _edgeList.length;
+        int qLen = _queries.length;
 
-        final int[] parents = new int[_n];
+        int[] parents = new int[_n];
         for (int i = 0; i < _n; i++) {
             parents[i] = i;
         }
@@ -31,7 +31,7 @@ class Problem1697 extends LeetcodeProblem {
         Arrays.sort(_edgeList, Comparator.comparingInt(a -> a[2]));
         int idx = 0;
 
-        final boolean[] res = new boolean[qLen];
+        boolean[] res = new boolean[qLen];
 
         for (int i = 0; i < qLen; i++) {
             int[] q = sortedQueries[i];

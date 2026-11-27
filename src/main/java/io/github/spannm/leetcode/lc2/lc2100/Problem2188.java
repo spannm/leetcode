@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem2188 extends LeetcodeProblem {
 
     int minimumFinishTime(int[][] tires, int changeTime, int numLaps) {
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[] cost = new int[18];
         Arrays.fill(cost, inf);
         for (int[] e : tires) {

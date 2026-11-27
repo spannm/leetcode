@@ -10,11 +10,11 @@ import java.util.Arrays;
 class Problem0516 extends LeetcodeProblem {
 
     int longestPalindromeSubseq(String _str) {
-        final int len = _str == null ? 0 : _str.length();
+        int len = _str == null ? 0 : _str.length();
         if (len == 0) {
             return 0;
         }
-        final int[][] chache = new int[len][len];
+        int[][] chache = new int[len][len];
         for (int[] row : chache) {
             Arrays.fill(row, Integer.MIN_VALUE);
         }

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.dep.TreeNode;
  */
 class Problem0111 extends LeetcodeProblem {
 
-    static int minDepth(final TreeNode _node) {
+    static int minDepth(TreeNode _node) {
         if (_node == null) {
             return 0;
         }

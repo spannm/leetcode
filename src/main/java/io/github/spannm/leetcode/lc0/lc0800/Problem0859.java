@@ -8,15 +8,15 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0859 extends LeetcodeProblem {
 
     boolean buddyStrings(String _s1, String _s2) {
-        final int len1 = _s1.length();
-        final int len2 = _s2.length();
+        int len1 = _s1.length();
+        int len2 = _s2.length();
 
         if (len1 != len2) {
             return false;
         }
 
         if (_s1.equals(_s2)) {
-            final int[] freq = new int[26];
+            int[] freq = new int[26];
             for (char ch : _s1.toCharArray()) {
                 freq[ch - 'a']++;
                 if (freq[ch - 'a'] == 2) {

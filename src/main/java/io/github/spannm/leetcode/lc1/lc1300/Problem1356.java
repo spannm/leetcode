@@ -6,6 +6,7 @@ import java.util.*;
 
 class Problem1356 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[] sortByBits(int[] _arr) {
         Map<Integer, List<Integer>> map = new HashMap<>();
         for (int num : _arr) {

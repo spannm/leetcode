@@ -4,7 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 class Problem0079 extends LeetcodeProblem {
 
-    boolean exist(final char[][] _board, final String _word) {
+    boolean exist(char[][] _board, String _word) {
         int rows = _board.length;
         int cols = _board[0].length;
         for (int r = 0; r < rows; r++) {

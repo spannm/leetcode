@@ -23,7 +23,7 @@ class Problem1548 extends LeetcodeProblem {
             g[b].add(a);
         }
         int m = targetPath.length;
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[][] f = new int[m][n];
         int[][] pre = new int[m][n];
         for (int i = 0; i < m; i++) {

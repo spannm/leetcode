@@ -14,10 +14,8 @@ class Problem2432 extends LeetcodeProblem {
             if (duration > maxDuration) {
                 result = log[0];
                 maxDuration = duration;
-            } else if (duration == maxDuration) {
-                if (log[0] < result) {
-                    result = log[0];
-                }
+            } else if (duration == maxDuration && log[0] < result) {
+                result = log[0];
             }
         }
         return result;

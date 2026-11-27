@@ -33,7 +33,8 @@ class Problem2770 extends LeetcodeProblem {
                 ans = Math.max(ans, 1 + dfs(j));
             }
         }
-        return f[i] = ans;
+        f[i] = ans;
+        return f[i];
     }
 
 }

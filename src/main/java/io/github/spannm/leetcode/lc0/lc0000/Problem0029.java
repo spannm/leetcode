@@ -24,7 +24,7 @@ class Problem0029 extends LeetcodeProblem {
         }
 
         int quotient = 0;
-        final int halfIntMin = Integer.MIN_VALUE / 2;
+        int halfIntMin = Integer.MIN_VALUE / 2;
 
         while (_dividend <= _divisor) {
             int powerOfTwo = -1;

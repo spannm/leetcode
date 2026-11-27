@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2101 extends LeetcodeProblem {
 
     int maximumDetonation(int[][] _bombs) {
-        final int bombCount = _bombs.length;
+        int bombCount = _bombs.length;
         int res = 0;
         for (int i = 0; i < bombCount; i++) {
             res = Math.max(res, dfs(i, bombCount, _bombs, new boolean[bombCount]));
@@ -23,9 +23,9 @@ class Problem2101 extends LeetcodeProblem {
         int count = 1;
         _seen[_start] = true;
 
-        final int x1 = _bombs[_start][0];
-        final int y1 = _bombs[_start][1];
-        final int rad1 = _bombs[_start][2];
+        int x1 = _bombs[_start][0];
+        int y1 = _bombs[_start][1];
+        int rad1 = _bombs[_start][2];
 
         for (int i = 0; i < _bombCount; i++) {
             if (!_seen[i]) {

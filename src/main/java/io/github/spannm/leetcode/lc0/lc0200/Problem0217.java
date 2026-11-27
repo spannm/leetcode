@@ -9,8 +9,8 @@ import java.util.Arrays;
  */
 class Problem0217 extends LeetcodeProblem {
 
-    boolean containsDuplicate(final int[] _nums) {
-        final int len = _nums.length;
+    boolean containsDuplicate(int[] _nums) {
+        int len = _nums.length;
         if (len == 1) {
             return false;
         } else if (len == 2) {

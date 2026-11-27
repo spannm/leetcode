@@ -11,7 +11,7 @@ import java.util.stream.IntStream;
  */
 class Problem2352 extends LeetcodeProblem {
 
-    static int equalPairs(final int[][] _grid) {
+    static int equalPairs(int[][] _grid) {
         List<String> rows = Arrays.stream(_grid).map(Arrays::toString).toList();
 
         List<String> cols = IntStream.range(0, _grid[0].length)

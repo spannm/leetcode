@@ -11,7 +11,8 @@ import java.util.Map;
  */
 class Problem1337 extends LeetcodeProblem {
 
-    int[] kWeakestRows(int[][] _matrix, final int _k) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int[] kWeakestRows(int[][] _matrix, int _k) {
         Map<int[], Integer> map = new IdentityHashMap<>();
         for (int r = 0; r < _matrix.length; r++) {
             map.put(_matrix[r], r);
@@ -19,7 +20,7 @@ class Problem1337 extends LeetcodeProblem {
 
         Arrays.sort(_matrix, Arrays::compare);
 
-        final int[] results = new int[_k];
+        int[] results = new int[_k];
         for (int i = 0; i < _k; i++) {
             results[i] = map.get(_matrix[i]);
         }

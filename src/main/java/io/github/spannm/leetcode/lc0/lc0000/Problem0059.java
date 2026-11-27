@@ -7,10 +7,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0059 extends LeetcodeProblem {
 
-    int[][] generateMatrix(final int _size) {
-        final int nbRows = _size;
-        final int nbCols = _size;
-        final int[][] matrix = new int[nbRows][nbCols];
+    int[][] generateMatrix(int _size) {
+        int nbRows = _size;
+        int nbCols = _size;
+        int[][] matrix = new int[nbRows][nbCols];
 
         int num = 0;
         int left = 0;

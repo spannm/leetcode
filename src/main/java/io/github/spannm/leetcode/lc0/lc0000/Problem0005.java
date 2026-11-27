@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0005 extends LeetcodeProblem {
 
-    String longestPalindrome(final String _s) {
-        final int slen = _s.length();
+    String longestPalindrome(String _s) {
+        int slen = _s.length();
         int start = 0;
         int end = 0;
         for (int i = 0; i < slen; i++) {
@@ -23,7 +23,7 @@ class Problem0005 extends LeetcodeProblem {
         return _s.substring(start, end + 1);
     }
 
-    static int expand(final String _s, final int _slen, int _left, int _right) {
+    static int expand(String _s, int _slen, int _left, int _right) {
         while (_left >= 0 && _right < _slen && _s.charAt(_left) == _s.charAt(_right)) {
             _left--;
             _right++;

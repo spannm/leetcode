@@ -8,10 +8,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0879 extends LeetcodeProblem {
 
     int profitableSchemes(int _memberCount, int _minProfit, int[] _group, int[] _profit) {
-        final int mod = (int) 1E9 + 7;
-        final int len = _group.length;
+        int mod = (int) 1E9 + 7;
+        int len = _group.length;
 
-        final int[][][] dp = new int[len + 1][_memberCount + 1][_minProfit + 1];
+        int[][][] dp = new int[len + 1][_memberCount + 1][_minProfit + 1];
         dp[0][0][0] = 1;
 
         for (int g = 1; g <= len; g++) {

@@ -8,10 +8,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2141 extends LeetcodeProblem {
 
-    long maxRunTime(final int _computers, int[] _batteries) {
-        final java.util.IntSummaryStatistics stats = java.util.Arrays.stream(_batteries).summaryStatistics();
+    @SuppressWarnings("PMD.UnusedAssignment")
+    long maxRunTime(int _computers, int[] _batteries) {
+        java.util.IntSummaryStatistics stats = java.util.Arrays.stream(_batteries).summaryStatistics();
 
-        final long batteryTotal = stats.getSum();
+        long batteryTotal = stats.getSum();
         long low = stats.getMin();
         long high = batteryTotal / _computers + 1;
         long runTime = 0;
@@ -32,7 +33,7 @@ class Problem2141 extends LeetcodeProblem {
         return runTime;
     }
 
-    static boolean isPossible(final int[] _batteries, final int _n, final long _target) {
+    static boolean isPossible(int[] _batteries, int _n, long _target) {
         long total = _n * _target;
         long sum = 0;
         for (int battery : _batteries) {

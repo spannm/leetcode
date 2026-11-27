@@ -11,7 +11,7 @@ class Problem0966 extends LeetcodeProblem {
         Set<String> set = new HashSet<>(Arrays.asList(_wordlist));
 
         for (String word : _wordlist) {
-            caseMap.putIfAbsent(word.toLowerCase(), word);
+            caseMap.putIfAbsent(word.toLowerCase(Locale.ROOT), word);
         }
 
         Map<String, String> vowelMap = new HashMap<>();
@@ -27,8 +27,8 @@ class Problem0966 extends LeetcodeProblem {
         for (int i = 0; i < _queries.length; i++) {
             if (set.contains(_queries[i])) {
                 ans[i] = _queries[i];
-            } else if (caseMap.containsKey(_queries[i].toLowerCase())) {
-                ans[i] = caseMap.get(_queries[i].toLowerCase());
+            } else if (caseMap.containsKey(_queries[i].toLowerCase(Locale.ROOT))) {
+                ans[i] = caseMap.get(_queries[i].toLowerCase(Locale.ROOT));
             } else {
                 ans[i] = vowelMap.getOrDefault(makeGenericVowel(_queries[i]), "");
             }
@@ -38,7 +38,7 @@ class Problem0966 extends LeetcodeProblem {
 
     private String makeGenericVowel(String _s) {
         String vowel = "aeiou";
-        char[] ch = _s.toLowerCase().toCharArray();
+        char[] ch = _s.toLowerCase(Locale.ROOT).toCharArray();
         for (int i = 0; i < ch.length; i++) {
             if (vowel.indexOf(ch[i]) != -1) {
                 ch[i] = '#';

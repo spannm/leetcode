@@ -9,7 +9,8 @@ import java.util.Arrays;
  */
 class Problem0808 extends LeetcodeProblem {
 
-    double soupServings(final int _totalMl) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    double soupServings(int _totalMl) {
         if (_totalMl > 4800) {
             return 1;
         }
@@ -25,7 +26,7 @@ class Problem0808 extends LeetcodeProblem {
         return result;
     }
 
-    static double calc(final int _a, final int _b, final double _curr, final double[][] _dp) {
+    static double calc(int _a, int _b, double _curr, double[][] _dp) {
         if (_a <= 0 && _b > 0) {
             return _curr;
         } else if (_a <= 0 && _b <= 0) {
@@ -35,7 +36,7 @@ class Problem0808 extends LeetcodeProblem {
         } else if (_dp[_a / 25][_b / 25] != -1) {
             return _dp[_a / 25][_b / 25];
         }
-        final double res = 0.25 * (calc(_a - 100, _b, _curr, _dp)
+        double res = 0.25 * (calc(_a - 100, _b, _curr, _dp)
             + calc(_a - 75, _b - 25, _curr, _dp)
             + calc(_a - 50, _b - 50, _curr, _dp)
             + calc(_a - 25, _b - 75, _curr, _dp));

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1537 extends LeetcodeProblem {
 
     int maxSum(int[] nums1, int[] nums2) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int m = nums1.length;
         int n = nums2.length;
         int i = 0;
@@ -25,7 +25,8 @@ class Problem1537 extends LeetcodeProblem {
             } else if (nums1[i] > nums2[j]) {
                 g += nums2[j++];
             } else {
-                f = g = Math.max(f, g) + nums1[i];
+                g = Math.max(f, g) + nums1[i];
+                f = g;
                 i++;
                 j++;
             }

@@ -46,14 +46,15 @@ class Problem2940 extends LeetcodeProblem {
     }
 
     static class BinaryIndexedTree {
-        private final int   inf = 1 << 30;
+        private static final int INF = 1 << 30;
+
         private final int   n;
         private final int[] c;
 
         BinaryIndexedTree(int _n) {
             n = _n;
             c = new int[_n + 1];
-            Arrays.fill(c, inf);
+            Arrays.fill(c, INF);
         }
 
         void update(int _x, int _v) {
@@ -64,12 +65,12 @@ class Problem2940 extends LeetcodeProblem {
         }
 
         int query(int _x) {
-            int mi = inf;
+            int mi = INF;
             while (_x > 0) {
                 mi = Math.min(mi, c[_x]);
                 _x -= _x & -_x;
             }
-            return mi == inf ? -1 : mi;
+            return mi == INF ? -1 : mi;
         }
 
     }

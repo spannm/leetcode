@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem2251 extends LeetcodeProblem {
 
     int[] fullBloomFlowers(int[][] _flowers, int[] _people) {
-        final int len = _flowers.length;
+        int len = _flowers.length;
         int[] st = new int[len];
         int[] en = new int[len];
 

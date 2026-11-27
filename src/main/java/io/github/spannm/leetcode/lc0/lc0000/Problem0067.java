@@ -30,7 +30,7 @@ class Problem0067 extends LeetcodeProblem {
         StringBuilder sbSum = new StringBuilder();
 
         char carry = ZERO;
-        int i = 0;
+        int i;
 
         for (i = 0; i < lenMin; i++) {
             if (sbA.charAt(i) == ONE && sbB.charAt(i) == ONE) {

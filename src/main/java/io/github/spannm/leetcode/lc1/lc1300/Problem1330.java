@@ -21,7 +21,7 @@ class Problem1330 extends LeetcodeProblem {
                 ans, s + Math.abs(nums[n - 1] - nums[i]) - Math.abs(nums[i] - nums[i + 1]));
         }
         int[] dirs = {1, -1, -1, 1, 1};
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int k = 0; k < 4; k++) {
             int k1 = dirs[k];
             int k2 = dirs[k + 1];

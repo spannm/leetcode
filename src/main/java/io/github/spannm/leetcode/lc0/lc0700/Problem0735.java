@@ -9,6 +9,7 @@ import java.util.Arrays;
  */
 class Problem0735 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[] asteroidCollision(int[] _asteroids) {
         int idx = -1; // index of well-placed asteroids
         OUTER: for (int a : _asteroids) {

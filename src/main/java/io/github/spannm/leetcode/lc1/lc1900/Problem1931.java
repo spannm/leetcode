@@ -13,7 +13,7 @@ class Problem1931 extends LeetcodeProblem {
 
     int colorTheGrid(int _x, int _y) {
         m = _x;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int mx = (int) Math.pow(3, _x);
         Set<Integer> valid = new HashSet<>();
         int[] f = new int[mx];

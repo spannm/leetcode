@@ -12,9 +12,9 @@ class Problem0547 extends LeetcodeProblem {
 
     static int findCircleNum(int[][] _isConnected) {
 
-        final int sz = _isConnected.length;
-        final boolean[] visited = new boolean[sz + 1];
-        final Queue<Integer> q = new LinkedList<>();
+        int sz = _isConnected.length;
+        boolean[] visited = new boolean[sz + 1];
+        Queue<Integer> q = new LinkedList<>();
         int count = 0;
 
         for (int i = 0; i < sz; i++) {

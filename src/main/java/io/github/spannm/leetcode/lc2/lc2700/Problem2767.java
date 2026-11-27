@@ -44,7 +44,8 @@ class Problem2767 extends LeetcodeProblem {
                 ans = Math.min(ans, 1 + dfs(j + 1));
             }
         }
-        return f[i] = ans;
+        f[i] = ans;
+        return f[i];
     }
 
 }

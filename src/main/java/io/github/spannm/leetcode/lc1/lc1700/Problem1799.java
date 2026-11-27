@@ -15,8 +15,8 @@ import java.util.List;
 class Problem1799 extends LeetcodeProblem {
 
     int maxScore(int[] _nums) {
-        final int len = _nums.length;
-        final int[] dp = new int[1 << len];
+        int len = _nums.length;
+        int[] dp = new int[1 << len];
         List<Integer> nums = new ArrayList<>(len);
         for (int num : _nums) {
             nums.add(num);

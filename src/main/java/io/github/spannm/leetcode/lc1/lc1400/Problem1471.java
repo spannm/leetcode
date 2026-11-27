@@ -6,6 +6,7 @@ import java.util.*;
 
 class Problem1471 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[] getStrongest(int[] _arr, int _k) {
         Arrays.sort(_arr);
         int median = _arr.length % 2 != 0 ? _arr[_arr.length / 2] : _arr[_arr.length / 2 - 1];

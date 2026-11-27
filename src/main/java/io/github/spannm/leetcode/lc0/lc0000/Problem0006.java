@@ -16,13 +16,13 @@ class Problem0006 extends LeetcodeProblem {
             return _s;
         }
 
-        final char[] arr = _s.toCharArray();
+        char[] arr = _s.toCharArray();
         boolean up = true;
         int z = 0;
         List<StringBuilder> sbs = IntStream.range(0, _numRows).mapToObj(x -> new StringBuilder()).toList();
 
-        for (int i = 0; i < arr.length; i++) {
-            sbs.get(z).append(arr[i]);
+        for (char c : arr) {
+            sbs.get(z).append(c);
             if (up) {
                 z++;
             } else {

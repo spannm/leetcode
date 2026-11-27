@@ -11,7 +11,7 @@ import java.util.Comparator;
  */
 class Problem1751 extends LeetcodeProblem {
 
-    int maxValue(final int[][] _events, final int _k) {
+    int maxValue(int[][] _events, int _k) {
         int max = 0;
         if (_k == 1) {
             for (int[] event : _events) {
@@ -23,7 +23,7 @@ class Problem1751 extends LeetcodeProblem {
         Arrays.sort(_events, Comparator.comparingInt(a -> a[0]));
         int size = _events.length;
 
-        final int[][] memo = new int[size + 1][_k + 1];
+        int[][] memo = new int[size + 1][_k + 1];
 
         for (int i = size - 1; i >= 0; i--) {
             int next = binarySearch(_events, _events[i][1], i + 1, size);
@@ -36,7 +36,7 @@ class Problem1751 extends LeetcodeProblem {
         return memo[0][_k];
     }
 
-    private static int binarySearch(final int[][] _events, final int _targetEnd, int _low, int _high) {
+    private static int binarySearch(int[][] _events, int _targetEnd, int _low, int _high) {
         while (_low < _high) {
             int mid = (_high - _low) / 2 + _low;
             if (_targetEnd >= _events[mid][0]) {

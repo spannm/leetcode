@@ -21,7 +21,7 @@ class Problem1160 extends LeetcodeProblem {
         return Arrays.stream(_words).mapToInt(w -> count(w, charCounts)).sum();
     }
 
-    static int count(String _word, final Map<Character, Integer> _charCounts) {
+    static int count(String _word, Map<Character, Integer> _charCounts) {
         Map<Character, Integer> charCounts = new HashMap<>(_charCounts);
         for (Character c : _word.toCharArray()) {
             int charCount = Objects.requireNonNullElse(charCounts.get(c), 0);

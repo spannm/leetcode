@@ -9,8 +9,8 @@ import java.util.Arrays;
  */
 class Problem1046 extends LeetcodeProblem {
 
-    int lastStoneWeight(final int[] _weights) {
-        final int len = _weights.length;
+    int lastStoneWeight(int[] _weights) {
+        int len = _weights.length;
         if (len <= 1) {
             return len == 0 ? 0 : _weights[0];
         }

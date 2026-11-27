@@ -9,7 +9,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2444 extends LeetcodeProblem {
 
     long countSubarrays(int[] _nums, int _minK, int _maxK) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len <= 1) {
             if (len == 0) {
                 return 0;

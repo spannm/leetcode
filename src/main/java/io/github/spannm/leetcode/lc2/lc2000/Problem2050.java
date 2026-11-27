@@ -40,7 +40,8 @@ class Problem2050 extends LeetcodeProblem {
     static int minimumTimeToCompleteACourse(int[] _time, List<List<Integer>> _parent, int _course, int[] _dp) {
         // if course is not dependent on any course then simple return its time
         if (_parent.get(_course).isEmpty()) {
-            return _dp[_course] = _time[_course];
+            _dp[_course] = _time[_course];
+            return _dp[_course];
         }
 
         // Otherwise we need to calculate the maximum time taken by all the parents of the course
@@ -51,7 +52,8 @@ class Problem2050 extends LeetcodeProblem {
         for (int i : _parent.get(_course)) {
             duration = Math.max(duration, minimumTimeToCompleteACourse(_time, _parent, i, _dp));
         }
-        return _dp[_course] = duration + _time[_course];
+        _dp[_course] = duration + _time[_course];
+        return _dp[_course];
     }
 
 }

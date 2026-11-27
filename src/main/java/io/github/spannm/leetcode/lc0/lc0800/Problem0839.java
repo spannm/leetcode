@@ -11,10 +11,10 @@ import java.util.List;
 class Problem0839 extends LeetcodeProblem {
 
     int numSimilarGroups(String[] _strs) {
-        final int len = _strs.length;
-        final List<List<Integer>> neighbors = createGraph(_strs, len); // create an adjacency list to represent the
+        int len = _strs.length;
+        List<List<Integer>> neighbors = createGraph(_strs, len); // create an adjacency list to represent the
                                                                        // graph
-        final boolean[] visited = new boolean[len]; // create a boolean array to keep track of visited nodes
+        boolean[] visited = new boolean[len]; // create a boolean array to keep track of visited nodes
         int count = 0;
 
         for (int idx = 0; idx < len; idx++) {

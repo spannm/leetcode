@@ -3,12 +3,13 @@ package io.github.spannm.leetcode.lc1.lc1400;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.Arrays;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 class Problem1439 extends LeetcodeProblem {
 
     int kthSmallest(int[][] _mat, int _k) {
-        TreeSet<int[]> treeSet = new TreeSet<>((o1, o2) -> {
+        NavigableSet<int[]> treeSet = new TreeSet<>((o1, o2) -> {
             if (o1[0] != o2[0]) {
                 return o1[0] - o2[0];
             } else {

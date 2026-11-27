@@ -13,7 +13,7 @@ class Problem1363 extends LeetcodeProblem {
         Arrays.sort(digits);
         int n = digits.length;
         int[][] f = new int[n + 1][3];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (var g : f) {
             Arrays.fill(g, -inf);
         }

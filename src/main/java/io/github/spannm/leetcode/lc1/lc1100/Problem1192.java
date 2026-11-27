@@ -35,7 +35,8 @@ class Problem1192 extends LeetcodeProblem {
     }
 
     private void tarjan(int _a, int _fa) {
-        dfn[_a] = low[_a] = ++now;
+        low[_a] = ++now;
+        dfn[_a] = low[_a];
         for (int b : g[_a]) {
             if (b == _fa) {
                 continue;

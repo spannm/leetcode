@@ -4,7 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 class Problem0307 extends LeetcodeProblem {
 
-    static class NumArray {
+    static final class NumArray {
         private final SegmentTreeNode root;
 
         NumArray(int[] _nums) {

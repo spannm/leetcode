@@ -13,7 +13,7 @@ class Problem1595 extends LeetcodeProblem {
     int connectTwoGroups(List<List<Integer>> cost) {
         int m = cost.size();
         int n = cost.get(0).size();
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[] f = new int[1 << n];
         Arrays.fill(f, inf);
         f[0] = 0;

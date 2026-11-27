@@ -25,7 +25,8 @@ class Problem2189 extends LeetcodeProblem {
         if (f[n][k] != null) {
             return f[n][k];
         }
-        return f[n][k] = dfs(n - x, k + 1) + dfs(n, k + 1);
+        f[n][k] = dfs(n - x, k + 1) + dfs(n, k + 1);
+        return f[n][k];
     }
 
 }

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2906 extends LeetcodeProblem {
 
     int[][] constructProductMatrix(int[][] grid) {
-        final int mod = 12345;
+        int mod = 12345;
         int n = grid.length;
         int m = grid[0].length;
         int[][] p = new int[n][m];

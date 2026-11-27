@@ -10,9 +10,6 @@ class Problem1721 extends LeetcodeProblem {
 
     static ListNode swapNodes(ListNode _head, int _k) {
         int len = 0;
-        ListNode a = null;
-        ListNode b = null;
-
         ListNode ptr = _head;
         while (ptr != null) {
             len++;
@@ -22,6 +19,8 @@ class Problem1721 extends LeetcodeProblem {
             return _head;
         }
 
+        ListNode a = null;
+        ListNode b = null;
         ptr = _head;
         for (int i = 1; i <= len; i++, ptr = ptr.next) {
             if (i == _k) {

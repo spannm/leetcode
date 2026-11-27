@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc1.lc1200;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem1249 extends LeetcodeProblem {
 
     String minRemoveToMakeValid(String _s) {
-        Stack<Character> stack = new Stack<>();
+        Deque<Character> stack = new ArrayDeque<>();
         int leftParens = 0;
         int rightParens = 0;
         for (char c : _s.toCharArray()) {

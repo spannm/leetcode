@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2741 extends LeetcodeProblem {
 
     int specialPerm(int[] nums) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int n = nums.length;
         int m = 1 << n;
         int[][] f = new int[m][n];

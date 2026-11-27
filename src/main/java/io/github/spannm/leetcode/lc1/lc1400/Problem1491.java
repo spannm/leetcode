@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1491 extends LeetcodeProblem {
 
-    double average(final int[] _salaries) {
-        final int len = _salaries.length;
+    double average(int[] _salaries) {
+        int len = _salaries.length;
         int min = Integer.MAX_VALUE;
         int max = 0;
         int sum = 0;

@@ -2,7 +2,8 @@ package io.github.spannm.leetcode.lc1.lc1200;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem1265 extends LeetcodeProblem {
 
@@ -13,9 +14,9 @@ class Problem1265 extends LeetcodeProblem {
     }
 
     void printLinkedListInReverse(IImmutableListNode _head) {
-        Stack<IImmutableListNode> stack = new Stack<>();
+        Deque<IImmutableListNode> stack = new ArrayDeque<>();
         while (_head != null) {
-            stack.add(_head);
+            stack.push(_head);
             _head = _head.getNext();
         }
         while (!stack.isEmpty()) {

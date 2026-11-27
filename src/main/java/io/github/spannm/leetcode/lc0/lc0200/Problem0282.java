@@ -27,13 +27,13 @@ class Problem0282 extends LeetcodeProblem {
             if (_pos == 0) {
                 dfs(_res, _sb.append(curr), _num, i + 1, _target, curr, curr);
             } else {
-                dfs(_res, _sb.append("+").append(curr), _num, i + 1, _target, _prev + curr, curr);
+                dfs(_res, _sb.append('+').append(curr), _num, i + 1, _target, _prev + curr, curr);
                 _sb.setLength(len);
 
-                dfs(_res, _sb.append("-").append(curr), _num, i + 1, _target, _prev - curr, -curr);
+                dfs(_res, _sb.append('-').append(curr), _num, i + 1, _target, _prev - curr, -curr);
                 _sb.setLength(len);
 
-                dfs(_res, _sb.append("*").append(curr), _num, i + 1, _target, _prev - _multi + _multi * curr, _multi * curr);
+                dfs(_res, _sb.append('*').append(curr), _num, i + 1, _target, _prev - _multi + _multi * curr, _multi * curr);
             }
             _sb.setLength(len);
         }

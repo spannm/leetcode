@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc1.lc1800;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 /**
@@ -20,7 +21,7 @@ class Problem1878 extends LeetcodeProblem {
                 s2[i][j] = s2[i - 1][j + 1] + grid[i - 1][j - 1];
             }
         }
-        TreeSet<Integer> ss = new TreeSet<>();
+        NavigableSet<Integer> ss = new TreeSet<>();
         for (int i = 1; i <= m; i++) {
             for (int j = 1; j <= n; j++) {
                 int l = Math.min(Math.min(i - 1, m - i), Math.min(j - 1, n - j));

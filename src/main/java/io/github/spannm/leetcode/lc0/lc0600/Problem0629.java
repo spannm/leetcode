@@ -4,13 +4,14 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 class Problem0629 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int kInversePairs(int _n, int _k) {
-        int mod = 1000000007;
         if (_k > _n * (_n - 1) / 2 || _k < 0) {
             return 0;
         } else if (_k == 0 || _k == _n * (_n - 1) / 2) {
             return 1;
         }
+        int mod = 1000000007;
         long[][] dp = new long[_n + 1][_k + 1];
         dp[2][0] = 1;
         dp[2][1] = dp[2][0];

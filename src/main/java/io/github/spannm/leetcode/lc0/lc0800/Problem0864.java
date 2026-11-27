@@ -13,12 +13,12 @@ class Problem0864 extends LeetcodeProblem {
     static final char START = '@';
     static final char WALL  = '#';
 
-    static int shortestPathAllKeys(final String[] _grid) {
+    static int shortestPathAllKeys(String[] _grid) {
 
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length();
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length();
 
-        final Map<Character, Integer> keyBitMap = new HashMap<>();
+        Map<Character, Integer> keyBitMap = new HashMap<>();
         int bitStart = 0;
 
         for (String s : _grid) {
@@ -44,7 +44,7 @@ class Problem0864 extends LeetcodeProblem {
             }
         }
 
-        final Queue<int[]> q = new LinkedList<>();
+        Queue<int[]> q = new LinkedList<>();
         q.add(start);
         int step = 0;
 
@@ -52,9 +52,9 @@ class Problem0864 extends LeetcodeProblem {
             int sz = q.size();
 
             for (int k = 0; k < sz; k++) {
-                final int[] curr = q.poll();
-                final int row = curr[0];
-                final int col = curr[1];
+                int[] curr = q.poll();
+                int row = curr[0];
+                int col = curr[1];
                 int mask = curr[2];
 
                 if (row < 0 || row >= rowCount || col < 0 || col >= colCount) {

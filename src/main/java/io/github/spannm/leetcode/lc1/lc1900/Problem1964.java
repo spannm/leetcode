@@ -8,11 +8,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1964 extends LeetcodeProblem {
 
-    static int[] longestObstacleCourseAtEachPosition(final int[] _obstacles) {
-        final int nbObstacles = _obstacles.length;
+    static int[] longestObstacleCourseAtEachPosition(int[] _obstacles) {
+        int nbObstacles = _obstacles.length;
 
-        final int[] incrSubseq = new int[nbObstacles];
-        final int[] results = new int[nbObstacles];
+        int[] incrSubseq = new int[nbObstacles];
+        int[] results = new int[nbObstacles];
 
         int pos = 0;
 

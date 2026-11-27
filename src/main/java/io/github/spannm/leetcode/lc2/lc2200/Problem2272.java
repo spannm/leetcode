@@ -12,14 +12,14 @@ import java.util.TreeMap;
  */
 class Problem2272 extends LeetcodeProblem {
 
-    int largestVariance(final String _s) {
-        final Map<Character, Integer> freq = new TreeMap<>();
+    int largestVariance(String _s) {
+        Map<Character, Integer> freq = new TreeMap<>();
         for (char c : _s.toCharArray()) {
             freq.put(c, freq.getOrDefault(c, 0) + 1);
         }
 
         int max = 0;
-        final Set<Character> chars = freq.keySet();
+        Set<Character> chars = freq.keySet();
         for (char c1 : chars) {
             for (char c2 : chars) {
                 if (c1 == c2) {

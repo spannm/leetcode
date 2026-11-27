@@ -11,7 +11,7 @@ class Problem1889 extends LeetcodeProblem {
 
     int minWastedSpace(int[] packages, int[][] boxes) {
         int n = packages.length;
-        final long inf = 1L << 62;
+        long inf = 1L << 62;
         Arrays.sort(packages);
         long ans = inf;
         for (var box : boxes) {
@@ -35,7 +35,7 @@ class Problem1889 extends LeetcodeProblem {
         for (int p : packages) {
             s += p;
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         return (int) ((ans - s) % mod);
     }
 

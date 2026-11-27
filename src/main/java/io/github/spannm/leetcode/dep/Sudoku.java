@@ -116,19 +116,19 @@ public class Sudoku {
 
             name = _name;
 
-            final int rowCount = _board.length;
+            int rowCount = _board.length;
 
             // check row count is equal to size
             if (rowCount != BOARD_SIZE) {
-                throw new SudokuException("Board's row count must equal " + BOARD_SIZE);
+                throw new SudokuException(String.format("Board's row count must equal %d", BOARD_SIZE));
             }
 
             // check board is a square (number rows == number columns)
             if (Arrays.stream(_board).anyMatch(row -> row.length != rowCount)) {
-                throw new SudokuException("Board's column counts must be equal to " + rowCount);
+                throw new SudokuException(String.format("Board's column counts must be equal to %d", rowCount));
             }
 
-            final int size = _board.length;
+            int size = _board.length;
 
             Field[][] board = new Field[size][];
             for (int row = 0; row < size; row++) {
@@ -150,7 +150,7 @@ public class Sudoku {
 
             List<Column> cols = new ArrayList<>(BOARD_SIZE);
             for (int colIdx = 0; colIdx < size; colIdx++) {
-                final int finColIdx = colIdx;
+                int finColIdx = colIdx;
                 List<Field> col = java.util.stream.IntStream.range(0, size).mapToObj(i -> board[i][finColIdx]).toList();
                 cols.add(new Column((char) (colIdx + 1), col));
             }
@@ -256,11 +256,11 @@ public class Sudoku {
         Area(char _itemNo, Collection<Field> _fields) {
             itemNo = _itemNo;
             if (_fields == null || _fields.size() != BOARD_SIZE) {
-                throw new SudokuException(BOARD_SIZE + " values required");
+                throw new SudokuException(String.format("%d values required", BOARD_SIZE));
             } else {
                 List<Field> nonNullValues = _fields.stream().filter(Field::hasValue).toList();
                 if (nonNullValues.size() != new HashSet<>(nonNullValues).size()) {
-                    throw new SudokuException("Values contain duplicates in " + getClass().getSimpleName() + " " + getItemNo() + ": " + _fields);
+                    throw new SudokuException(String.format("Values contain duplicates in %s %s: %s", getClass().getSimpleName(), getItemNo(), _fields));
                 }
             }
 
@@ -391,14 +391,14 @@ public class Sudoku {
 
         static Integer requireValue(Integer _value) {
             if (_value == null || _value < 1 || _value > BOARD_SIZE) {
-                throw new SudokuException("Invalid value: " + _value);
+                throw new SudokuException(String.format("Invalid value: %s", _value));
             }
             return _value;
         }
 
         <T extends Area> void setArea(Class<T> _class, T _sudokuArea) {
             if (areas.containsKey(_class)) {
-                throw new SudokuException(_class.getSimpleName() + " already set: " + areas.get(_class));
+                throw new SudokuException(String.format("%s already set: %s", _class.getSimpleName(), areas.get(_class)));
             }
             areas.put(_class, _sudokuArea);
         }
@@ -511,17 +511,17 @@ public class Sudoku {
                         .append(lineSeparator)
                         .append("  ┌─────")
                         .append("┬─────".repeat(8))
-                        .append("┐")
+                        .append('┐')
                         .append(lineSeparator);
                 }
 
                 sb.append("  │     ")
                     .append("│     ".repeat(8))
-                    .append("│")
+                    .append('│')
                     .append(lineSeparator)
 
                     .append(row.getItemNo())
-                    .append(" ");
+                    .append(' ');
 
                 for (int colIdx = 0; colIdx < row.getFields().size(); colIdx++) {
                     Sudoku.Field fld = row.getFields().get(colIdx);
@@ -535,18 +535,18 @@ public class Sudoku {
                     }
 
                 }
-                sb.append("│")
+                sb.append('│')
                     .append(lineSeparator)
 
                     .append("  │     ")
                     .append("│     ".repeat(8))
-                    .append("│")
+                    .append('│')
                     .append(lineSeparator);
 
                 if (rowIdx < nbRows - 1) {
                     sb.append("  ├─────")
                         .append("┼─────".repeat(8))
-                        .append("┤")
+                        .append('┤')
                         .append(lineSeparator);
                 }
 
@@ -554,7 +554,7 @@ public class Sudoku {
 
             sb.append("  └─────")
                 .append("┴─────".repeat(8))
-                .append("┘")
+                .append('┘')
                 .append(lineSeparator);
 
             return sb.toString();

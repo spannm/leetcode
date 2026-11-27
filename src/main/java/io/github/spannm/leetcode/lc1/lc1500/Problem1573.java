@@ -22,7 +22,7 @@ class Problem1573 extends LeetcodeProblem {
         if (m != 0) {
             return 0;
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         if (cnt == 0) {
             return (int) ((n - 1L) * (n - 2) / 2 % mod);
         }

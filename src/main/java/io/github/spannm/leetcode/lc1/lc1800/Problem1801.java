@@ -51,7 +51,7 @@ class Problem1801 extends LeetcodeProblem {
             }
         }
         long ans = 0;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         while (!buy.isEmpty()) {
             ans += buy.poll()[1];
         }

@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1334 extends LeetcodeProblem {
 
     int findTheCity(int n, int[][] edges, int distanceThreshold) {
-        final int inf = 1 << 29;
+        int inf = 1 << 29;
         int[][] g = new int[n][n];
         for (var e : g) {
             Arrays.fill(e, inf);

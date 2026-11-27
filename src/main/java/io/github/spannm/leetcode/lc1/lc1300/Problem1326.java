@@ -8,7 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1326 extends LeetcodeProblem {
 
-    int minTaps(final int _n, int[] _ranges) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int minTaps(int _n, int[] _ranges) {
         int[] jumps = new int[_n + 1];
         for (int i = 0; i <= _n; i++) {
             int l = Math.max(0, i - _ranges[i]);

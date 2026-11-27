@@ -16,17 +16,17 @@ class Problem1654 extends LeetcodeProblem {
         }
         Deque<int[]> q = new ArrayDeque<>();
         q.offer(new int[] {0, 1});
-        final int n = 6000;
+        int n = 6000;
         boolean[][] vis = new boolean[n][2];
         vis[0][1] = true;
         for (int ans = 0; !q.isEmpty(); ++ans) {
             for (int t = q.size(); t > 0; t--) {
                 var p = q.poll();
                 int i = p[0];
-                int k = p[1];
                 if (i == x) {
                     return ans;
                 }
+                int k = p[1];
                 List<int[]> nxt = new ArrayList<>();
                 nxt.add(new int[] {i + a, 1});
                 if ((k & 1) == 1) {

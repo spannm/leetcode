@@ -18,11 +18,9 @@ class Problem2279 extends LeetcodeProblem {
         }
         Arrays.sort(delta);
         for (int i = 0; i < _capacity.length; i++) {
-            if (delta[i] != 0) {
-                if (_additionalRocks >= delta[i]) {
-                    ans++;
-                    _additionalRocks -= delta[i];
-                }
+            if (delta[i] != 0 && _additionalRocks >= delta[i]) {
+                ans++;
+                _additionalRocks -= delta[i];
             }
         }
         return ans;

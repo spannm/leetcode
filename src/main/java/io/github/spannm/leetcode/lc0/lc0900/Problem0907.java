@@ -37,7 +37,7 @@ class Problem0907 extends LeetcodeProblem {
             }
             stk.push(i);
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         long ans = 0;
         for (int i = 0; i < len; i++) {
             ans += (long) (i - left[i]) * (right[i] - i) % mod * _arr[i] % mod;

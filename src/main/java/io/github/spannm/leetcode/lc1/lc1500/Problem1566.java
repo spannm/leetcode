@@ -7,7 +7,7 @@ import java.util.Arrays;
 class Problem1566 extends LeetcodeProblem {
 
     boolean containsPattern(int[] _arr, int _m, int _k) {
-        final int len = _arr.length;
+        int len = _arr.length;
         for (int i = 0; i < len - _m; i++) {
             int[] pattern = Arrays.copyOfRange(_arr, i, i + _m);
             int times = 1;

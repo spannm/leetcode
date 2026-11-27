@@ -20,7 +20,7 @@ class Problem2130 extends LeetcodeProblem {
             curr = curr.next;
         }
 
-        final int len = values.size();
+        int len = values.size();
         int sum = 0;
         for (int i = 0; i < len / 2; i++) {
             sum = Math.max(sum, values.get(i) + values.get(len - 1 - i));

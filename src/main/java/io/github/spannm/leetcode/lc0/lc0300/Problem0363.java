@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc0.lc0300;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 class Problem0363 extends LeetcodeProblem {
@@ -22,7 +23,7 @@ class Problem0363 extends LeetcodeProblem {
 
             for (int j = i; j >= 0; j--) {
                 int val = 0;
-                TreeSet<Integer> set = new TreeSet<>();
+                NavigableSet<Integer> set = new TreeSet<>();
                 set.add(0);
 
                 for (int p = 0; p < n; p++) {

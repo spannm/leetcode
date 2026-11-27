@@ -9,7 +9,7 @@ import java.util.Arrays;
  */
 class Problem2551 extends LeetcodeProblem {
 
-    long putMarbles(final int[] _weights, final int _nbBags) {
+    long putMarbles(int[] _weights, int _nbBags) {
         int n = _weights.length - 1;
         long[] w2 = new long[n];
         for (int i = 0; i < w2.length; i++) {

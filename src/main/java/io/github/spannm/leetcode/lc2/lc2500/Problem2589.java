@@ -24,7 +24,8 @@ class Problem2589 extends LeetcodeProblem {
             for (int i = end; i >= start && duration > 0; i--) {
                 if (vis[i] == 0) {
                     duration--;
-                    ans += vis[i] = 1;
+                    vis[i] = 1;
+                    ans++;
                 }
             }
         }

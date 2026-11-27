@@ -10,15 +10,15 @@ import java.util.Arrays;
 class Problem1140 extends LeetcodeProblem {
 
     static int stoneGameII(int[] _piles) {
-        final int len = _piles.length;
-        final int[] prefixSum = new int[len];
+        int len = _piles.length;
+        int[] prefixSum = new int[len];
         prefixSum[len - 1] = _piles[len - 1];
 
         for (int i = len - 2; i >= 0; i--) {
             prefixSum[i] = prefixSum[i + 1] + _piles[i];
         }
 
-        final int[][] memo = new int[len][len];
+        int[][] memo = new int[len][len];
         for (int[] row : memo) {
             Arrays.fill(row, -1);
         }

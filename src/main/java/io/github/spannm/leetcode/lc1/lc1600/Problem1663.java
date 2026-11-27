@@ -10,14 +10,14 @@ class Problem1663 extends LeetcodeProblem {
         while (balance > 0) {
             if (balance > 25) {
                 balance -= 25;
-                sb.append("z");
+                sb.append('z');
                 _n--;
             } else {
                 char str = (char) ('a' + balance);
                 sb.append(str);
                 _n--;
                 while (_n > 0) {
-                    sb.append("a");
+                    sb.append('a');
                     _n--;
                 }
                 break;

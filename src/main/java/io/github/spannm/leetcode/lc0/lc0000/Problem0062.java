@@ -9,7 +9,8 @@ import java.util.Arrays;
  */
 class Problem0062 extends LeetcodeProblem {
 
-    int uniquePaths(final int _rows, final int _cols) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int uniquePaths(int _rows, int _cols) {
         int[][] dp = new int[_rows][_cols];
         Arrays.stream(dp).forEach(a -> Arrays.fill(a, 1));
 

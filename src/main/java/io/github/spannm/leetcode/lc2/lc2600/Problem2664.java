@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 import java.util.Arrays;
 
 /**
- * 2664. The Knight’s Tour.
+ * 2664. The Knight's Tour.
  */
 class Problem2664 extends LeetcodeProblem {
 

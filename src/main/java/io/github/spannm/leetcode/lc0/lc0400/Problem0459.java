@@ -8,18 +8,17 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0459 extends LeetcodeProblem {
 
     boolean repeatedSubstringPattern(String _s) {
-        final int len = _s.length();
+        int len = _s.length();
 
         for (int sublen = len / 2; sublen > 0; sublen--) {
-            if (len % sublen == 0) {
-                if (_s.charAt(0) == _s.charAt(sublen)) { // compare leftmost chars of candidates
-                    if (_s.charAt(sublen - 1) == _s.charAt(len - 1)) { // compare rightmost chars of candidates
-                        String str = _s.substring(0, sublen); // first substring
-                        int repeatCount = len / sublen;
-                        if (str.repeat(repeatCount).equals(_s)) { // compare repeated substring to input
-                            return true;
-                        }
-                    }
+            // compare leftmost and rightmost chars of candidates first
+            if (len % sublen == 0
+                && _s.charAt(0) == _s.charAt(sublen)
+                && _s.charAt(sublen - 1) == _s.charAt(len - 1)) {
+                String str = _s.substring(0, sublen); // first substring
+                int repeatCount = len / sublen;
+                if (str.repeat(repeatCount).equals(_s)) { // compare repeated substring to input
+                    return true;
                 }
             }
         }

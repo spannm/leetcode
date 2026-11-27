@@ -23,7 +23,7 @@ class Problem1787 extends LeetcodeProblem {
             size[j]++;
         }
         int[] f = new int[n];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         Arrays.fill(f, inf);
         f[0] = 0;
         for (int i = 0; i < k; i++) {

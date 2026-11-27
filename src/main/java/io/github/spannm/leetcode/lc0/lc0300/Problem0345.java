@@ -8,12 +8,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0345 extends LeetcodeProblem {
 
     String reverseVowels(String _s) {
-        final int len = _s.length();
+        int len = _s.length();
         if (len < 2) {
             return _s;
         }
         int ri = len - 1; // index from right
-        final char[] chars = _s.toCharArray();
+        char[] chars = _s.toCharArray();
         for (int li = 0; li < ri; li++) {
             char leftChar = chars[li];
             if (isVowel(leftChar)) {

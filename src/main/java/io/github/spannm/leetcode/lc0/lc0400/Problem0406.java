@@ -16,7 +16,7 @@ class Problem0406 extends LeetcodeProblem {
         for (int[] ppl : _people) {
             list.add(ppl[1], ppl);
         }
-        return list.toArray(new int[_people.length][]);
+        return list.toArray(new int[0][]);
     }
 
 }

@@ -9,7 +9,7 @@ class Problem0505 extends LeetcodeProblem {
 
     int shortestDistance(int[][] _maze, int[] _start, int[] _destination) {
 
-        final int[] directions = new int[] {-1, 0, 1, 0, -1};
+        int[] directions = new int[] {-1, 0, 1, 0, -1};
         Queue<Point> queue = new LinkedList<>();
         queue.offer(new Point(_start[0], _start[1], 0));
         int nbRows = _maze.length;

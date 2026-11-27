@@ -7,7 +7,7 @@ import java.util.Map;
 
 class Problem2227 extends LeetcodeProblem {
 
-    static class Encrypter {
+    static final class Encrypter {
         private final Map<Character, String> mp  = new HashMap<>();
         private final Map<String, Integer>   cnt = new HashMap<>();
 

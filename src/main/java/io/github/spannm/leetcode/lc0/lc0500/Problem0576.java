@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0576 extends LeetcodeProblem {
 
     int findPaths(int _x, int _y, int _maxMove, int _startRow, int _startColumn) {
-        final int mod = 1000000000 + 7;
+        int mod = 1000000000 + 7;
         int[][] dp = new int[_x][_y];
         dp[_startRow][_startColumn] = 1;
         int count = 0;

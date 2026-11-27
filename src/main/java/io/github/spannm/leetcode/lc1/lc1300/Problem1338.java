@@ -21,7 +21,7 @@ class Problem1338 extends LeetcodeProblem {
         while (sum < _arr.length / 2) {
             sum += list.get(i++);
         }
-        return i--;
+        return i;
     }
 
 }

@@ -21,6 +21,7 @@ class Problem0779 extends LeetcodeProblem {
         }
     }
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int kthGrammar2(int _n, int _k) {
         List<List<Integer>> lists = new ArrayList<>();
         lists.add(List.of(0));

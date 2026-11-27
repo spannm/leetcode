@@ -12,15 +12,15 @@ import java.util.stream.IntStream;
  */
 class Problem2542 extends LeetcodeProblem {
 
-    static long maxScore(final int[] _nums1, final int[] _nums2, final int _k) {
-        final int len = _nums1.length;
-        final int[][] pairs = new int[len][2];
+    static long maxScore(int[] _nums1, int[] _nums2, int _k) {
+        int len = _nums1.length;
+        int[][] pairs = new int[len][2];
         for (int i = 0; i < len; i++) {
             pairs[i] = new int[] {_nums1[i], _nums2[i]};
         }
         Arrays.sort(pairs, (a, b) -> b[1] - a[1]);
 
-        final Queue<Integer> topKHeap = new PriorityQueue<>();
+        Queue<Integer> topKHeap = new PriorityQueue<>();
         long topKSum = IntStream.range(0, _k).mapToLong(i -> {
             topKHeap.add(pairs[i][0]);
             return pairs[i][0];

@@ -75,10 +75,10 @@ class Problem2479 extends LeetcodeProblem {
             Trie node = this;
             long res = 0;
             for (int i = 47; i >= 0; i--) {
-                int v = (int) (x >> i) & 1;
                 if (node == null) {
                     return res;
                 }
+                int v = (int) (x >> i) & 1;
                 if (node.children[v ^ 1] != null) {
                     res = res << 1 | 1;
                     node = node.children[v ^ 1];

@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0542 extends LeetcodeProblem {
 
     int[][] updateMatrix(int[][] _matrix) {
-        final int nbRows = _matrix.length;
-        final int nbCols = _matrix[0].length;
+        int nbRows = _matrix.length;
+        int nbCols = _matrix[0].length;
 
         int[][] ret = new int[nbRows][nbCols];
         int[][] dirs = new int[][] {{-1, 0}, {0, -1}};

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2750 extends LeetcodeProblem {
 
     int numberOfGoodSubarraySplits(int[] nums) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int ans = 1;
         int j = -1;
         for (int i = 0; i < nums.length; i++) {

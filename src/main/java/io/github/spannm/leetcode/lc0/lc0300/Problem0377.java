@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0377 extends LeetcodeProblem {
 
-    int combinationSum4(int[] _nums, final int _target) {
-        final int dpLen = _target + 1;
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int combinationSum4(int[] _nums, int _target) {
+        int dpLen = _target + 1;
         int[] dp = new int[dpLen];
         dp[0] = 1;
 

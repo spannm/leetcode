@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2400 extends LeetcodeProblem {
 
+    private static final int MOD = (int) 1e9 + 7;
+
     private Integer[][] f;
-    private final int   mod = (int) 1e9 + 7;
 
     int numberOfWays(int startPos, int endPos, int k) {
         f = new Integer[k + 1][k + 1];
@@ -26,8 +27,9 @@ class Problem2400 extends LeetcodeProblem {
             return f[i][j];
         }
         int ans = dfs(i + 1, j - 1) + dfs(Math.abs(i - 1), j - 1);
-        ans %= mod;
-        return f[i][j] = ans;
+        ans %= MOD;
+        f[i][j] = ans;
+        return f[i][j];
     }
 
 }

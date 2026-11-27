@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem0135 extends LeetcodeProblem {
 
     int candy(int[] _ratings) {
-        final int len = _ratings.length;
+        int len = _ratings.length;
         int[] candies = new int[len];
         Arrays.fill(candies, 1);
 

@@ -2,20 +2,21 @@ package io.github.spannm.leetcode.lc0.lc0300;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0388 extends LeetcodeProblem {
 
     int lengthLongestPath(String _input) {
         int maxLen = 0;
         int currDirLen = 0;
-        int currLvl = 0;
+        int currLvl;
         int nextLvl = 0;
         boolean isFile = false;
         Character period = '.';
         Character space = ' ';
         int i = 0;
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
 
         while (i < _input.length()) {
             currLvl = nextLvl;
@@ -58,10 +59,8 @@ class Problem0388 extends LeetcodeProblem {
                         j++;
                     }
                 }
-            } else if (nextLvl == currLvl) {
-                if (!isFile && !stack.isEmpty()) {
-                    currDirLen -= stack.pop();
-                }
+            } else if (nextLvl == currLvl && !isFile && !stack.isEmpty()) {
+                currDirLen -= stack.pop();
             }
 
             if (nextLvl == 0) {

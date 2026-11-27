@@ -5,6 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem0218 extends LeetcodeProblem {
@@ -22,7 +23,7 @@ class Problem0218 extends LeetcodeProblem {
         Arrays.sort(bps);
 
         List<List<Integer>> result = new ArrayList<>();
-        TreeMap<Integer, Integer> tmap = new TreeMap<>();
+        NavigableMap<Integer, Integer> tmap = new TreeMap<>();
         tmap.put(0, 1);
         int prevMaxH = 0;
         for (BuildingPoint bp : bps) {

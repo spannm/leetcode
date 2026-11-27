@@ -22,7 +22,7 @@ class Problem1396 extends LeetcodeProblem {
 
         void checkIn(int _id, String _stationName, int _time) {
             if (checkins.containsKey(_id)) {
-                throw new IllegalArgumentException(_id + " already checked in");
+                throw new IllegalArgumentException(String.format("%d already checked in", _id));
             }
             checkins.put(_id, new Checkin(_id, _stationName, _time));
             times.computeIfAbsent(_stationName, k -> new LinkedHashMap<>());
@@ -31,7 +31,7 @@ class Problem1396 extends LeetcodeProblem {
         void checkOut(int _id, String _stationName, int _time) {
             Checkin checkin = checkins.remove(_id);
             if (checkin == null) {
-                throw new IllegalArgumentException(_id + " not checked in");
+                throw new IllegalArgumentException(String.format("%d not checked in", _id));
             }
             times.get(checkin.stationName).computeIfAbsent(_stationName, k -> new ArrayList<>());
             times.get(checkin.stationName).get(_stationName).add(_time - checkin.time);

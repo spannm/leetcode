@@ -23,11 +23,10 @@ class Problem0993 extends LeetcodeProblem {
                 if (current.right != null) {
                     queue.offer(current.right);
                 }
-                if (current.left != null && current.right != null) {
-                    if (current.left.val == _x && current.right.val == _y
-                        || current.left.val == _y && current.right.val == _x) {
-                        return false;
-                    }
+                if (current.left != null && current.right != null
+                    && (current.left.val == _x && current.right.val == _y
+                        || current.left.val == _y && current.right.val == _x)) {
+                    return false;
                 }
             }
             if (checkQueue(queue, _x, _y)) {

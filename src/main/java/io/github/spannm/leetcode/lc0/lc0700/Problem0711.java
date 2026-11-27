@@ -70,12 +70,12 @@ class Problem0711 extends LeetcodeProblem {
         Arrays.sort(shapes, (a, b) -> {
             for (int k = 0; k < a.size(); k++) {
                 int i1 = a.get(k)[0];
-                int j1 = a.get(k)[1];
                 int i2 = b.get(k)[0];
-                int j2 = b.get(k)[1];
                 if (i1 != i2) {
                     return i1 - i2;
                 }
+                int j1 = a.get(k)[1];
+                int j2 = b.get(k)[1];
                 if (j1 != j2) {
                     return j1 - j2;
                 }

@@ -23,10 +23,12 @@ class Problem1510 extends LeetcodeProblem {
         }
         for (int j = 1; j <= i / j; j++) {
             if (!dfs(i - j * j)) {
-                return f[i] = true;
+                f[i] = true;
+                return f[i];
             }
         }
-        return f[i] = false;
+        f[i] = false;
+        return f[i];
     }
 
 }

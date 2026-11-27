@@ -11,7 +11,7 @@ import java.util.List;
 class Problem1222 extends LeetcodeProblem {
 
     List<List<Integer>> queensAttacktheKing(int[][] _queens, int[] _king) {
-        final int n = 8;
+        int n = 8;
         var s = new boolean[n][n];
         for (var q : _queens) {
             s[q[0]][q[1]] = true;

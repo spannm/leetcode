@@ -12,11 +12,9 @@ class Problem0820 extends LeetcodeProblem {
         boolean[] removed = new boolean[_words.length];
         for (int j = _words.length - 2; j >= 0; j--) {
             for (int i = j + 1; i < _words.length; i++) {
-                if (!removed[i]) {
-                    if (_words[i].endsWith(_words[j])) {
-                        removed[j] = true;
-                        break;
-                    }
+                if (!removed[i] && _words[i].endsWith(_words[j])) {
+                    removed[j] = true;
+                    break;
                 }
             }
         }

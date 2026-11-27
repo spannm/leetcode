@@ -21,7 +21,7 @@ class Problem0488 extends LeetcodeProblem {
             return 0;
         }
         int result = MAX_COUNT;
-        int need = 0;
+        int need;
         for (int i = 0, j = 0; j < _s.length(); j++) {
             if (_s.charAt(j) == _s.charAt(i)) {
                 continue;

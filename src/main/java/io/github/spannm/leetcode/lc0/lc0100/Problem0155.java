@@ -2,16 +2,17 @@ package io.github.spannm.leetcode.lc0.lc0100;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0155 extends LeetcodeProblem {
 
     static class MinStack {
-        private final Stack<Integer> stack;
+        private final Deque<Integer> stack;
         private int                  min;
 
         MinStack() {
-            stack = new Stack<>();
+            stack = new ArrayDeque<>();
             min = Integer.MAX_VALUE;
         }
 

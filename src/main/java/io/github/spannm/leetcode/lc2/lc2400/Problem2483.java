@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2483 extends LeetcodeProblem {
 
-    int bestClosingTime(final String _customers) {
-        final int nbCustomers = _customers.length();
+    int bestClosingTime(String _customers) {
+        int nbCustomers = _customers.length();
         int[] yes = new int[nbCustomers + 1];
         int[] no = new int[nbCustomers + 1];
 

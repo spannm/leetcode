@@ -9,8 +9,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1456 extends LeetcodeProblem {
 
     int maxVowels(String _str, int _substrLen) {
-        final char[] chars = _str.toCharArray();
-        final int len = chars.length;
+        char[] chars = _str.toCharArray();
+        int len = chars.length;
 
         int cnt = 0; // vowel count of current substring
         int max = 0; // max vowel count encountered
@@ -19,10 +19,8 @@ class Problem1456 extends LeetcodeProblem {
             if (isVowel(chars[i])) {
                 cnt++;
             }
-            if (i >= _substrLen) {
-                if (isVowel(chars[i - _substrLen])) {
-                    cnt--;
-                }
+            if (i >= _substrLen && isVowel(chars[i - _substrLen])) {
+                cnt--;
             }
             max = Math.max(max, cnt);
         }

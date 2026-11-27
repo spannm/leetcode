@@ -9,11 +9,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0034 extends LeetcodeProblem {
 
     int[] searchRange(int[] _nums, int _target) {
-        final int len = _nums.length;
         int[] range = new int[] {-1, -1};
         if (_nums.length == 0) {
             return range;
         }
+        int len = _nums.length;
         int start = 0;
         int end = len - 1;
         while (start + 1 < end) {

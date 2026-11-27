@@ -20,7 +20,8 @@ class Problem2117 extends LeetcodeProblem {
             }
         }
         int c = Math.min(cnt2, cnt5);
-        cnt2 = cnt5 = c;
+        cnt5 = c;
+        cnt2 = cnt5;
         long suf = 1;
         double pre = 1;
         boolean gt = false;

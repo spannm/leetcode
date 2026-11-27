@@ -19,10 +19,10 @@ class Problem2091 extends LeetcodeProblem {
                 minIdx = i;
             }
         }
-        int minDeletions = 0;
         if (_nums.length == 1) {
             return 1;
         }
+        int minDeletions = 0;
         int len = _nums.length - 1;
         int firstIndex = Math.min(maxIdx, minIdx);
         int secondIndex = maxIdx == firstIndex ? minIdx : maxIdx;

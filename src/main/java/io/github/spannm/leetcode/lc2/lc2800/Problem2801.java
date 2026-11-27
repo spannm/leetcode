@@ -9,7 +9,8 @@ import java.math.BigInteger;
  */
 class Problem2801 extends LeetcodeProblem {
 
-    private final int   mod = (int) 1e9 + 7;
+    private static final int MOD = (int) 1e9 + 7;
+
     private String      num;
     private Integer[][] f;
 
@@ -20,7 +21,7 @@ class Problem2801 extends LeetcodeProblem {
         f = new Integer[high.length() + 1][10];
         num = new BigInteger(low).subtract(BigInteger.ONE).toString();
         int b = dfs(0, -1, true, true);
-        return (a - b + mod) % mod;
+        return (a - b + MOD) % MOD;
     }
 
     private int dfs(int pos, int pre, boolean lead, boolean limit) {
@@ -38,7 +39,7 @@ class Problem2801 extends LeetcodeProblem {
             } else if (pre == -1 || Math.abs(pre - i) == 1) {
                 ans += dfs(pos + 1, i, false, limit && i == up);
             }
-            ans %= mod;
+            ans %= MOD;
         }
         if (!lead && !limit) {
             f[pos][pre] = ans;

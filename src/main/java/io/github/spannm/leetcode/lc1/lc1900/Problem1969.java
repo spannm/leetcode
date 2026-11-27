@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1969 extends LeetcodeProblem {
 
     int minNonZeroProduct(int p) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         long a = ((1L << p) - 1) % mod;
         long b = qpow(((1L << p) - 2) % mod, (1L << p - 1) - 1, mod);
         return (int) (a * b % mod);

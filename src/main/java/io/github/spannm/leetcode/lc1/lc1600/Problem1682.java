@@ -31,7 +31,7 @@ class Problem1682 extends LeetcodeProblem {
         if (f[i][j][x] != -1) {
             return f[i][j][x];
         }
-        int ans = 0;
+        int ans;
         if (s.charAt(i) == s.charAt(j) && s.charAt(i) - 'a' != x) {
             ans = dfs(i + 1, j - 1, s.charAt(i) - 'a') + 2;
         } else {

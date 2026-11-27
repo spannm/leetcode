@@ -8,7 +8,7 @@ import java.util.Set;
 
 class Problem1429 extends LeetcodeProblem {
 
-    static class FirstUnique {
+    static final class FirstUnique {
 
         private final Set<Integer> uniqSet;
         private final Set<Integer> nonUniqSet;

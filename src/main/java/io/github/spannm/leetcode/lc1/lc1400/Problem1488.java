@@ -5,6 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 /**
@@ -16,7 +17,7 @@ class Problem1488 extends LeetcodeProblem {
         int n = rains.length;
         int[] ans = new int[n];
         Arrays.fill(ans, -1);
-        TreeSet<Integer> sunny = new TreeSet<>();
+        NavigableSet<Integer> sunny = new TreeSet<>();
         Map<Integer, Integer> rainy = new HashMap<>();
         for (int i = 0; i < n; i++) {
             int v = rains[i];

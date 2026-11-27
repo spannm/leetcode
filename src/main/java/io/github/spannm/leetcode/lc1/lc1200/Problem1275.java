@@ -12,10 +12,8 @@ class Problem1275 extends LeetcodeProblem {
             } else {
                 board[_moves[i][0]][_moves[i][1]] = "O";
             }
-            if (i > 3) {
-                if (!wins(board).isEmpty()) {
-                    return wins(board);
-                }
+            if (i > 3 && !wins(board).isEmpty()) {
+                return wins(board);
             }
         }
         return _moves.length == 9 ? "Draw" : "Pending";

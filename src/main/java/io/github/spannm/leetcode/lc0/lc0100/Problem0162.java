@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0162 extends LeetcodeProblem {
 
     int findPeakElement(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len == 0) {
             return 0;
         }

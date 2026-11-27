@@ -10,14 +10,14 @@ import java.util.List;
  */
 class Problem0068 extends LeetcodeProblem {
 
-    List<String> fullJustify(String[] _words, final int _maxWidth) {
+    List<String> fullJustify(String[] _words, int _maxWidth) {
         List<List<String>> lines = new ArrayList<>();
         lines.add(new ArrayList<>());
         List<String> currLine = lines.get(0);
         int availWidth = _maxWidth;
         List<String> output = new ArrayList<>();
 
-        final int wordCount = _words.length;
+        int wordCount = _words.length;
 
         for (int w = 0; w < wordCount; w++) {
             String word = _words[w];
@@ -36,16 +36,16 @@ class Problem0068 extends LeetcodeProblem {
                     availWidth = availWidth + lineWordCount - 1;
                     int spaceCount = availWidth / (lineWordCount - 1);
                     int spaceRemain = availWidth % (lineWordCount - 1);
-                    String line = currLine.get(0);
+                    StringBuilder line = new StringBuilder(currLine.get(0));
                     for (int c = 1; c < lineWordCount; c++) {
-                        line += " ".repeat(spaceCount);
+                        line.append(" ".repeat(spaceCount));
                         if (spaceRemain > 0) {
-                            line += " ";
+                            line.append(' ');
                             spaceRemain--;
                         }
-                        line += currLine.get(c);
+                        line.append(currLine.get(c));
                     }
-                    output.add(line);
+                    output.add(line.toString());
                 }
 
                 // start next line

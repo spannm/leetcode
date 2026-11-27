@@ -35,7 +35,7 @@ class Problem0849 extends LeetcodeProblem {
                 break;
             }
         }
-        int maxReach = 0;
+        int maxReach;
         if (_position == 0) {
             maxReach = rightMinDistance;
         } else if (_position == _seats.length - 1) {

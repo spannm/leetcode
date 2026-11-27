@@ -15,7 +15,7 @@ class Problem2260 extends LeetcodeProblem {
         if (_cards == null || _cards.length < 2) {
             return -1;
         }
-        final Map<Integer, Integer> diffs = new HashMap<>();
+        Map<Integer, Integer> diffs = new HashMap<>();
         int min = Integer.MAX_VALUE;
         for (int i = 0; i < _cards.length; i++) {
             if (diffs.containsKey(_cards[i])) {

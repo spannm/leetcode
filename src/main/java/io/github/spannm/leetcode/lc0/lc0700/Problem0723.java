@@ -13,7 +13,9 @@ class Problem0723 extends LeetcodeProblem {
                 int v = Math.abs(_board[i][j]);
                 if (v != 0 && v == Math.abs(_board[i][j + 1]) && v == Math.abs(_board[i][j + 2])) {
 
-                    _board[i][j] = _board[i][j + 1] = _board[i][j + 2] = -v;
+                    _board[i][j] = -v;
+                    _board[i][j + 1] = -v;
+                    _board[i][j + 2] = -v;
                     todo = true;
                 }
             }
@@ -23,7 +25,9 @@ class Problem0723 extends LeetcodeProblem {
             for (int j = 0; j < col; j++) {
                 int v = Math.abs(_board[i][j]);
                 if (v != 0 && v == Math.abs(_board[i + 1][j]) && v == Math.abs(_board[i + 2][j])) {
-                    _board[i + 1][j] = _board[i + 2][j] = _board[i][j] = -v;
+                    _board[i + 1][j] = -v;
+                    _board[i + 2][j] = -v;
+                    _board[i][j] = -v;
                     todo = true;
                 }
             }

@@ -10,6 +10,7 @@ import java.util.Arrays;
  */
 class Problem0725 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     ListNode[] splitListToParts(ListNode _head, int _k) {
         if (_k < 1 || _k > 50) {
             throw new IllegalArgumentException("Invalid number of parts");
@@ -32,7 +33,7 @@ class Problem0725 extends LeetcodeProblem {
             remainder--;
         }
 
-        final ListNode[] split = new ListNode[_k];
+        ListNode[] split = new ListNode[_k];
 
         ListNode currNode = _head;
         ListNode prevNode = _head;

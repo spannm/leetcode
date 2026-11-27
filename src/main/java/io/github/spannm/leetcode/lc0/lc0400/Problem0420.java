@@ -8,9 +8,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0420 extends LeetcodeProblem {
 
     int strongPasswordChecker(String _password) {
-        final char[] carr = _password.toCharArray();
-        final int len = carr.length;
-        final int[] arr = new int[len];
+        char[] carr = _password.toCharArray();
+        int len = carr.length;
+        int[] arr = new int[len];
 
         int res = 0;
         int missingLcase = 1;

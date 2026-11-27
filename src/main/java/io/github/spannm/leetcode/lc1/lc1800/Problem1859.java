@@ -16,7 +16,7 @@ class Problem1859 extends LeetcodeProblem {
         StringBuilder sb = new StringBuilder();
         for (String val : map.values()) {
             sb.append(val)
-                .append(" ");
+                .append(' ');
         }
         return sb.substring(0, sb.length() - 1);
     }

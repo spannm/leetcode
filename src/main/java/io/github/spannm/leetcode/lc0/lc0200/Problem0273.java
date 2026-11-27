@@ -14,38 +14,37 @@ class Problem0273 extends LeetcodeProblem {
             return BELOW_10[_num];
         }
 
-        String result = hundredHelper(_num % 1000);
+        StringBuilder result = new StringBuilder(hundredHelper(_num % 1000));
         _num = _num / 1000;
         int i = 0;
         while (i < 3 && _num > 0) {
             if (_num % 1000 > 0) {
-                result = hundredHelper(_num % 1000) + OVER_1000[i] + " " + result;
+                result.insert(0, hundredHelper(_num % 1000) + OVER_1000[i] + " ");
             }
             _num = _num / 1000;
             i++;
         }
 
-        return result.trim();
+        return result.toString().trim();
     }
 
     static String hundredHelper(int _num) {
-        String nstr = "";
+        StringBuilder nstr = new StringBuilder();
         if (_num >= 100) {
-            nstr = BELOW_10[_num / 100] + " Hundred ";
+            nstr.append(BELOW_10[_num / 100]).append(" Hundred ");
         }
         _num = _num % 100;
         if (_num >= 20) {
+            nstr.append(BELOW_100[_num / 10 - 2]).append(' ');
             if (_num % 10 != 0) {
-                nstr = nstr + BELOW_100[_num / 10 - 2] + " " + BELOW_10[_num % 10] + " ";
-            } else {
-                nstr = nstr + BELOW_100[_num / 10 - 2] + " ";
+                nstr.append(BELOW_10[_num % 10]).append(' ');
             }
         } else if (_num >= 10) {
-            nstr = nstr + BELOW_20[_num % 10] + " ";
+            nstr.append(BELOW_20[_num % 10]).append(' ');
         } else if (_num > 0) {
-            nstr = nstr + BELOW_10[_num] + " ";
+            nstr.append(BELOW_10[_num]).append(' ');
         }
-        return nstr;
+        return nstr.toString();
     }
 
 }

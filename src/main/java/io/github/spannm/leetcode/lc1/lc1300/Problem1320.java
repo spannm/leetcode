@@ -11,7 +11,7 @@ class Problem1320 extends LeetcodeProblem {
 
     int minimumDistance(String word) {
         int n = word.length();
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[][][] f = new int[n][26][26];
         for (int[][] g : f) {
             for (int[] h : g) {

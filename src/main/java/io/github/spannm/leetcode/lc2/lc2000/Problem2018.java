@@ -9,11 +9,10 @@ class Problem2018 extends LeetcodeProblem {
         int n = _board[0].length;
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
-                if (_board[i][j] == ' ' || _board[i][j] == _word.charAt(0)) {
-                    if (canPlaceTopDown(_word, _board, i, j) || canPlaceLeftRight(_word, _board, i, j)
-                        || canPlaceBottomUp(_word, _board, i, j) || canPlaceRightLeft(_word, _board, i, j)) {
-                        return true;
-                    }
+                if ((_board[i][j] == ' ' || _board[i][j] == _word.charAt(0))
+                    && (canPlaceTopDown(_word, _board, i, j) || canPlaceLeftRight(_word, _board, i, j)
+                        || canPlaceBottomUp(_word, _board, i, j) || canPlaceRightLeft(_word, _board, i, j))) {
+                    return true;
                 }
             }
         }

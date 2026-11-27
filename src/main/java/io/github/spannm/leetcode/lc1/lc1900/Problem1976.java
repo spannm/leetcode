@@ -13,10 +13,9 @@ class Problem1976 extends LeetcodeProblem {
     private static final int  MOD = (int) 1e9 + 7;
 
     int countPaths(int n, int[][] roads) {
-        final long[][] g = new long[n][n];
-        final long[] dist = new long[n];
-        final long[] w = new long[n];
-        final boolean[] vis = new boolean[n];
+        long[][] g = new long[n][n];
+        long[] dist = new long[n];
+        long[] w = new long[n];
         for (int i = 0; i < n; i++) {
             Arrays.fill(g[i], INF);
             Arrays.fill(dist, INF);
@@ -31,6 +30,7 @@ class Problem1976 extends LeetcodeProblem {
         g[0][0] = 0;
         dist[0] = 0;
         w[0] = 1;
+        boolean[] vis = new boolean[n];
         for (int i = 0; i < n; i++) {
             int t = -1;
             for (int j = 0; j < n; j++) {

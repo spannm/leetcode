@@ -17,7 +17,7 @@ class Problem1675 extends LeetcodeProblem {
         if (_nums == null) {
             return 0;
         }
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len <= 1) {
             return 0;
         }
@@ -30,7 +30,7 @@ class Problem1675 extends LeetcodeProblem {
         }
 
         // sorted set (no dups)
-        final SortedSet<Integer> set = IntStream.of(_nums).boxed().collect(Collectors.toCollection(TreeSet<Integer>::new));
+        SortedSet<Integer> set = IntStream.of(_nums).boxed().collect(Collectors.toCollection(TreeSet<Integer>::new));
         int deviation = set.last() - set.first();
 
         while (set.last() % 2 == 0) { // even

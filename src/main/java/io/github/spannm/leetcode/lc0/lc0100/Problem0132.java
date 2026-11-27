@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0132 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minCut(String _str) {
-        final int len = _str.length();
+        int len = _str.length();
         char[] chars = _str.toCharArray();
         boolean[][] dp = new boolean[len][len];
         int[] cut = new int[len];

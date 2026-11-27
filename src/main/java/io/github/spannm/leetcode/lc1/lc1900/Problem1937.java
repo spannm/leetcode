@@ -10,7 +10,7 @@ class Problem1937 extends LeetcodeProblem {
     long maxPoints(int[][] points) {
         int n = points[0].length;
         long[] f = new long[n];
-        final long inf = 1L << 60;
+        long inf = 1L << 60;
         for (int[] p : points) {
             long[] g = new long[n];
             long lmx = -inf;

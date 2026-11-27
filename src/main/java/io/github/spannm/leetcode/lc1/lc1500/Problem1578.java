@@ -10,7 +10,7 @@ class Problem1578 extends LeetcodeProblem {
     int minCost(String _colors, int[] _neededTime) {
         int ans = 0;
         int n = _neededTime.length;
-        for (int i = 0, j = 0; i < n; i = j) {
+        for (int i = 0, j; i < n; i = j) {
             j = i;
             int s = 0;
             int max = 0;

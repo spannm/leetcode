@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc1.lc1600;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableSet;
 
 /**
  * 1606. Find Servers That Handled Most Number of Requests.
@@ -12,7 +13,7 @@ class Problem1606 extends LeetcodeProblem {
     List<Integer> busiestServers(int k, int[] arrival, int[] load) {
         int[] cnt = new int[k];
         Queue<int[]> busy = new PriorityQueue<>(Comparator.comparingInt(a -> a[0]));
-        TreeSet<Integer> free = new TreeSet<>();
+        NavigableSet<Integer> free = new TreeSet<>();
         for (int i = 0; i < k; i++) {
             free.add(i);
         }

@@ -11,7 +11,7 @@ import java.util.List;
  */
 class Problem0113 extends LeetcodeProblem {
 
-    List<List<Integer>> pathSum(final TreeNode _root, final int _sum) {
+    List<List<Integer>> pathSum(TreeNode _root, int _sum) {
         if (_root == null) {
             return List.of();
         }
@@ -26,10 +26,8 @@ class Problem0113 extends LeetcodeProblem {
         if (_root.right != null) {
             dfs(_root.right, _path, _allPaths, _sum - _root.val);
         }
-        if (_root.left == null && _root.right == null) {
-            if (_sum == _root.val) {
-                _allPaths.add(new ArrayList<>(_path));
-            }
+        if (_root.left == null && _root.right == null && _sum == _root.val) {
+            _allPaths.add(new ArrayList<>(_path));
         }
         _path.remove(_path.size() - 1);
         return _allPaths;

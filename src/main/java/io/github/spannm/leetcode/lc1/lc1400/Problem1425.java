@@ -11,7 +11,7 @@ import java.util.Queue;
 class Problem1425 extends LeetcodeProblem {
 
     int constrainedSubsetSum(int[] _nums, int _k) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int[] dp = new int[len];
         int max = _nums[0];
         Queue<Integer> scores = new PriorityQueue<>((a, b) -> dp[b] - dp[a]);

@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1567 extends LeetcodeProblem {
 
     int getMaxLen(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int max = 0;
         for (int i = 0; i < len; i++) {
             if (len - i <= max) {

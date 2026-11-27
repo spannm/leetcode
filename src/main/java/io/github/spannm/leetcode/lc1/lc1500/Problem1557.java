@@ -11,9 +11,9 @@ import java.util.stream.IntStream;
  */
 class Problem1557 extends LeetcodeProblem {
 
-    static List<Integer> findSmallestSetOfVertices(final int _count, final List<List<Integer>> _edges) {
+    static List<Integer> findSmallestSetOfVertices(int _count, List<List<Integer>> _edges) {
         // calculate degree (or valency) of each vertex in the graph (number of edges that are incident to the vertex)
-        final int[] degree = new int[_count];
+        int[] degree = new int[_count];
         _edges.stream().map(e -> e.get(1)).forEach(i -> degree[i]++);
 
         // return list of unreachable vertices

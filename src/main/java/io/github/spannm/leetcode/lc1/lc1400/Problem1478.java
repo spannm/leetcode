@@ -19,7 +19,7 @@ class Problem1478 extends LeetcodeProblem {
             }
         }
         int[][] f = new int[n][k + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int[] e : f) {
             Arrays.fill(e, inf);
         }

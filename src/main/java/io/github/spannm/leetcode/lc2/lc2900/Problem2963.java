@@ -16,7 +16,7 @@ class Problem2963 extends LeetcodeProblem {
         for (int i = 0; i < n; i++) {
             last.put(nums[i], i);
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int j = -1;
         int k = 0;
         for (int i = 0; i < n; i++) {

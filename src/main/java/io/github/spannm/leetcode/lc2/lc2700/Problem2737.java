@@ -11,7 +11,7 @@ import java.util.List;
 class Problem2737 extends LeetcodeProblem {
 
     int minimumDistance(int n, List<List<Integer>> edges, int s, int[] marked) {
-        final int inf = 1 << 29;
+        int inf = 1 << 29;
         int[][] g = new int[n][n];
         for (var e : g) {
             Arrays.fill(e, inf);

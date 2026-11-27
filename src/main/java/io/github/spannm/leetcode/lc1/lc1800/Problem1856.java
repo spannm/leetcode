@@ -45,7 +45,7 @@ class Problem1856 extends LeetcodeProblem {
         for (int i = 0; i < n; i++) {
             ans = Math.max(ans, nums[i] * (s[right[i]] - s[left[i] + 1]));
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         return (int) (ans % mod);
     }
 

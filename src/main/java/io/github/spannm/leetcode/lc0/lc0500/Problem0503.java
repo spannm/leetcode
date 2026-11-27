@@ -2,7 +2,8 @@ package io.github.spannm.leetcode.lc0.lc0500;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0503 extends LeetcodeProblem {
 
@@ -11,7 +12,7 @@ class Problem0503 extends LeetcodeProblem {
             return _nums;
         }
         int len = _nums.length;
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
         for (int i = len - 1; i >= 0; i--) {
             stack.push(i);
 

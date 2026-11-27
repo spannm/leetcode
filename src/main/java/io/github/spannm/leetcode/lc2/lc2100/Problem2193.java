@@ -16,11 +16,12 @@ class Problem2193 extends LeetcodeProblem {
             for (int k = j; k != i; k--) {
                 if (cs[i] == cs[k]) {
                     even = true;
-                    for (; k < j; k++) {
+                    while (k < j) {
                         char t = cs[k];
                         cs[k] = cs[k + 1];
                         cs[k + 1] = t;
                         ans++;
+                        k++;
                     }
                     j--;
                     break;

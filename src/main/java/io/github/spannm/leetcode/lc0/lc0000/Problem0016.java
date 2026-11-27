@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem0016 extends LeetcodeProblem {
 
     int threeSumClosest(int[] _nums, int _target) {
-        final int len = _nums.length;
+        int len = _nums.length;
         Arrays.sort(_nums);
         int sum = _nums[0] + _nums[1] + _nums[2];
         for (int i = 0; i < len - 2; i++) {

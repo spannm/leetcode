@@ -10,7 +10,7 @@ class Problem0888 extends LeetcodeProblem {
     int[] fairCandySwap(int[] _a, int[] _b) {
         int aSum = 0;
         int bSum = 0;
-        int diff = 0;
+        int diff;
         int[] ans = new int[2];
         for (int bar : _a) {
             aSum += bar;

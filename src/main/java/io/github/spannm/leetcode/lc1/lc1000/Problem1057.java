@@ -6,7 +6,7 @@ import java.util.*;
 
 class Problem1057 extends LeetcodeProblem {
 
-    int[] assignBikes(final int[][] _workers, final int[][] _bikes) {
+    int[] assignBikes(int[][] _workers, int[][] _bikes) {
         int w = _workers.length;
         int b = _bikes.length;
         Map<Integer, Queue<int[]>> map = new TreeMap<>();

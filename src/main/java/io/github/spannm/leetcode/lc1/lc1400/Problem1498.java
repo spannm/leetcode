@@ -10,12 +10,12 @@ import java.util.Arrays;
  */
 class Problem1498 extends LeetcodeProblem {
 
-    static int numSubseq(final int[] _nums, final int _target) {
+    static int numSubseq(int[] _nums, int _target) {
         Arrays.sort(_nums);
-        final int len = _nums.length;
+        int len = _nums.length;
 
-        final int mod = (int) 1e9 + 7;
-        final int[] pows = new int[len];
+        int mod = (int) 1e9 + 7;
+        int[] pows = new int[len];
 
         int l = 0;
         int r = len - 1;

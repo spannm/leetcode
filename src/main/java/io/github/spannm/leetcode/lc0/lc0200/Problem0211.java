@@ -21,7 +21,7 @@ class Problem0211 extends LeetcodeProblem {
         void addWord(String _word) {
             TrieNode node = root;
             for (int i = 0; i < _word.length(); i++) {
-                final char c = _word.charAt(i);
+                char c = _word.charAt(i);
                 node.children.computeIfAbsent(c, x -> new TrieNode());
                 node = node.children.get(c);
             }

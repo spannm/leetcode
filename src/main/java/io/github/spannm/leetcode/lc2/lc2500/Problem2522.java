@@ -38,7 +38,8 @@ class Problem2522 extends LeetcodeProblem {
             }
             res = Math.min(res, dfs(j + 1));
         }
-        return f[i] = res + 1;
+        f[i] = res + 1;
+        return f[i];
     }
 
 }

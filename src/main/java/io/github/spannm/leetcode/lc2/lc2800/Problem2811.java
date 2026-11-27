@@ -35,10 +35,12 @@ class Problem2811 extends LeetcodeProblem {
             boolean a = k == i || s[k + 1] - s[i] >= m;
             boolean b = k == j - 1 || s[j + 1] - s[k + 1] >= m;
             if (a && b && dfs(i, k) && dfs(k + 1, j)) {
-                return f[i][j] = true;
+                f[i][j] = true;
+                return f[i][j];
             }
         }
-        return f[i][j] = false;
+        f[i][j] = false;
+        return f[i][j];
     }
 
 }

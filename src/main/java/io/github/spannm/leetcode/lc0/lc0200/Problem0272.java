@@ -3,17 +3,18 @@ package io.github.spannm.leetcode.lc0.lc0200;
 import io.github.spannm.leetcode.LeetcodeProblem;
 import io.github.spannm.leetcode.dep.TreeNode;
 
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Deque;
 import java.util.List;
-import java.util.Stack;
 
 class Problem0272 extends LeetcodeProblem {
 
     List<Integer> closestKValues(TreeNode _root, double _target, int _k) {
         List<Integer> res = new ArrayList<>();
 
-        Stack<Integer> s1 = new Stack<>();
-        Stack<Integer> s2 = new Stack<>();
+        Deque<Integer> s1 = new ArrayDeque<>();
+        Deque<Integer> s2 = new ArrayDeque<>();
 
         inorder(_root, _target, false, s1);
         inorder(_root, _target, true, s2);
@@ -33,7 +34,7 @@ class Problem0272 extends LeetcodeProblem {
         return res;
     }
 
-    void inorder(TreeNode _root, double _target, boolean _reverse, Stack<Integer> _stack) {
+    void inorder(TreeNode _root, double _target, boolean _reverse, Deque<Integer> _stack) {
         if (_root == null) {
             return;
         }

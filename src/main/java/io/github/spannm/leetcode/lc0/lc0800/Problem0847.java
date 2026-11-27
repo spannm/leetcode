@@ -10,9 +10,10 @@ import java.util.Queue;
  */
 class Problem0847 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int shortestPathLength(int[][] _graph) {
 
-        final int len = _graph.length;
+        int len = _graph.length;
 
         int targetState = (1 << len) - 1;
 

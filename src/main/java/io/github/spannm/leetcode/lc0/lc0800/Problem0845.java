@@ -10,7 +10,7 @@ class Problem0845 extends LeetcodeProblem {
     int longestMountain(int[] _arr) {
         int len = _arr.length;
         int ans = 0;
-        for (int l = 0, r = 0; l + 2 < len; l = r) {
+        for (int l = 0, r; l + 2 < len; l = r) {
             r = l + 1;
             if (_arr[l] < _arr[r]) {
                 while (r + 1 < len && _arr[r] < _arr[r + 1]) {

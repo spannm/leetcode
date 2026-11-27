@@ -9,8 +9,9 @@ import java.util.Arrays;
  */
 class Problem2742 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     static int paintWalls(int[] _cost, int[] _time) {
-        final int len = _cost.length;
+        int len = _cost.length;
         int[] dp = new int[len + 1];
         Arrays.fill(dp, 1000000000);
         dp[0] = 0;

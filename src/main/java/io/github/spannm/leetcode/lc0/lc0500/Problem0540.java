@@ -23,15 +23,15 @@ class Problem0540 extends LeetcodeProblem {
     // otherwise with left part with length increased by 1 (odd length)
     // recursive call
     // if remaining length = 3, examine and return single number
-    int singleNonDuplicate(final int[] _nums, int _beginIdxIncl, int _endIdxExcl) {
-        final int len = _endIdxExcl - _beginIdxIncl;
+    int singleNonDuplicate(int[] _nums, int _beginIdxIncl, int _endIdxExcl) {
+        int len = _endIdxExcl - _beginIdxIncl;
 
         if (len <= 3) {
             if (len == 1) {
                 return _nums[_beginIdxIncl];
             }
 
-            final int nonDup;
+            int nonDup;
             if (_nums[_beginIdxIncl] == _nums[_beginIdxIncl + 1]) {
                 nonDup = _nums[_endIdxExcl - 1];
             } else {

@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 public class Problem0639 extends LeetcodeProblem {
 
     int numDecodings(String _s) {
-        final int mod = 1000000007;
+        int mod = 1000000007;
         int len = _s.length();
         char[] arr = _s.toCharArray();
 

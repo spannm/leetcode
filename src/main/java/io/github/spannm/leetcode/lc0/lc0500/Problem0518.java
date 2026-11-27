@@ -7,7 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0518 extends LeetcodeProblem {
 
-    int change(final int _amount, int[] _coins) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int change(int _amount, int[] _coins) {
         int[] arr = new int[_amount + 1];
         arr[0] = 1;
         for (int c1 : _coins) {

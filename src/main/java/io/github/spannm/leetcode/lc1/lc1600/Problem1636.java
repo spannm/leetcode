@@ -6,6 +6,7 @@ import java.util.*;
 
 class Problem1636 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[] frequencySort(int[] _nums) {
         Map<Integer, Integer> counts = new HashMap<>();
         for (int num : _nums) {

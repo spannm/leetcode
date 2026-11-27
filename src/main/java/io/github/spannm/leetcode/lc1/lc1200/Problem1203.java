@@ -12,6 +12,7 @@ import java.util.Map;
  */
 class Problem1203 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int[] sortItems(int _itemCount, int _groupCount, int[] _groups, List<List<Integer>> _beforeItems) {
 
         Map<Integer, List<Integer>> map = new java.util.concurrent.ConcurrentHashMap<>();

@@ -7,12 +7,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0011 extends LeetcodeProblem {
 
-    int maxArea(final int[] _height) {
+    int maxArea(int[] _height) {
         int idxL = 0;
         int idxR = _height.length - 1;
-        int hL = 0;
-        int hR = 0;
-        int area = 0;
+        int hL;
+        int hR;
+        int area;
         int maxArea1 = 0;
 
         while (idxL < idxR) {

@@ -28,34 +28,34 @@ class Problem1138 extends LeetcodeProblem {
                     if (currCol != 0 && currRow == 4) {
                         break;
                     }
-                    _sb.append("D");
+                    _sb.append('D');
                     currRow++;
                 }
                 _currPos[0] = currRow;
             }
             if (currRow > destRow) {
                 while (currRow > destRow) {
-                    _sb.append("U");
+                    _sb.append('U');
                     currRow--;
                 }
                 _currPos[0] = currRow;
             }
             if (currCol < destCol) {
                 while (currCol < destCol) {
-                    _sb.append("R");
+                    _sb.append('R');
                     currCol++;
                 }
                 _currPos[1] = currCol;
             }
             if (currCol > destCol) {
                 while (currCol > destCol) {
-                    _sb.append("L");
+                    _sb.append('L');
                     currCol--;
                 }
                 _currPos[1] = currCol;
             }
         }
-        _sb.append("!");
+        _sb.append('!');
     }
 
     private Map<Character, int[]> initMap() {

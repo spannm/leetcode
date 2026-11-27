@@ -2,7 +2,8 @@ package io.github.spannm.leetcode.lc0.lc0000;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 /**
  * <a href="https://leetcode.com/problems/longest-valid-parentheses/">32. Longest Valid Parentheses</a>.
@@ -11,7 +12,7 @@ class Problem0032 extends LeetcodeProblem {
 
     int longestValidParentheses(String _s) {
         int result = 0;
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
         stack.push(-1);
         for (int i = 0; i < _s.length(); i++) {
             if (_s.charAt(i) == '(') {

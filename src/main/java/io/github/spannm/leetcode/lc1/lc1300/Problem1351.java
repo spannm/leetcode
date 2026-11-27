@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1351 extends LeetcodeProblem {
 
-    static int countNegatives(final int[][] _grid) {
-        final int colCount = _grid[0].length;
+    static int countNegatives(int[][] _grid) {
+        int colCount = _grid[0].length;
         int count = 0;
 
         for (int[] ints : _grid) {

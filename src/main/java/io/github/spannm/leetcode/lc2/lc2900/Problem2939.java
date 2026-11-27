@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2939 extends LeetcodeProblem {
 
     int maximumXorProduct(long a, long b, int n) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         long ax = a >> n << n;
         long bx = b >> n << n;
         for (int i = n - 1; i >= 0; i--) {

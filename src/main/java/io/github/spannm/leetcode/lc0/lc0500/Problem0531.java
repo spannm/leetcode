@@ -20,18 +20,14 @@ class Problem0531 extends LeetcodeProblem {
 
     static boolean isLonely(int _row, int _col, char[][] _picture, int _m, int _n) {
         for (int i = 0; i < _m; i++) {
-            if (i != _row) {
-                if (_picture[i][_col] == 'B') {
-                    return false;
-                }
+            if (i != _row && _picture[i][_col] == 'B') {
+                return false;
             }
         }
 
         for (int j = 0; j < _n; j++) {
-            if (j != _col) {
-                if (_picture[_row][j] == 'B') {
-                    return false;
-                }
+            if (j != _col && _picture[_row][j] == 'B') {
+                return false;
             }
         }
         return true;

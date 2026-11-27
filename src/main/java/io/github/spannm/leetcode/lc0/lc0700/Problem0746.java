@@ -7,8 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0746 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minCostClimbingStairs(int[] _cost) {
-        final int len = _cost.length;
+        int len = _cost.length;
         int[] dp = new int[len];
         dp[0] = _cost[0];
         dp[1] = _cost[1];

@@ -17,7 +17,8 @@ class Problem1253 extends LeetcodeProblem {
             int a = 0;
             int b = 0;
             if (i == 2) {
-                a = b = 1;
+                a = 1;
+                b = 1;
                 _upper--;
                 _lower--;
             } else if (i == 1) {

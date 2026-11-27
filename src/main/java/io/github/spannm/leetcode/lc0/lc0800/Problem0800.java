@@ -37,14 +37,14 @@ class Problem0800 extends LeetcodeProblem {
         List<String> result = new ArrayList<>();
         List<Character> hexNumber = new ArrayList<>(
             List.of('0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'));
-        for (int i = 0; i < hexNumber.size(); i++) {
-            for (int j = 0; j < hexNumber.size(); j++) {
+        for (Character c1 : hexNumber) {
+            for (Character c2 : hexNumber) {
                 for (Character character : hexNumber) {
                     String sb = "#"
-                        + hexNumber.get(i)
-                        + hexNumber.get(i)
-                        + hexNumber.get(j)
-                        + hexNumber.get(j)
+                        + c1
+                        + c1
+                        + c2
+                        + c2
                         + character
                         + character;
                     result.add(sb);

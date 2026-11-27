@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1376 extends LeetcodeProblem {
 
-    int numOfMinutes(final int _count, final int _headId, final int[] _managers, final int[] _times) {
+    int numOfMinutes(int _count, int _headId, int[] _managers, int[] _times) {
         int max = 0;
         for (int id = 0; id < _count; id++) {
             if (_times[id] > 0) {
@@ -18,7 +18,7 @@ class Problem1376 extends LeetcodeProblem {
         return max;
     }
 
-    static int dfs(final int _id, final int[] _managers, final int[] _times) {
+    static int dfs(int _id, int[] _managers, int[] _times) {
         if (_managers[_id] != -1) {
             _times[_id] += dfs(_managers[_id], _managers, _times);
             _managers[_id] = -1; // Acting like dp to not traverse again

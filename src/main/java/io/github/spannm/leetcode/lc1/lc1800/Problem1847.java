@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.Arrays;
 import java.util.Comparator;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -12,16 +13,16 @@ import java.util.TreeMap;
 class Problem1847 extends LeetcodeProblem {
 
     int[] closestRoom(int[][] _rooms, int[][] _queries) {
-        final int nbRooms = _rooms.length;
-        final int nbQueries = _queries.length;
+        int nbQueries = _queries.length;
         Arrays.sort(_rooms, Comparator.comparingInt(a -> a[1]));
         Integer[] idx = new Integer[nbQueries];
         for (int i = 0; i < nbQueries; i++) {
             idx[i] = i;
         }
         Arrays.sort(idx, Comparator.comparingInt(i -> _queries[i][1]));
+        int nbRooms = _rooms.length;
         int i = 0;
-        TreeMap<Integer, Integer> tm = new TreeMap<>();
+        NavigableMap<Integer, Integer> tm = new TreeMap<>();
         for (int[] room : _rooms) {
             tm.merge(room[0], 1, Integer::sum);
         }

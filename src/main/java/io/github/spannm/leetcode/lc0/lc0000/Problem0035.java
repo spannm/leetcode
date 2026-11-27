@@ -18,7 +18,7 @@ class Problem0035 extends LeetcodeProblem {
             return _toIndex + 1;
         }
 
-        final int remaining = _toIndex - _fromIndex + 1;
+        int remaining = _toIndex - _fromIndex + 1;
 
         if (remaining <= 1) {
             if (remaining == 0) {
@@ -27,7 +27,7 @@ class Problem0035 extends LeetcodeProblem {
             return _nums[_fromIndex] < _target ? _fromIndex + 1 : _fromIndex;
         }
 
-        final int halfIndex = remaining / 2 + _fromIndex;
+        int halfIndex = remaining / 2 + _fromIndex;
         if (_nums[halfIndex] == _target) {
             return halfIndex;
         }

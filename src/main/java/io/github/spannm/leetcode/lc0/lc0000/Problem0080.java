@@ -14,7 +14,7 @@ class Problem0080 extends LeetcodeProblem {
         }
 
         List<Integer> l = new ArrayList<>(List.of(_nums[0], _nums[1]));
-        int counter = 0;
+        int counter;
         for (int i = 2; i < len; i++) {
             if (_nums[i] != _nums[i - 1]) {
                 l.add(_nums[i]);

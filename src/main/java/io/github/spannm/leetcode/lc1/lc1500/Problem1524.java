@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1524 extends LeetcodeProblem {
 
     int numOfSubarrays(int[] _arr) {
-        final int len = _arr.length;
+        int len = _arr.length;
         long oddCount = 0;
         for (int i = 0; i < len; i++) {
             long subTotal = 0;

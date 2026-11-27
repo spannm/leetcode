@@ -14,13 +14,13 @@ class Problem2160 extends LeetcodeProblem {
             _num /= 10;
         }
         Arrays.sort(digits);
-        int num1 = 0;
+        int num1;
         if (digits[0] == 0) {
             num1 = digits[3];
         } else {
             num1 = digits[0] * 10 + digits[3];
         }
-        int num2 = 0;
+        int num2;
         if (digits[1] == 0) {
             num2 = digits[2];
         } else {

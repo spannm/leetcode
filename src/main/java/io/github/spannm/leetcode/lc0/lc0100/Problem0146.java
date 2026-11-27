@@ -44,13 +44,13 @@ class Problem0146 extends LeetcodeProblem {
             insert(new Node(_key, _value));
         }
 
-        private void remove(final Node _node) {
+        private void remove(Node _node) {
             store.remove(_node.key);
             _node.prev.next = _node.next;
             _node.next.prev = _node.prev;
         }
 
-        private void insert(final Node _node) {
+        private void insert(Node _node) {
             store.put(_node.key, _node);
             Node headNext = head.next;
             head.next = _node;

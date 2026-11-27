@@ -2,31 +2,32 @@ package io.github.spannm.leetcode.lc1.lc1400;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.Objects;
-import java.util.Stack;
 
 class Problem1496 extends LeetcodeProblem {
 
     boolean isPathCrossing(String _path) {
-        Stack<Coord> visited = new Stack<>();
-        visited.add(new Coord(0, 0));
+        Deque<Coord> visited = new ArrayDeque<>();
+        visited.push(new Coord(0, 0));
         for (char c : _path.toCharArray()) {
             Coord lst = visited.peek();
             Coord nxt = switch (c) {
                 case 'N' ->
-                    nxt = new Coord(lst.x, lst.y + 1);
+                    new Coord(lst.x, lst.y + 1);
                 case 'S' ->
-                    nxt = new Coord(lst.x, lst.y - 1);
+                    new Coord(lst.x, lst.y - 1);
                 case 'E' ->
-                    nxt = new Coord(lst.x - 1, lst.y);
+                    new Coord(lst.x - 1, lst.y);
                 case 'W' ->
-                    nxt = new Coord(lst.x + 1, lst.y);
+                    new Coord(lst.x + 1, lst.y);
                 default -> null;
             };
             if (visited.contains(nxt)) {
                 return true;
             }
-            visited.add(nxt);
+            visited.push(nxt);
         }
         return false;
     }

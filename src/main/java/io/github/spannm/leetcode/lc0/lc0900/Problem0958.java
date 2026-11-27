@@ -19,7 +19,7 @@ class Problem0958 extends LeetcodeProblem {
         }
 
         // create queue to store tree nodes in level order
-        final Queue<TreeNode> q = new LinkedList<>();
+        Queue<TreeNode> q = new LinkedList<>();
         q.add(_root);
 
         // traverse tree in level order

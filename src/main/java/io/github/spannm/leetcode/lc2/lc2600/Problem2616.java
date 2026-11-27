@@ -10,12 +10,13 @@ import java.util.Arrays;
  */
 class Problem2616 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minimizeMax(int[] _nums, int _pairCount) {
         if (_pairCount == 0) {
             return 0;
         }
 
-        final int len = _nums.length;
+        int len = _nums.length;
         Arrays.sort(_nums);
 
         int left = 0;

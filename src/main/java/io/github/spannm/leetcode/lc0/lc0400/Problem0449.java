@@ -13,7 +13,7 @@ class Problem0449 extends LeetcodeProblem {
         if (_root == null) {
             return null;
         }
-        _sb.append(_root.val).append(" ");
+        _sb.append(_root.val).append(' ');
         serialize(_root.left, _sb);
         serialize(_root.right, _sb);
         return _sb.toString();

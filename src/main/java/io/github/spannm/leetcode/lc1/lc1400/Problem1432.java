@@ -25,7 +25,7 @@ class Problem1432 extends LeetcodeProblem {
             sb.append('9');
             for (char c : remainder.toCharArray()) {
                 if (Integer.parseInt(c + "") == numberToChangeToNine) {
-                    sb.append("9");
+                    sb.append('9');
                 } else {
                     sb.append(c);
                 }
@@ -36,7 +36,7 @@ class Problem1432 extends LeetcodeProblem {
             StringBuilder sb = new StringBuilder();
             for (char c : Integer.toString(_num).toCharArray()) {
                 if (Integer.parseInt("" + c) == numberToChangeToNine) {
-                    sb.append("9");
+                    sb.append('9');
                 } else {
                     sb.append(c);
                 }
@@ -62,7 +62,7 @@ class Problem1432 extends LeetcodeProblem {
             sb.append('1');
             for (char c : remainder.toCharArray()) {
                 if (Integer.parseInt(c + "") == numberToChangeToZero) {
-                    sb.append("0");
+                    sb.append('0');
                 } else {
                     sb.append(c);
                 }
@@ -73,7 +73,7 @@ class Problem1432 extends LeetcodeProblem {
             StringBuilder sb = new StringBuilder();
             for (char c : Integer.toString(_num).toCharArray()) {
                 if (Integer.parseInt("" + c) == numberToChangeToOne) {
-                    sb.append("1");
+                    sb.append('1');
                 } else {
                     sb.append(c);
                 }

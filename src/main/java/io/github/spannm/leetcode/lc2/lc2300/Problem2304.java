@@ -13,7 +13,7 @@ class Problem2304 extends LeetcodeProblem {
         int m = grid.length;
         int n = grid[0].length;
         int[] f = grid[0];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int i = 1; i < m; i++) {
             int[] g = new int[n];
             Arrays.fill(g, inf);

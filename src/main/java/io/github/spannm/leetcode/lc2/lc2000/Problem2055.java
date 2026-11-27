@@ -2,15 +2,16 @@ package io.github.spannm.leetcode.lc2.lc2000;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem2055 extends LeetcodeProblem {
 
     int[] platesBetweenCandles(String _s, int[][] _queries) {
         int[] ans = new int[_queries.length];
-        TreeMap<Integer, Integer> tmap = new TreeMap<>();
+        NavigableMap<Integer, Integer> tmap = new TreeMap<>();
         int left = 0;
-        int right = 0;
+        int right;
         while (left < _s.length() && _s.charAt(left) != '|') {
             left++;
         }

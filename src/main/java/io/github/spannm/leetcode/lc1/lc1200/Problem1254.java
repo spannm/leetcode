@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1254 extends LeetcodeProblem {
 
     int closedIsland(int[][] _map) {
-        final int v = _map.length;
-        final int h = _map[0].length;
+        int v = _map.length;
+        int h = _map[0].length;
 
         for (int row = 0; row < v; row++) {
             dfs(row, 0, _map);

@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0065 extends LeetcodeProblem {
 
-    boolean isNumber(final String _s) {
+    boolean isNumber(String _s) {
         return _s != null
             && !_s.isBlank()
             && _s.matches("(\\s*)[+-]?((\\.[0-9]+)|([0-9]+(\\.[0-9]*)?))([eE][+-]?[0-9]+)?(\\s*)");

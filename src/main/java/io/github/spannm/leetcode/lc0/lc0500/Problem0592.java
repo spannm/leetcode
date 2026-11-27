@@ -38,10 +38,10 @@ class Problem0592 extends LeetcodeProblem {
         int n2 = Integer.parseInt(frac2[0]);
         int d2 = Integer.parseInt(frac2[1]);
         int numerator = n1 * d2 + n2 * d1;
-        int denominator = d1 * d2;
         if (numerator == 0) {
             return "0/1";
         }
+        int denominator = d1 * d2;
 
         boolean negative = numerator * denominator < 0;
         numerator = Math.abs(numerator);

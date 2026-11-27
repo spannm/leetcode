@@ -5,12 +5,13 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.PriorityQueue;
+import java.util.Queue;
 
 class Problem0895 extends LeetcodeProblem {
 
     static class FreqStack {
         private int                         counter;
-        private final PriorityQueue<int[]>  maxHeap;
+        private final Queue<int[]>  maxHeap;
         private final Map<Integer, Integer> map;
 
         FreqStack() {

@@ -42,7 +42,8 @@ class Problem2152 extends LeetcodeProblem {
                 }
             }
         }
-        return f[state] = ans;
+        f[state] = ans;
+        return f[state];
     }
 
     private boolean check(int i, int j, int k) {

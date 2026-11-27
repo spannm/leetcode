@@ -9,12 +9,12 @@ class Problem0557 extends LeetcodeProblem {
 
     String reverseWords(String _str) {
 
-        final int len = _str.length();
+        int len = _str.length();
         if (len < 2) {
             return _str;
         }
 
-        final char[] arr = _str.toCharArray();
+        char[] arr = _str.toCharArray();
 
         int lastWs = -1;
         for (int ws = _str.indexOf(' '); ws < len; ws = _str.substring(lastWs + 1).indexOf(' ')) {
@@ -27,8 +27,7 @@ class Problem0557 extends LeetcodeProblem {
             lastWs = to;
         }
 
-        String result = new String(arr);
-        return result;
+        return new String(arr);
     }
 
     static void reverse(char[] _chars, int _from, int _to) {

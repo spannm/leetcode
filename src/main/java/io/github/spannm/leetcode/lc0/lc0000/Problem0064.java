@@ -7,9 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0064 extends LeetcodeProblem {
 
-    int minPathSum(final int[][] _grid) {
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length;
+    int minPathSum(int[][] _grid) {
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length;
 
         for (int row = 1; row < rowCount; row++) {
             _grid[row][0] += _grid[row - 1][0];

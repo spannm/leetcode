@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1802 extends LeetcodeProblem {
 
-    int maxValue(final int _n, final int _index, final int _maxSum) {
-        final int maxSum = _maxSum - _n;
+    int maxValue(int _n, int _index, int _maxSum) {
+        int maxSum = _maxSum - _n;
 
         int left = 0;
         int right = maxSum;

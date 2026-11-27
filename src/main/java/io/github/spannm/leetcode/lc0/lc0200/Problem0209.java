@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0209 extends LeetcodeProblem {
 
-    static int minSubArrayLen(final int _target, final int[] _nums) {
-        final int len = _nums.length;
+    static int minSubArrayLen(int _target, int[] _nums) {
+        int len = _nums.length;
         int res = len + 1;
         int sum = 0;
         int st = 0;

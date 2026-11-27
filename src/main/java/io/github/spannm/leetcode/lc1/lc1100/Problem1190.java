@@ -2,14 +2,15 @@ package io.github.spannm.leetcode.lc1.lc1100;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.LinkedList;
 import java.util.Queue;
-import java.util.Stack;
 
 class Problem1190 extends LeetcodeProblem {
 
     String reverseParentheses(String _s) {
-        Stack<Character> stack = new Stack<>();
+        Deque<Character> stack = new ArrayDeque<>();
         Queue<Character> queue = new LinkedList<>();
         for (char c : _s.toCharArray()) {
             if (c != ')') {

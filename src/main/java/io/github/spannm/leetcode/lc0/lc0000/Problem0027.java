@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0027 extends LeetcodeProblem {
 
     int removeElement(int[] _nums, int _val) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int i = 0;
         for (int j = 0; j < len; j++) {
             if (_nums[j] != _val) {

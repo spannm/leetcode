@@ -22,7 +22,7 @@ class Problem0306 extends LeetcodeProblem {
         }
         Long x1 = Long.parseLong(_num.substring(0, _i));
         Long x2 = Long.parseLong(_num.substring(_i, _i + _j));
-        String sum = "";
+        String sum;
         for (int start = _i + _j; start != _num.length(); start += sum.length()) {
             x2 = x2 + x1;
             x1 = x2 - x1;

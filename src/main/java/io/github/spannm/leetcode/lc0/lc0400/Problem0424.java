@@ -4,7 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 class Problem0424 extends LeetcodeProblem {
 
-    int characterReplacement(final String _s, final int _k) {
+    int characterReplacement(String _s, int _k) {
         int len = _s.length();
         int[] count = new int[26];
         int start = 0;

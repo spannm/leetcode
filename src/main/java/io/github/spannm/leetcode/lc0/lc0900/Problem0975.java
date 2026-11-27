@@ -2,6 +2,7 @@ package io.github.spannm.leetcode.lc0.lc0900;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -14,7 +15,7 @@ class Problem0975 extends LeetcodeProblem {
     private int[][]     g;
 
     int oddEvenJumps(int[] _arr) {
-        TreeMap<Integer, Integer> tm = new TreeMap<>();
+        NavigableMap<Integer, Integer> tm = new TreeMap<>();
         n = _arr.length;
         f = new Integer[n][2];
         g = new int[n][2];
@@ -40,7 +41,8 @@ class Problem0975 extends LeetcodeProblem {
         } else if (f[_i][_k] != null) {
             return f[_i][_k];
         }
-        return f[_i][_k] = dfs(g[_i][_k], _k ^ 1);
+        f[_i][_k] = dfs(g[_i][_k], _k ^ 1);
+        return f[_i][_k];
     }
 
 }

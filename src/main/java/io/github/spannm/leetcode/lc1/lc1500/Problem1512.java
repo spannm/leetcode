@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1512 extends LeetcodeProblem {
 
     int numIdenticalPairs(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int count = 0;
         for (int i1 = 0; i1 < len; i1++) {
             for (int i2 = i1 + 1; i2 < len; i2++) {

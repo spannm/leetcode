@@ -30,7 +30,8 @@ class Problem2746 extends LeetcodeProblem {
         int m = s.length();
         int x = dfs(i + 1, a, s.charAt(m - 1) - 'a') - (s.charAt(0) - 'a' == b ? 1 : 0);
         int y = dfs(i + 1, s.charAt(0) - 'a', b) - (s.charAt(m - 1) - 'a' == a ? 1 : 0);
-        return f[i][a][b] = m + Math.min(x, y);
+        f[i][a][b] = m + Math.min(x, y);
+        return f[i][a][b];
     }
 
 }

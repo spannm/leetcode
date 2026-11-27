@@ -13,6 +13,7 @@ import java.util.Comparator;
  */
 class Problem0646 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int findLongestChain(int[][] _pairs) {
         java.util.Arrays.sort(_pairs, Comparator.comparingInt(l -> l[1]));
 

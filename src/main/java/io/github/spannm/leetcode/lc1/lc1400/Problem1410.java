@@ -37,22 +37,22 @@ class Problem1410 extends LeetcodeProblem {
                 sb.append(_text.charAt(i));
             } else {
                 if (i + 7 <= _text.length() && _text.startsWith("&frasl;", i)) {
-                    sb.append("/");
+                    sb.append('/');
                     i += 6;
                 } else if (i + 6 <= _text.length() && _text.startsWith("&quot;", i)) {
-                    sb.append("\"");
+                    sb.append('\"');
                     i += 5;
                 } else if (i + 6 <= _text.length() && _text.startsWith("&apos;", i)) {
-                    sb.append("'");
+                    sb.append('\'');
                     i += 5;
                 } else if (i + 5 <= _text.length() && _text.startsWith("&amp;", i)) {
-                    sb.append("&");
+                    sb.append('&');
                     i += 4;
                 } else if (i + 4 <= _text.length() && _text.startsWith("&gt;", i)) {
-                    sb.append(">");
+                    sb.append('>');
                     i += 3;
                 } else if (i + 4 <= _text.length() && _text.startsWith("&lt;", i)) {
-                    sb.append("<");
+                    sb.append('<');
                     i += 3;
                 } else {
                     sb.append(_text.charAt(i));

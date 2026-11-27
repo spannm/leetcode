@@ -9,17 +9,17 @@ import java.util.*;
  */
 class Problem0373 extends LeetcodeProblem {
 
-    static List<List<Integer>> kSmallestPairs(final int[] _nums1, final int[] _nums2, int _k) {
+    static List<List<Integer>> kSmallestPairs(int[] _nums1, int[] _nums2, int _k) {
 
-        final int len1 = _nums1.length;
-        final int len2 = _nums2.length;
-        final Queue<Node> q = new PriorityQueue<>(Comparator.comparingInt(n -> n.sum));
+        int len1 = _nums1.length;
+        int len2 = _nums2.length;
+        Queue<Node> q = new PriorityQueue<>(Comparator.comparingInt(n -> n.sum));
 
         for (int i = 0; i < len1; i++) {
             q.offer(new Node(_nums1[i] + _nums2[0], i, 0));
         }
 
-        final List<List<Integer>> result = new ArrayList<>();
+        List<List<Integer>> result = new ArrayList<>();
 
         while (_k > 0 && !q.isEmpty()) {
             Node val = q.poll();

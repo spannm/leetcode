@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0443 extends LeetcodeProblem {
 
     int compress(char[] _chars) {
-        final int len = _chars.length;
+        int len = _chars.length;
         if (len == 1) {
             return 1;
         }
@@ -19,7 +19,7 @@ class Problem0443 extends LeetcodeProblem {
 
         for (; idx < len; idx++) {
             char curr = _chars[idx];
-            int groupLen = 0;
+            int groupLen;
             boolean last = idx == len - 1;
             if (last) {
                 _chars[idxOutput++] = prev;

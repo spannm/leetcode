@@ -19,9 +19,8 @@ class Problem2217 extends LeetcodeProblem {
                 ans[i] = -1;
                 continue;
             }
-            String s = "" + v;
-            s += new StringBuilder(s).reverse().substring(intLength % 2);
-            ans[i] = Long.parseLong(s);
+            String s = Long.toString(v);
+            ans[i] = Long.parseLong(s + new StringBuilder(s).reverse().substring(intLength % 2));
         }
         return ans;
     }

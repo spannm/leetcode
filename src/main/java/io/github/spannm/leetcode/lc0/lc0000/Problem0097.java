@@ -7,9 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0097 extends LeetcodeProblem {
 
-    boolean isInterleave(final String _s1, final String _s2, final String _s3) {
-        final int len1 = _s1.length();
-        final int len2 = _s2.length();
+    boolean isInterleave(String _s1, String _s2, String _s3) {
+        int len1 = _s1.length();
+        int len2 = _s2.length();
         if (len1 + len2 != _s3.length()) {
             return false;
         }

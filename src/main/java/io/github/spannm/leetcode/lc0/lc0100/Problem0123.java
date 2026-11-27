@@ -8,6 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0123 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int maxProfit(int[] _prices) {
         int b1 = Integer.MIN_VALUE;
         int b2 = Integer.MIN_VALUE;

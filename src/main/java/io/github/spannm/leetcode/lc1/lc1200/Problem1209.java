@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc1.lc1200;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem1209 extends LeetcodeProblem {
 
     String removeDuplicates(String _s, int _k) {
-        Stack<Character> stack = new Stack<>();
+        Deque<Character> stack = new ArrayDeque<>();
         char c = _s.charAt(0);
         stack.push(c);
         int count = 1;

@@ -11,7 +11,6 @@ class Problem0267 extends LeetcodeProblem {
 
     List<String> generatePalindromes(String _s) {
         int odd = 0;
-        String mid = "";
         List<String> res = new ArrayList<>();
         List<Character> list = new ArrayList<>();
         Map<Character, Integer> map = new HashMap<>();
@@ -26,12 +25,14 @@ class Problem0267 extends LeetcodeProblem {
             return res;
         }
 
+        // at most one character has an odd count here
+        String mid = "";
         for (Map.Entry<Character, Integer> entry : map.entrySet()) {
             char key = entry.getKey();
             int val = entry.getValue();
 
             if (val % 2 != 0) {
-                mid += key;
+                mid = String.valueOf(key);
             }
 
             for (int i = 0; i < val / 2; i++) {

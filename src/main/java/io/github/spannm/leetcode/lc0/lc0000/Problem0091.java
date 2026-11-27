@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0091 extends LeetcodeProblem {
 
     int numDecodings(String _s) {
-        final int len = _s.length();
+        int len = _s.length();
         if (len == 0) {
             return 0;
         }

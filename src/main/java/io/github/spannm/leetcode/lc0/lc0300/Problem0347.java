@@ -11,7 +11,7 @@ import java.util.stream.Collectors;
  */
 class Problem0347 extends LeetcodeProblem {
 
-    static int[] topKFrequent(final int[] _nums, final int _k) {
+    static int[] topKFrequent(int[] _nums, int _k) {
         return _k == _nums.length
             ? _nums
             : Arrays.stream(_nums).boxed()

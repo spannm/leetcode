@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1335 extends LeetcodeProblem {
 
     int minDifficulty(int[] _jobDifficulty, int _days) {
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int nbJobs = _jobDifficulty.length;
         int[][] dp = new int[nbJobs + 1][_days + 1];
         for (int[] days : dp) {

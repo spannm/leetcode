@@ -22,7 +22,7 @@ class Problem0093 extends LeetcodeProblem {
             StringBuilder sb = new StringBuilder();
             for (int i = 0; i < 4; i++) {
                 sb.append(_bytes.get(i))
-                    .append(".");
+                    .append('.');
             }
             sb.setLength(sb.length() - 1);
             _results.add(sb.toString());

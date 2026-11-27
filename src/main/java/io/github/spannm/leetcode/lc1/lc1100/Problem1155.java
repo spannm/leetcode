@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1155 extends LeetcodeProblem {
 
     int numRollsToTarget(int _n, int _k, int _target) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[] f = new int[_target + 1];
         f[0] = 1;
         for (int i = 1; i <= _n; i++) {

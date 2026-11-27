@@ -20,6 +20,7 @@ class Problem1810 extends LeetcodeProblem {
     private static final int     INF  = 0x3f3f3f3f;
     private static final int[][] G    = new int[N][N];
     private static final int[][] DIST = new int[N][N];
+    @SuppressWarnings("PMD.SingularField") // assigned in dfs()
     private int[]                target;
 
     int findShortestPath(GridMaster _master) {

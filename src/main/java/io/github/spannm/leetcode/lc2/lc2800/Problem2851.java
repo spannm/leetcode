@@ -10,7 +10,8 @@ class Problem2851 extends LeetcodeProblem {
     private static final int M = 1000000007;
 
     private int add(int _x, int _y) {
-        if ((_x += _y) >= M) {
+        _x += _y;
+        if (_x >= M) {
             _x -= M;
         }
         return _x;

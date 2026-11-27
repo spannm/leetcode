@@ -9,7 +9,7 @@ import java.util.Arrays;
  */
 class Problem2842 extends LeetcodeProblem {
 
-    private final int mod = (int) 1e9 + 7;
+    private static final int MOD = (int) 1e9 + 7;
 
     int countKSubsequencesWithMaxBeauty(String s, int k) {
         int[] f = new int[26];
@@ -43,16 +43,16 @@ class Problem2842 extends LeetcodeProblem {
                 break;
             }
             k--;
-            ans = ans * v % mod;
+            ans = ans * v % MOD;
         }
         int[][] c = new int[x + 1][x + 1];
         for (int i = 0; i <= x; i++) {
             c[i][0] = 1;
             for (int j = 1; j <= i; j++) {
-                c[i][j] = (c[i - 1][j - 1] + c[i - 1][j]) % mod;
+                c[i][j] = (c[i - 1][j - 1] + c[i - 1][j]) % MOD;
             }
         }
-        ans = ans * c[x][k] % mod * qpow(val, k) % mod;
+        ans = ans * c[x][k] % MOD * qpow(val, k) % MOD;
         return (int) ans;
     }
 
@@ -60,9 +60,9 @@ class Problem2842 extends LeetcodeProblem {
         long ans = 1;
         for (; n > 0; n >>= 1) {
             if ((n & 1) == 1) {
-                ans = ans * a % mod;
+                ans = ans * a % MOD;
             }
-            a = a * a % mod;
+            a = a * a % MOD;
         }
         return ans;
     }

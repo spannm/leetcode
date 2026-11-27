@@ -30,7 +30,7 @@ class Problem2307 extends LeetcodeProblem {
             p[i] = i;
             w[i] = 1.0;
         }
-        final double eps = 1e-5;
+        double eps = 1e-5;
         for (int i = 0; i < equations.size(); i++) {
             int a = d.get(equations.get(i).get(0));
             int b = d.get(equations.get(i).get(1));

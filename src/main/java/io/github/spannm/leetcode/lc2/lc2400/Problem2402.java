@@ -18,14 +18,14 @@ class Problem2402 extends LeetcodeProblem {
         Arrays.sort(_meetings, Comparator.comparingInt(a -> a[0]));
         Queue<int[]> busy = new PriorityQueue<>((a, b) -> a[0] == b[0] ? a[1] - b[1] : a[0] - b[0]);
         Queue<Integer> idle = IntStream.range(0, _n).boxed().collect(Collectors.toCollection(PriorityQueue::new));
-        final int[] cnt = new int[_n];
+        int[] cnt = new int[_n];
         for (int[] v : _meetings) {
             int s = v[0];
             int e = v[1];
             while (!busy.isEmpty() && busy.peek()[0] <= s) {
                 idle.offer(busy.poll()[1]);
             }
-            int i = 0;
+            int i;
             if (idle.isEmpty()) {
                 int[] x = busy.poll();
                 i = x[1];

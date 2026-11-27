@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -14,7 +15,7 @@ class Problem2713 extends LeetcodeProblem {
     int maxIncreasingCells(int[][] mat) {
         int m = mat.length;
         int n = mat[0].length;
-        TreeMap<Integer, List<int[]>> g = new TreeMap<>();
+        NavigableMap<Integer, List<int[]>> g = new TreeMap<>();
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
                 g.computeIfAbsent(mat[i][j], k -> new ArrayList<>()).add(new int[] {i, j});

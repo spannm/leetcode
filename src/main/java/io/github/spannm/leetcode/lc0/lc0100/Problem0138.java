@@ -10,7 +10,8 @@ import java.util.Map;
  */
 class Problem0138 extends LeetcodeProblem {
 
-    Node copyRandomList(final Node _head) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    Node copyRandomList(Node _head) {
         Map<Node, Node> old2New = new HashMap<>();
 
         Node curr = _head;

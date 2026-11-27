@@ -3,6 +3,8 @@ package io.github.spannm.leetcode.lc0.lc0700;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0721 extends LeetcodeProblem {
 
@@ -27,10 +29,10 @@ class Problem0721 extends LeetcodeProblem {
         for (String email : graph.keySet()) {
             if (!seen.contains(email)) {
                 seen.add(email);
-                Stack<String> stack = new Stack<>();
+                Deque<String> stack = new ArrayDeque<>();
                 stack.push(email);
                 List<String> component = new ArrayList<>();
-                while (!stack.empty()) {
+                while (!stack.isEmpty()) {
                     String node = stack.pop();
                     component.add(node);
                     for (String nei : graph.get(node)) {

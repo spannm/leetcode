@@ -13,8 +13,7 @@ class Problem2259 extends LeetcodeProblem {
         List<String> nums = new ArrayList<>();
         for (int i = 0; i < _number.length(); i++) {
             if (_number.charAt(i) == _digit) {
-                sb.append(_number, 0, i);
-                sb.append(_number.substring(i + 1));
+                sb.append(_number, 0, i).append(_number.substring(i + 1));
                 nums.add(sb.toString());
                 sb.setLength(0);
             }

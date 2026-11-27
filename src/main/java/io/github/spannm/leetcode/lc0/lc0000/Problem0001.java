@@ -17,15 +17,14 @@ class Problem0001 extends LeetcodeProblem {
         }
         idxAndNums.sort(java.util.Comparator.comparing(IdxAndNum::getNum).thenComparing(IdxAndNum::getIdx));
 
-        final int len = idxAndNums.size();
-
-        int[] result = null;
+        int len = idxAndNums.size();
 
         for (int i1 = 0; i1 < len - 1; i1++) {
             IdxAndNum in1 = idxAndNums.get(i1);
             for (int i2 = i1 + 1; i2 < len; i2++) {
                 IdxAndNum in2 = idxAndNums.get(i2);
-                if ((result = calcSum(in1, in2, _target)) != null) {
+                int[] result = calcSum(in1, in2, _target);
+                if (result != null) {
                     return result;
                 }
             }

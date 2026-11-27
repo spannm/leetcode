@@ -39,7 +39,8 @@ class Problem2547 extends LeetcodeProblem {
             }
             ans = Math.min(ans, k + j - i + 1 - one + dfs(j + 1));
         }
-        return f[i] = ans;
+        f[i] = ans;
+        return f[i];
     }
 
 }

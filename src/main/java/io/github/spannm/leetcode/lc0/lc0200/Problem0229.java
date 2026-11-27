@@ -7,12 +7,12 @@ import java.util.List;
 
 class Problem0229 extends LeetcodeProblem {
 
-    List<Integer> majorityElement(final int[] _nums) {
+    List<Integer> majorityElement(int[] _nums) {
         if (_nums == null || _nums.length == 0) {
             return List.of();
         }
 
-        final int len = _nums.length;
+        int len = _nums.length;
         int count1 = 0;
         int count2 = 0;
         int candidate1 = 0;

@@ -4,13 +4,14 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 class Problem2349 extends LeetcodeProblem {
 
     static class NumberContainers {
         private final Map<Integer, Integer>          mp = new HashMap<>();
-        private final Map<Integer, TreeSet<Integer>> t  = new HashMap<>();
+        private final Map<Integer, NavigableSet<Integer>> t  = new HashMap<>();
 
         public void change(int index, int number) {
             if (mp.containsKey(index)) {

@@ -9,7 +9,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0033 extends LeetcodeProblem {
 
     int search(int[] _nums, int _target) {
-        final int len = _nums.length;
+        int len = _nums.length;
 
         int low = 0;
         int high = len - 1;

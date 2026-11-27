@@ -46,18 +46,18 @@ public class NestedInteger {
     public static String printNi(NestedInteger _thisNi, StringBuilder _sb) {
         if (_thisNi.isInteger()) {
             _sb.append(_thisNi.integer)
-               .append(",");
+                .append(',');
         }
-        _sb.append("[");
+        _sb.append('[');
         for (NestedInteger ni : _thisNi.list) {
             if (ni.isInteger()) {
                 _sb.append(ni.integer)
-                   .append(",");
+                    .append(',');
             } else {
                 printNi(ni, _sb);
             }
         }
-        _sb.append("]");
+        _sb.append(']');
         return _sb.toString();
     }
 

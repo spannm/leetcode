@@ -10,7 +10,7 @@ class Problem1539 extends LeetcodeProblem {
     int findKthPositive(int[] _arr, int _k) {
         int left = 0;
         int right = _arr.length;
-        int mid = 0;
+        int mid;
         while (left < right) {
             mid = (left + right) / 2;
             if (_arr[mid] - 1 - mid < _k) {

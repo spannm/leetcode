@@ -11,6 +11,7 @@ import java.util.stream.Collectors;
  */
 class Problem2707 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minExtraChar(String _s, String[] _dictionary) {
         int len = _s.length();
         Integer[] memo = new Integer[len];
@@ -27,10 +28,10 @@ class Problem2707 extends LeetcodeProblem {
         return res;
     }
 
-    private static int minExtraChar(final Set<String> _dictionary,
-        final String _s,
+    private static int minExtraChar(Set<String> _dictionary,
+        String _s,
         int _slen,
-        final int _index, final Integer[] _memo) {
+        int _index, Integer[] _memo) {
 
         if (_slen == _index) {
             return 0;
@@ -48,7 +49,8 @@ class Problem2707 extends LeetcodeProblem {
             }
         }
 
-        return _memo[_index] = res;
+        _memo[_index] = res;
+        return _memo[_index];
     }
 
 }

@@ -41,7 +41,8 @@ class Problem1659 extends LeetcodeProblem {
             int c = i == 1 ? 120 : i == 2 ? 40 : 0;
             ans = Math.max(ans, a + b + c);
         }
-        return memo[pos][pre][ic][ec] = ans;
+        memo[pos][pre][ic][ec] = ans;
+        return memo[pos][pre][ic][ec];
     }
 
 }

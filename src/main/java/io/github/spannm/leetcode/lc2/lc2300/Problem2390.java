@@ -7,12 +7,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem2390 extends LeetcodeProblem {
 
-    String removeStars(final String _s) {
+    String removeStars(String _s) {
         if (_s == null || _s.isEmpty()) {
             return _s;
         }
 
-        final StringBuilder sb = new StringBuilder();
+        StringBuilder sb = new StringBuilder();
         for (char c : _s.toCharArray()) {
             if (c == '*') {
                 sb.deleteCharAt(sb.length() - 1);

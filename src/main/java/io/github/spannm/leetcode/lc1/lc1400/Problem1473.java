@@ -11,7 +11,7 @@ class Problem1473 extends LeetcodeProblem {
 
     int minCost(int[] houses, int[][] cost, int m, int n, int target) {
         int[][][] f = new int[m][n + 1][target + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int[][] g : f) {
             for (int[] e : g) {
                 Arrays.fill(e, inf);

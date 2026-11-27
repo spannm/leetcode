@@ -28,7 +28,8 @@ class Problem1039 extends LeetcodeProblem {
         for (int k = _i + 1; k < _j; k++) {
             ans = Math.min(ans, dfs(_i, k) + dfs(k, _j) + values[_i] * values[k] * values[_j]);
         }
-        return f[_i][_j] = ans;
+        f[_i][_j] = ans;
+        return f[_i][_j];
     }
 
 }

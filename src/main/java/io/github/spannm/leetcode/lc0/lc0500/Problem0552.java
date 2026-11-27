@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0552 extends LeetcodeProblem {
 
     int checkRecord(int _n) {
-        final int mod = 1000000007;
+        int mod = 1000000007;
         int[][][] f = new int[_n + 1][2][3];
 
         f[0] = new int[][] {{1, 1, 1}, {1, 1, 1}};

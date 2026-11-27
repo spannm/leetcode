@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0013 extends LeetcodeProblem {
 
-    int romanToInt(final String _s) {
+    int romanToInt(String _s) {
         char prev = ' ';
         int val = 0;
         for (int i = _s.length() - 1; i >= 0; i--) {

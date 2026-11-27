@@ -11,7 +11,7 @@ import java.util.List;
 class Problem2218 extends LeetcodeProblem {
 
     int maxValueOfCoins(List<List<Integer>> _piles, int _nbCoins) {
-        final int size = _piles.size();
+        int size = _piles.size();
         int beginPile = size - 1;
         return calc(_piles, beginPile, _nbCoins, new Integer[size + 1][_nbCoins + 1]);
     }

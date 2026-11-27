@@ -9,20 +9,20 @@ import java.util.Arrays;
  */
 class Problem2090 extends LeetcodeProblem {
 
-    int[] getAverages(final int[] _nums, final int _k) {
+    int[] getAverages(int[] _nums, int _k) {
         if (_k == 0) {
             return _nums;
         }
 
-        final int div = _k * 2 + 1;
-        final int len = _nums.length;
-        final long[] pre = new long[len + 1]; // use long to avoid integer overflow
+        int div = _k * 2 + 1;
+        int len = _nums.length;
+        long[] pre = new long[len + 1]; // use long to avoid integer overflow
 
         for (int i = 0; i < len; i++) {
             pre[i + 1] = pre[i] + _nums[i];
         }
 
-        final int[] out = new int[len];
+        int[] out = new int[len];
         Arrays.fill(out, -1);
 
         for (int i = _k; i < len - _k; i++) {

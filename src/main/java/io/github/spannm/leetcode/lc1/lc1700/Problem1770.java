@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1770 extends LeetcodeProblem {
 
     int maximumScore(int[] nums, int[] multipliers) {
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int n = nums.length;
         int m = multipliers.length;
         int[][] f = new int[m + 1][m + 1];

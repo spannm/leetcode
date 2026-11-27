@@ -5,6 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -13,7 +14,7 @@ import java.util.TreeMap;
 class Problem2863 extends LeetcodeProblem {
 
     int maxSubarrayLength(int[] nums) {
-        TreeMap<Integer, List<Integer>> d = new TreeMap<>(Comparator.reverseOrder());
+        NavigableMap<Integer, List<Integer>> d = new TreeMap<>(Comparator.reverseOrder());
         for (int i = 0; i < nums.length; i++) {
             d.computeIfAbsent(nums[i], k -> new ArrayList<>()).add(i);
         }

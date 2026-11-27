@@ -11,7 +11,7 @@ import java.util.List;
 class Problem0228 extends LeetcodeProblem {
 
     List<String> summaryRanges(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         if (len == 0) {
             return List.of();
         }
@@ -20,7 +20,7 @@ class Problem0228 extends LeetcodeProblem {
             return List.of(Integer.toString(rangeBegin));
         }
 
-        final List<String> ranges = new ArrayList<>();
+        List<String> ranges = new ArrayList<>();
         for (int i = 1; i < len; i++) {
             if (_nums[i] > _nums[i - 1] + 1) {
                 int rangeEnd = _nums[i - 1];

@@ -13,6 +13,7 @@ import java.util.List;
  */
 class Problem1489 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     List<List<Integer>> findCriticalAndPseudoCriticalEdges(int _n, int[][] _inedges) {
         int[][] edges = new int[_inedges.length][4];
 
@@ -34,10 +35,8 @@ class Problem1489 extends LeetcodeProblem {
             int costWithoutEdge = calcCost(_n, edges, null, edge);
             if (costWithoutEdge != min) {
                 criticals.add(edge[3]);
-            } else if (costWithoutEdge == min) {
-                if (calcCost(_n, edges, edge, null) == min) {
-                    pseudo.add(edge[3]);
-                }
+            } else if (costWithoutEdge == min && calcCost(_n, edges, edge, null) == min) {
+                pseudo.add(edge[3]);
             }
         }
 
@@ -55,7 +54,7 @@ class Problem1489 extends LeetcodeProblem {
     }
 
     static int calcCost(int _n, int[][] _edges, int[] _pick, int[] _skip) {
-        final UnionFind unionFind = new UnionFind(_n);
+        UnionFind unionFind = new UnionFind(_n);
         int cost = 0;
 
         if (_pick != null) {
@@ -98,7 +97,8 @@ class Problem1489 extends LeetcodeProblem {
             if (root[_arg] == _arg) {
                 return _arg;
             }
-            return root[_arg] = find(root[_arg]);
+            root[_arg] = find(root[_arg]);
+            return root[_arg];
         }
 
         public void union(int _x, int _y) {

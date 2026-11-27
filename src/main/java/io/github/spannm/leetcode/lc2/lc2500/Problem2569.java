@@ -40,7 +40,7 @@ class Problem2569 extends LeetcodeProblem {
         private int lazy;
     }
 
-    static class SegmentTree {
+    static final class SegmentTree {
         private final int[]  nums;
         private final Node[] tr;
 

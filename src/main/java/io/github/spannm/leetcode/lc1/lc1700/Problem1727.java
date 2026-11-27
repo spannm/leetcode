@@ -7,8 +7,8 @@ import java.util.Arrays;
 class Problem1727 extends LeetcodeProblem {
 
     int largestSubmatrix(int[][] _matrix) {
-        final int nbRows = _matrix.length;
-        final int nbCols = _matrix[0].length;
+        int nbRows = _matrix.length;
+        int nbCols = _matrix[0].length;
         for (int r = 1; r < nbRows; r++) {
             for (int c = 0; c < nbCols; c++) {
                 if (_matrix[r][c] != 0) {

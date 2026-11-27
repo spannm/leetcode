@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
+import java.util.NavigableSet;
 import java.util.TreeSet;
 
 /**
@@ -14,7 +15,7 @@ class Problem2612 extends LeetcodeProblem {
     int[] minReverseOperations(int n, int p, int[] banned, int k) {
         int[] ans = new int[n];
         @SuppressWarnings("unchecked")
-        TreeSet<Integer>[] ts = new TreeSet[] {new TreeSet<>(), new TreeSet<>()};
+        NavigableSet<Integer>[] ts = new TreeSet[] {new TreeSet<>(), new TreeSet<>()};
         for (int i = 0; i < n; i++) {
             ts[i % 2].add(i);
             ans[i] = i == p ? 0 : -1;

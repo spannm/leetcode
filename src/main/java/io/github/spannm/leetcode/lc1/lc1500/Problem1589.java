@@ -25,7 +25,7 @@ class Problem1589 extends LeetcodeProblem {
         }
         Arrays.sort(nums);
         Arrays.sort(d);
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         long ans = 0;
         for (int i = 0; i < n; i++) {
             ans = (ans + 1L * nums[i] * d[i]) % mod;

@@ -10,9 +10,10 @@ import java.util.Arrays;
  */
 class Problem1458 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     static int maxDotProduct(int[] _nums1, int[] _nums2) {
-        final int len1 = _nums1.length;
-        final int len2 = _nums2.length;
+        int len1 = _nums1.length;
+        int len2 = _nums2.length;
 
         if (len1 < len2) {
             return maxDotProduct(_nums2, _nums1);

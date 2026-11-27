@@ -5,7 +5,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1680 extends LeetcodeProblem {
 
     int concatenatedBinary(int _n) {
-        final int mod = 1000000007;
+        int mod = 1000000007;
         int result = 0;
         for (int i = 1; i <= _n; i++) {
             String binary = Integer.toBinaryString(i);

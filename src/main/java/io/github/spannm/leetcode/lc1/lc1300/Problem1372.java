@@ -9,11 +9,11 @@ import io.github.spannm.leetcode.dep.TreeNode;
  */
 class Problem1372 extends LeetcodeProblem {
 
-    final int longestZigZag(final TreeNode _root) {
+    final int longestZigZag(TreeNode _root) {
         return Math.max(longestZigZagImpl(_root, true, 0), longestZigZagImpl(_root, false, 0));
     }
 
-    static int longestZigZagImpl(final TreeNode _root, final boolean _left, final int _currLen) {
+    static int longestZigZagImpl(TreeNode _root, boolean _left, int _currLen) {
         if (_root == null) {
             return _currLen - 1;
         } else if (_root.left == null && _root.right == null) {

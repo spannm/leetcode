@@ -14,11 +14,11 @@ class Problem1444 extends LeetcodeProblem {
     private static final byte EMPTY        = 0;
     private static final byte APPLE        = 1;
 
-    int ways(final String[] _pizza, final int _nbPeople) {
-        final byte nbRows = (byte) _pizza.length;
-        final byte nbCols = (byte) _pizza[0].length();
+    int ways(String[] _pizza, int _nbPeople) {
+        byte nbRows = (byte) _pizza.length;
+        byte nbCols = (byte) _pizza[0].length();
 
-        final byte[][] pizza = Arrays.stream(_pizza).map(row -> {
+        byte[][] pizza = Arrays.stream(_pizza).map(row -> {
             byte[] arr = new byte[nbCols];
             for (int i = 0; i < arr.length; i++) {
                 arr[i] = row.charAt(i) == 'A' ? APPLE : EMPTY;
@@ -26,8 +26,8 @@ class Problem1444 extends LeetcodeProblem {
             return arr;
         }).toArray(byte[][]::new);
 
-        final Integer[][][] dynProg = new Integer[_nbPeople][nbRows][nbCols];
-        final int[][] preSum = new int[nbRows + 1][nbCols + 1];
+        Integer[][][] dynProg = new Integer[_nbPeople][nbRows][nbCols];
+        int[][] preSum = new int[nbRows + 1][nbCols + 1];
 
         for (byte row = (byte) (nbRows - 1); row >= 0; row--) {
             for (int col = nbCols - 1; col >= 0; col--) {
@@ -60,7 +60,8 @@ class Problem1444 extends LeetcodeProblem {
             }
         }
 
-        return _dynProg[_nbCuts][_row][_col] = ans;
+        _dynProg[_nbCuts][_row][_col] = ans;
+        return _dynProg[_nbCuts][_row][_col];
     }
 
 }

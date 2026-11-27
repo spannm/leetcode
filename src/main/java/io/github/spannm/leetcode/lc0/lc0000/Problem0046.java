@@ -11,9 +11,10 @@ import java.util.List;
  */
 class Problem0046 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     List<List<Integer>> permute(int[] _nums) {
         List<Integer> p = new ArrayList<>();
-        final List<List<Integer>> result = permute(p, _nums);
+        List<List<Integer>> result = permute(p, _nums);
 
         p = null;
         _nums = null;
@@ -22,7 +23,7 @@ class Problem0046 extends LeetcodeProblem {
         return result;
     }
 
-    static List<List<Integer>> permute(final List<Integer> _p, final int[] _nums) {
+    static List<List<Integer>> permute(List<Integer> _p, int[] _nums) {
         if (_nums.length == 0) {
             List<List<Integer>> sublist = new ArrayList<>();
             sublist.add(_p);

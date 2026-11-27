@@ -7,7 +7,7 @@ import java.util.List;
 
 class Problem1352 extends LeetcodeProblem {
 
-    static class ProductOfNumbers {
+    static final class ProductOfNumbers {
 
         private List<Integer> list;
 

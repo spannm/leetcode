@@ -7,17 +7,17 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0224 extends LeetcodeProblem {
 
-    int calculate(final String _s) {
+    int calculate(String _s) {
         return calc(_s, _s.length(), new int[] {0});
     }
 
-    static int calc(final String _s, int _len, int[] _idx) {
+    static int calc(String _s, int _len, int[] _idx) {
         int res = 0;
         int num = 0;
         int sign = 1;
 
         while (_idx[0] < _len) {
-            final char c = _s.charAt(_idx[0]++);
+            char c = _s.charAt(_idx[0]++);
             if (c == ' ') {
                 continue;
             } else if (c >= '0' && c <= '9') {

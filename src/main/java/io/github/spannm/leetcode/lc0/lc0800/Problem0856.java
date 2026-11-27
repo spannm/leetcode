@@ -2,12 +2,13 @@ package io.github.spannm.leetcode.lc0.lc0800;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0856 extends LeetcodeProblem {
 
     int scoreOfParentheses(String _s) {
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
         for (int i = 0; i < _s.length(); i++) {
             if (_s.charAt(i) == '(') {
                 stack.push(-1);

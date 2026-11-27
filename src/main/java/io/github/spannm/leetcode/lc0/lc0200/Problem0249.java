@@ -13,13 +13,13 @@ class Problem0249 extends LeetcodeProblem {
         Map<String, List<String>> map = new HashMap<>();
 
         for (String word : _strings) {
-            String key = "";
+            StringBuilder key = new StringBuilder();
             int offset = word.charAt(0) - 'a';
             for (int i = 1; i < word.length(); i++) {
-                key += (word.charAt(i) - offset + 26) % 26;
+                key.append((word.charAt(i) - offset + 26) % 26);
             }
 
-            map.computeIfAbsent(key, k -> new ArrayList<>()).add(word);
+            map.computeIfAbsent(key.toString(), k -> new ArrayList<>()).add(word);
         }
 
         for (List<String> list : map.values()) {

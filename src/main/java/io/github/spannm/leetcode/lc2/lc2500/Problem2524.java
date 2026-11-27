@@ -10,7 +10,7 @@ import java.util.Map;
  */
 class Problem2524 extends LeetcodeProblem {
 
-    private final int mod = (int) 1e9 + 7;
+    private static final int MOD = (int) 1e9 + 7;
 
     int maxFrequencyScore(int[] nums, int k) {
         Map<Integer, Integer> cnt = new HashMap<>();
@@ -19,7 +19,7 @@ class Problem2524 extends LeetcodeProblem {
         }
         long cur = 0;
         for (var e : cnt.entrySet()) {
-            cur = (cur + qpow(e.getKey(), e.getValue())) % mod;
+            cur = (cur + qpow(e.getKey(), e.getValue())) % MOD;
         }
         long ans = cur;
         for (int i = k; i < nums.length; i++) {
@@ -27,16 +27,16 @@ class Problem2524 extends LeetcodeProblem {
             int b = nums[i];
             if (a != b) {
                 if (cnt.getOrDefault(b, 0) > 0) {
-                    cur += (b - 1) * qpow(b, cnt.get(b)) % mod;
+                    cur += (b - 1) * qpow(b, cnt.get(b)) % MOD;
                 } else {
                     cur += b;
                 }
                 if (cnt.getOrDefault(a, 0) > 1) {
-                    cur -= (a - 1) * qpow(a, cnt.get(a) - 1) % mod;
+                    cur -= (a - 1) * qpow(a, cnt.get(a) - 1) % MOD;
                 } else {
                     cur -= a;
                 }
-                cur = (cur + mod) % mod;
+                cur = (cur + MOD) % MOD;
                 cnt.put(b, cnt.getOrDefault(b, 0) + 1);
                 cnt.put(a, cnt.getOrDefault(a, 0) - 1);
                 ans = Math.max(ans, cur);
@@ -49,9 +49,9 @@ class Problem2524 extends LeetcodeProblem {
         long ans = 1;
         for (; n > 0; n >>= 1) {
             if ((n & 1) == 1) {
-                ans = ans * a % mod;
+                ans = ans * a % MOD;
             }
-            a = a * a % mod;
+            a = a * a % MOD;
         }
         return ans;
     }

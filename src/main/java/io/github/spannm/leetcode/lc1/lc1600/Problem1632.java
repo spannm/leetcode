@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -14,7 +15,7 @@ class Problem1632 extends LeetcodeProblem {
     int[][] matrixRankTransform(int[][] _matrix) {
         int nbRows = _matrix.length;
         int nbCols = _matrix[0].length;
-        TreeMap<Integer, List<int[]>> d = new TreeMap<>();
+        NavigableMap<Integer, List<int[]>> d = new TreeMap<>();
         for (int r = 0; r < nbRows; r++) {
             for (int c = 0; c < nbCols; c++) {
                 d.computeIfAbsent(_matrix[r][c], k -> new ArrayList<>()).add(new int[] {r, c});

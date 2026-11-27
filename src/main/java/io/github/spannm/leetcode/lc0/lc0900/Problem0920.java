@@ -12,7 +12,8 @@ class Problem0920 extends LeetcodeProblem {
 
     private static final int MOD = (int) (1e9 + 7);
 
-    int numMusicPlaylists(final int _songCount, final int _playlistLen, final int _repeatAfterCount) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int numMusicPlaylists(int _songCount, int _playlistLen, int _repeatAfterCount) {
         int[] used = new int[_songCount + 1];
         Map<String, Integer> memo = new HashMap<>();
         int ways = 0;

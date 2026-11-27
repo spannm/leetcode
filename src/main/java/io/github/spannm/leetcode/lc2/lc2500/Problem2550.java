@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2550 extends LeetcodeProblem {
 
     int monkeyMove(int n) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         return (qpow(2, n, mod) - 2 + mod) % mod;
     }
 

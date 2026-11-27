@@ -93,6 +93,8 @@ public class TreeNode {
     /**
      * The in-order traversal consists of first visiting the left sub-tree, then the root node, and finally the right
      * sub-tree.
+     *
+     * @param _node the root of the tree to print
      */
     public static void printInOrder(TreeNode _node) {
         if (_node != null) {
@@ -104,6 +106,8 @@ public class TreeNode {
 
     /**
      * Pre-order traversal visits first the root node, then the left sub-tree, and finally the right sub-tree.
+     *
+     * @param _node the root of the tree to print
      */
     public static void printPreOrder(TreeNode _node) {
         if (_node != null) {
@@ -115,6 +119,8 @@ public class TreeNode {
 
     /**
      * Post-order traversal visits the left sub-tree, the right subt-ree, and the root node at the end.
+     *
+     * @param _node the root of the tree to print
      */
     public static void printPostOrder(TreeNode _node) {
         if (_node != null) {

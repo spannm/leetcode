@@ -11,10 +11,10 @@ import java.util.*;
  */
 class Problem0863 extends LeetcodeProblem {
 
-    List<Integer> distanceK(final TreeNode _root, final TreeNode _target, int _k) {
-        final List<Integer> answer = new ArrayList<>();
-        final Map<Integer, TreeNode> parent = new HashMap<>();
-        final Queue<TreeNode> q = new LinkedList<>();
+    List<Integer> distanceK(TreeNode _root, TreeNode _target, int _k) {
+        List<Integer> answer = new ArrayList<>();
+        Map<Integer, TreeNode> parent = new HashMap<>();
+        Queue<TreeNode> q = new LinkedList<>();
         q.offer(_root);
 
         while (!q.isEmpty()) {
@@ -38,7 +38,7 @@ class Problem0863 extends LeetcodeProblem {
         q.offer(_target);
 
         while (_k > 0 && !q.isEmpty()) {
-            final int sz = q.size();
+            int sz = q.size();
 
             for (int i = 0; i < sz; i++) {
                 TreeNode top = q.poll();

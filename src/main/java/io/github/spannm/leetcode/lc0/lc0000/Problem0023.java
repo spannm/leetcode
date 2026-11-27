@@ -22,7 +22,7 @@ class Problem0023 extends LeetcodeProblem {
             return mergeSort(_lists[_idxBgn], _lists[_idxEnd]);
         }
 
-        final int idxMid = _idxBgn + (_idxEnd - _idxBgn) / 2;
+        int idxMid = _idxBgn + (_idxEnd - _idxBgn) / 2;
         ListNode listLeft = divideAndConquer(_lists, _idxBgn, idxMid);
         ListNode listRight = divideAndConquer(_lists, idxMid + 1, _idxEnd);
 

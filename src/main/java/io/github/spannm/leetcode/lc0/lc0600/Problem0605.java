@@ -12,7 +12,7 @@ class Problem0605 extends LeetcodeProblem {
             return true;
         }
 
-        final int len = _flowerbed.length;
+        int len = _flowerbed.length;
         int nbFilled = 0;
 
         for (int i = 0; i < len; i++) {

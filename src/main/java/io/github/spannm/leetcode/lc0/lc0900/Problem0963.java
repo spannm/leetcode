@@ -30,12 +30,10 @@ class Problem0963 extends LeetcodeProblem {
                             int y3 = _points[k][1];
                             int x4 = x2 - x1 + x3;
                             int y4 = y2 - y1 + y3;
-                            if (s.contains(f(x4, y4))) {
-                                if ((x2 - x1) * (x3 - x1) + (y2 - y1) * (y3 - y1) == 0) {
-                                    int ww = (x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1);
-                                    int hh = (x3 - x1) * (x3 - x1) + (y3 - y1) * (y3 - y1);
-                                    ans = Math.min(ans, Math.sqrt((long) ww * hh));
-                                }
+                            if (s.contains(f(x4, y4)) && (x2 - x1) * (x3 - x1) + (y2 - y1) * (y3 - y1) == 0) {
+                                int ww = (x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1);
+                                int hh = (x3 - x1) * (x3 - x1) + (y3 - y1) * (y3 - y1);
+                                ans = Math.min(ans, Math.sqrt((long) ww * hh));
                             }
                         }
                     }

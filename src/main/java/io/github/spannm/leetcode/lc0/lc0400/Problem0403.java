@@ -7,6 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0403 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     boolean canCross(int[] _stones) {
         int nbStones = _stones.length;
         boolean[][] dp = new boolean[nbStones][nbStones + 1];

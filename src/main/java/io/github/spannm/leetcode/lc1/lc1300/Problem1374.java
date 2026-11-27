@@ -8,15 +8,15 @@ class Problem1374 extends LeetcodeProblem {
         StringBuilder sb = new StringBuilder();
         if (_n > 1 && _n % 2 == 0) {
             while (_n-- > 1) {
-                sb.append("a");
+                sb.append('a');
             }
         } else if (_n > 1) {
             while (_n-- > 2) {
-                sb.append("a");
+                sb.append('a');
             }
-            sb.append("b");
+            sb.append('b');
         }
-        sb.append("z");
+        sb.append('z');
         return sb.toString();
     }
 

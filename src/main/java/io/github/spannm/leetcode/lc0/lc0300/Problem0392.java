@@ -8,11 +8,11 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0392 extends LeetcodeProblem {
 
     boolean isSubsequence(String _sub, String _str) {
-        final int subLen = _sub.length();
+        int subLen = _sub.length();
         if (subLen == 0) {
             return true;
         }
-        final int strLen = _str.length();
+        int strLen = _str.length();
         if (subLen > strLen) {
             return false;
         }

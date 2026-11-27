@@ -13,6 +13,7 @@ class Problem1114 extends LeetcodeProblem {
     static class Foo {
 
         private final Queue<Integer> orderQueue = new LinkedBlockingQueue<>();
+        private final Object         lock       = new Object();
         private volatile Integer     next;
 
         Foo() {
@@ -21,15 +22,14 @@ class Problem1114 extends LeetcodeProblem {
 
         Foo(Integer... _order) {
             if (_order == null || _order.length != 3) {
-                throw new IllegalArgumentException("Invalid order: " + Arrays.toString(_order));
+                throw new IllegalArgumentException(String.format("Invalid order: %s", Arrays.toString(_order)));
             }
             orderQueue.addAll(List.of(_order));
             next = getNext();
         }
 
         private Integer getNext() {
-            Integer n = orderQueue.poll();
-            return n;
+            return orderQueue.poll();
         }
 
         public void first() {
@@ -56,13 +56,15 @@ class Problem1114 extends LeetcodeProblem {
             doAction(3, _printThird);
         }
 
-        private synchronized void doAction(int _order, Runnable _r) throws InterruptedException {
-            while (next != _order) {
-                wait();
+        private void doAction(int _order, Runnable _r) throws InterruptedException {
+            synchronized (lock) {
+                while (next != _order) {
+                    lock.wait();
+                }
+                _r.run();
+                next = getNext();
+                lock.notifyAll();
             }
-            _r.run();
-            next = getNext();
-            notifyAll();
         }
 
     }

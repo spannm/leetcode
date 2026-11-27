@@ -8,7 +8,7 @@ import java.util.Map;
 class Problem0923 extends LeetcodeProblem {
 
     int threeSumMulti(int[] _a, int _target) {
-        final int mod = 1000000007;
+        int mod = 1000000007;
         Map<Integer, Long> map = new HashMap<>();
         for (int num : _a) {
             map.put(num, map.getOrDefault(num, 0L) + 1);

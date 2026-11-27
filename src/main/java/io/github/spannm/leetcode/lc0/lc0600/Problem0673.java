@@ -8,8 +8,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0673 extends LeetcodeProblem {
 
-    int findNumberOfLIS(final int[] _nums) {
-        final int len = _nums.length;
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int findNumberOfLIS(int[] _nums) {
+        int len = _nums.length;
         int[] dp = new int[len];
         int[] counts = new int[len];
         dp[0] = 1;

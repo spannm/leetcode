@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1027 extends LeetcodeProblem {
 
     int longestArithSeqLength(int[] _nums) {
-        final int len = _nums.length;
-        final int[][] dp = new int[len][1001];
+        int len = _nums.length;
+        int[][] dp = new int[len][1001];
         int max = 0;
 
         for (int i = 1; i < len; i++) {

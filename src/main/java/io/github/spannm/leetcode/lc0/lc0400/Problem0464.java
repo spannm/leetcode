@@ -19,12 +19,11 @@ class Problem0464 extends LeetcodeProblem {
         if (res == null) {
             res = false;
             for (int i = 1; i <= maxChoosableInteger; i++) {
-                if (0 == ((state >> i) & 1)) {
-                    if (t + i >= desiredTotal
-                        || !dfs(state | 1 << i, t + i, maxChoosableInteger, desiredTotal, _memo)) {
-                        res = true;
-                        break;
-                    }
+                if (0 == ((state >> i) & 1)
+                    && (t + i >= desiredTotal
+                        || !dfs(state | 1 << i, t + i, maxChoosableInteger, desiredTotal, _memo))) {
+                    res = true;
+                    break;
                 }
             }
             _memo.put(state, res);

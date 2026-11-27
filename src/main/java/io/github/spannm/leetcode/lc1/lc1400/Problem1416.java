@@ -8,12 +8,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1416 extends LeetcodeProblem {
 
     static int numberOfArrays(String _str, int _range) {
-        final int len = _str.length();
-        final char[] astr = _str.toCharArray();
+        int len = _str.length();
+        char[] astr = _str.toCharArray();
 
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
 
-        final int[] dp = new int[len + 1];
+        int[] dp = new int[len + 1];
         dp[len] = 1;
 
         for (int i = len - 1; i >= 0; i--) {

@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 public class Problem1493 extends LeetcodeProblem {
 
-    int longestSubarray(final int[] _nums) {
-        final int len = _nums.length;
+    int longestSubarray(int[] _nums) {
+        int len = _nums.length;
 
         int c1 = 0; // number of ones after last 0
         int c2 = 0; // count of ones before last 0

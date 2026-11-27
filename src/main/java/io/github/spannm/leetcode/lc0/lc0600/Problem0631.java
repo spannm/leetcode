@@ -2,9 +2,10 @@ package io.github.spannm.leetcode.lc0.lc0600;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Stack;
 
 class Problem0631 extends LeetcodeProblem {
 
@@ -12,7 +13,7 @@ class Problem0631 extends LeetcodeProblem {
 
         private final Formula[][]  formulas;
 
-        private final Stack<int[]> stack = new Stack<>();
+        private final Deque<int[]> stack = new ArrayDeque<>();
 
         Excel(int _h, char _w) {
             formulas = new Formula[_h][_w - 'A' + 1];

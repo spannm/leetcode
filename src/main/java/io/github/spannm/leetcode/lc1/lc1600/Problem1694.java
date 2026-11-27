@@ -15,13 +15,10 @@ class Problem1694 extends LeetcodeProblem {
         sb.setLength(0);
         for (int i = 0; i < cleaned.length();) {
             if (i + 4 == cleaned.length()) {
-                sb.append(cleaned, i, i + 2);
-                sb.append("-");
-                sb.append(cleaned.substring(i + 2));
+                sb.append(cleaned, i, i + 2).append('-').append(cleaned.substring(i + 2));
                 break;
             } else if (i + 3 <= cleaned.length()) {
-                sb.append(cleaned, i, i + 3);
-                sb.append("-");
+                sb.append(cleaned, i, i + 3).append('-');
                 i += 3;
             } else {
                 sb.append(cleaned.substring(i));

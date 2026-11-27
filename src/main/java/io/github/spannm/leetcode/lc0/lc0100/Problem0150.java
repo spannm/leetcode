@@ -2,14 +2,16 @@ package io.github.spannm.leetcode.lc0.lc0100;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.Set;
-import java.util.Stack;
 
 class Problem0150 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int evalRPN(String[] _tokens) {
         Set<String> operators = Set.of("+", "-", "*", "/");
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
         for (String token : _tokens) {
             if (operators.contains(token)) {
                 int secondNum = stack.pop();

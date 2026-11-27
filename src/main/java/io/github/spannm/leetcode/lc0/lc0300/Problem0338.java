@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0338 extends LeetcodeProblem {
 
     int[] countBits(int _n) {
-        final int[] ans = new int[_n + 1];
+        int[] ans = new int[_n + 1];
         for (int i = 1; i <= _n; i++) {
             ans[i] = ans[i & i - 1] + 1;
         }

@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0066 extends LeetcodeProblem {
 
-    int[] plusOne(final int[] _digits) {
-        final int len = _digits.length;
+    int[] plusOne(int[] _digits) {
+        int len = _digits.length;
         _digits[len - 1] += 1;
 
         for (int i = len - 1; i >= 0; i--) {

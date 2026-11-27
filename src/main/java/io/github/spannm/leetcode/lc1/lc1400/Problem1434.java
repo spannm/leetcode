@@ -27,7 +27,7 @@ class Problem1434 extends LeetcodeProblem {
                 g[v].add(i);
             }
         }
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[][] f = new int[m + 1][1 << n];
         f[0][0] = 1;
         for (int i = 1; i <= m; i++) {

@@ -39,11 +39,11 @@ public class ListNode {
     public String toString() {
         ListNode node = this;
         StringBuilder sb = new StringBuilder()
-            .append("[")
+            .append('[')
             .append(val)
-            .append("]");
+            .append(']');
         while ((node = node.next) != null) {
-            sb.append(",").append("[").append(node.val).append("]");
+            sb.append(',').append('[').append(node.val).append(']');
 
         }
         return sb.toString();

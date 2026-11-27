@@ -19,7 +19,7 @@ class Problem0794 extends LeetcodeProblem {
     static boolean win(String[] _board, char _x) {
         for (int i = 0; i < 3; i++) {
             if ((_board[i].charAt(0) == _x && _board[i].charAt(1) == _x && _board[i].charAt(2) == _x)
-             || (_board[0].charAt(i) == _x && _board[1].charAt(i) == _x && _board[2].charAt(i) == _x)) {
+                || (_board[0].charAt(i) == _x && _board[1].charAt(i) == _x && _board[2].charAt(i) == _x)) {
                 return true;
             }
         }

@@ -9,7 +9,7 @@ class Problem2585 extends LeetcodeProblem {
 
     int waysToReachTarget(int target, int[][] types) {
         int n = types.length;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[][] f = new int[n + 1][target + 1];
         f[0][0] = 1;
         for (int i = 1; i <= n; i++) {

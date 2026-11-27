@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2787 extends LeetcodeProblem {
 
     int numberOfWays(int n, int x) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[][] f = new int[n + 1][n + 1];
         f[0][0] = 1;
         for (int i = 1; i <= n; i++) {

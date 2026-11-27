@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc2.lc2100;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableMap;
 
 class Problem2165 extends LeetcodeProblem {
 
@@ -11,7 +12,7 @@ class Problem2165 extends LeetcodeProblem {
             return _num;
         }
         boolean negative = _num < 0;
-        TreeMap<Integer, Integer> tmap = new TreeMap<>();
+        NavigableMap<Integer, Integer> tmap = new TreeMap<>();
         while (_num != 0) {
             int digit = (int) Math.abs(_num % 10);
             tmap.put(digit, tmap.getOrDefault(digit, 0) + 1);

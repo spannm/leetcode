@@ -2,13 +2,15 @@ package io.github.spannm.leetcode.lc0.lc0300;
 
 import io.github.spannm.leetcode.LeetcodeProblem;
 
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class Problem0394 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     String decodeString(String _s) {
-        Stack<Integer> count = new Stack<>();
-        Stack<String> str = new Stack<>();
+        Deque<Integer> count = new ArrayDeque<>();
+        Deque<String> str = new ArrayDeque<>();
 
         int idx = 0;
         str.push("");

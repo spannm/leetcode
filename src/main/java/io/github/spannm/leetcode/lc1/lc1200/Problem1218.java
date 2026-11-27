@@ -11,9 +11,9 @@ import java.util.Map;
  */
 class Problem1218 extends LeetcodeProblem {
 
-    int longestSubsequence(final int[] _arr, final int _difference) {
-        final int len = _arr.length;
-        final Map<Integer, Integer> dp = new HashMap<>(len); // Stores max length at each index
+    int longestSubsequence(int[] _arr, int _difference) {
+        int len = _arr.length;
+        Map<Integer, Integer> dp = new HashMap<>(len); // Stores max length at each index
 
         int result = 1; // Initialize with the minimum length of 1
 

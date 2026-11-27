@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0198 extends LeetcodeProblem {
 
     int rob(int[] _money) {
-        final int nbHouses = _money.length;
+        int nbHouses = _money.length;
         if (nbHouses == 1) {
             return _money[0];
         }

@@ -8,10 +8,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0239 extends LeetcodeProblem {
 
     int[] maxSlidingWindow(int[] _nums, int _k) {
-        final int len = _nums.length;
-        final int[] out = new int[len - _k + 1];
+        int len = _nums.length;
+        int[] out = new int[len - _k + 1];
         int outidx = 0;
-        final java.util.Deque<Integer> deq = new java.util.ArrayDeque<>(3); // stores *indices*
+        java.util.Deque<Integer> deq = new java.util.ArrayDeque<>(3); // stores *indices*
 
         for (int i = 0; i < len; i++) {
             while (!deq.isEmpty() && _nums[deq.getLast()] <= _nums[i]) {

@@ -19,7 +19,7 @@ class Problem0662 extends LeetcodeProblem {
     static int searchTree(Deque<TreeNode> _queue) {
         MaxInteger maxWidth = new MaxInteger(1);
         while (!_queue.isEmpty()) {
-            final int sz = _queue.size();
+            int sz = _queue.size();
             int left = _queue.peek().val;
             int right = left;
             for (int i = 0; i < sz; i++) {

@@ -11,10 +11,10 @@ import java.util.List;
 class Problem0054 extends LeetcodeProblem {
 
     static List<Integer> spiralOrder(int[][] _matrix) {
-        final int nbRows = _matrix.length;
-        final int nbCols = _matrix[0].length;
+        int nbRows = _matrix.length;
+        int nbCols = _matrix[0].length;
 
-        final List<Integer> spiral = new ArrayList<>(nbRows * nbCols);
+        List<Integer> spiral = new ArrayList<>(nbRows * nbCols);
 
         int left = 0;
         int right = nbCols - 1;

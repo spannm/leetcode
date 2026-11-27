@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.dep.ListNode;
  */
 class Problem0086 extends LeetcodeProblem {
 
-    ListNode partition(ListNode _head, final int _x) {
-        final int invalidVal = -101;
+    ListNode partition(ListNode _head, int _x) {
+        int invalidVal = -101;
 
         ListNode lessBgn = new ListNode(invalidVal);
         ListNode less = lessBgn;

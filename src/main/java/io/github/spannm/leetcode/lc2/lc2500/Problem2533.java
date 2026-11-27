@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2533 extends LeetcodeProblem {
 
     int goodBinaryStrings(int minLength, int maxLength, int oneGroup, int zeroGroup) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[] f = new int[maxLength + 1];
         f[0] = 1;
         for (int i = 1; i <= maxLength; i++) {

@@ -7,6 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0168 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     String convertToTitle(int _columnNumber) {
         StringBuilder sb = new StringBuilder();
         while (_columnNumber > 0) {

@@ -13,7 +13,7 @@ import java.util.Queue;
  */
 class Problem0102 extends LeetcodeProblem {
 
-    List<List<Integer>> levelOrder(final TreeNode _root) {
+    List<List<Integer>> levelOrder(TreeNode _root) {
         if (_root == null) {
             return List.of();
         }

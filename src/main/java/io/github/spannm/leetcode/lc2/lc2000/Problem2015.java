@@ -4,6 +4,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 /**
@@ -12,8 +13,8 @@ import java.util.TreeMap;
 class Problem2015 extends LeetcodeProblem {
 
     int[][] averageHeightOfBuildings(int[][] buildings) {
-        TreeMap<Integer, Integer> height = new TreeMap<>();
-        TreeMap<Integer, Integer> cnt = new TreeMap<>();
+        NavigableMap<Integer, Integer> height = new TreeMap<>();
+        NavigableMap<Integer, Integer> cnt = new TreeMap<>();
         for (var v : buildings) {
             int s = v[0];
             int e = v[1];

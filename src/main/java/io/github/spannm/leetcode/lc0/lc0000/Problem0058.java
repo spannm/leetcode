@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0058 extends LeetcodeProblem {
 
-    int lengthOfLastWord(final String _s) {
-        final int len = _s.length();
+    int lengthOfLastWord(String _s) {
+        int len = _s.length();
         boolean start = false;
         int count = 0;
 

@@ -3,7 +3,6 @@ package io.github.spannm.leetcode.lc1.lc1200;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayList;
-import java.util.LinkedList;
 import java.util.List;
 
 class Problem1260 extends LeetcodeProblem {
@@ -13,7 +12,7 @@ class Problem1260 extends LeetcodeProblem {
         int n = _grid[0].length;
         int totalNumbers = m * n;
         int start = totalNumbers - _k % totalNumbers;
-        LinkedList<List<Integer>> result = new LinkedList<>();
+        List<List<Integer>> result = new ArrayList<>();
         for (int i = start; i < totalNumbers + start; i++) {
             int moveIndex = i % totalNumbers;
             int moveRow = moveIndex / n;
@@ -21,7 +20,7 @@ class Problem1260 extends LeetcodeProblem {
             if ((i - start) % n == 0) {
                 result.add(new ArrayList<>());
             }
-            result.peekLast().add(_grid[moveRow][moveColumn]);
+            result.get(result.size() - 1).add(_grid[moveRow][moveColumn]);
         }
         return result;
     }

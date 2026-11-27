@@ -11,9 +11,9 @@ import java.util.Queue;
 class Problem0649 extends LeetcodeProblem {
 
     static String predictPartyVictory(String _senate) {
-        final int len = _senate.length();
-        final Queue<Integer> qRadiant = new LinkedList<>();
-        final Queue<Integer> qDire = new LinkedList<>();
+        int len = _senate.length();
+        Queue<Integer> qRadiant = new LinkedList<>();
+        Queue<Integer> qDire = new LinkedList<>();
 
         for (int i = 0; i < len; i++) {
             if (_senate.charAt(i) == 'R') {

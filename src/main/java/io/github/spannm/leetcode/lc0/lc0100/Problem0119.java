@@ -10,7 +10,8 @@ import java.util.List;
  */
 class Problem0119 extends LeetcodeProblem {
 
-    List<Integer> getRow(final int _rowIndex) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    List<Integer> getRow(int _rowIndex) {
         if (_rowIndex < 0) {
             return List.of();
         }

@@ -7,9 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1020 extends LeetcodeProblem {
 
-    int numEnclaves(final int[][] _grid) {
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length;
+    int numEnclaves(int[][] _grid) {
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length;
 
         // mark all boundary land cells and their connected cells
         for (int row = 0; row < rowCount; row++) {
@@ -33,7 +33,7 @@ class Problem1020 extends LeetcodeProblem {
         return count;
     }
 
-    static void dfs(int _row, int _col, final int[][] _grid, int _rowCount, int _colCount) {
+    static void dfs(int _row, int _col, int[][] _grid, int _rowCount, int _colCount) {
         if (_row < 0 || _row >= _rowCount || _col < 0 || _col >= _colCount || _grid[_row][_col] != 1) {
             return;
         }

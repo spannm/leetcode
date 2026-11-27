@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2912 extends LeetcodeProblem {
 
     int numberOfWays(int n, int m, int k, int[] source, int[] dest) {
-        final int mod = 1000000007;
+        int mod = 1000000007;
         long[] f = new long[4];
         f[0] = 1;
         while (k-- > 0) {

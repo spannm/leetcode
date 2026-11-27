@@ -11,7 +11,7 @@ class Problem1556 extends LeetcodeProblem {
             sb.append(str.charAt(i));
             j++;
             if (j % 3 == 0) {
-                sb.append(".");
+                sb.append('.');
             }
         }
         String result = sb.reverse().toString();

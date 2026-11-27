@@ -10,25 +10,26 @@ import java.util.*;
  */
 class Problem0773 extends LeetcodeProblem {
 
-    private final int m = 2;
-    private final int n = 3;
+    private static final int M = 2;
+    private static final int N = 3;
 
     int slidingPuzzle(int[][] _board) {
-        String start = "";
-        String end = "123450";
-        String seq = "";
-        for (int r = 0; r < m; r++) {
-            for (int c = 0; c < n; c++) {
-                start += _board[r][c];
+        StringBuilder sb = new StringBuilder();
+        StringBuilder seq = new StringBuilder();
+        for (int r = 0; r < M; r++) {
+            for (int c = 0; c < N; c++) {
+                sb.append(_board[r][c]);
                 if (_board[r][c] != 0) {
-                    seq += _board[r][c];
+                    seq.append(_board[r][c]);
                 }
             }
         }
-        if (!check(seq)) {
+        if (!check(seq.toString())) {
             return -1;
         }
         Queue<Pair<Integer, String>> q = new PriorityQueue<>(Comparator.comparingInt(Pair::getKey));
+        String start = sb.toString();
+        String end = "123450";
         Map<String, Integer> dist = new HashMap<>();
         dist.put(start, 0);
         q.offer(new Pair<>(f(start), start));
@@ -40,14 +41,14 @@ class Problem0773 extends LeetcodeProblem {
                 return step;
             }
             int p1 = state.indexOf('0');
-            int i = p1 / n;
-            int j = p1 % n;
+            int i = p1 / N;
+            int j = p1 % N;
             char[] s = state.toCharArray();
             for (int k = 0; k < 4; k++) {
                 int x = i + dirs[k];
                 int y = j + dirs[k + 1];
-                if (x >= 0 && x < m && y >= 0 && y < n) {
-                    int p2 = x * n + y;
+                if (x >= 0 && x < M && y >= 0 && y < N) {
+                    int p2 = x * N + y;
                     swap(s, p1, p2);
                     String next = String.valueOf(s);
                     if (!dist.containsKey(next) || dist.get(next) > step + 1) {
@@ -69,10 +70,10 @@ class Problem0773 extends LeetcodeProblem {
 
     private int f(String _s) {
         int ans = 0;
-        for (int i = 0; i < m * n; i++) {
+        for (int i = 0; i < M * N; i++) {
             if (_s.charAt(i) != '0') {
                 int num = _s.charAt(i) - '1';
-                ans += Math.abs(i / n - num / n) + Math.abs(i % n - num % n);
+                ans += Math.abs(i / N - num / N) + Math.abs(i % N - num % N);
             }
         }
         return ans;

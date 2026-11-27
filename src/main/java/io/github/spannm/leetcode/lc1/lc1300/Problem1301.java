@@ -10,11 +10,12 @@ import java.util.List;
  */
 class Problem1301 extends LeetcodeProblem {
 
+    private static final int MOD = (int) 1e9 + 7;
+
     private List<String> board;
     private int          sz;
     private int[][]      f;
     private int[][]      g;
-    private final int    mod = (int) 1e9 + 7;
 
     int[] pathsWithMaxScore(List<String> _board) {
         board = _board;
@@ -56,7 +57,7 @@ class Problem1301 extends LeetcodeProblem {
             f[i][j] = f[x][y];
             g[i][j] = g[x][y];
         } else if (f[x][y] == f[i][j]) {
-            g[i][j] = (g[i][j] + g[x][y]) % mod;
+            g[i][j] = (g[i][j] + g[x][y]) % MOD;
         }
     }
 

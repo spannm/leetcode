@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem1449 extends LeetcodeProblem {
 
     String largestNumber(int[] cost, int target) {
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int[][] f = new int[10][target + 1];
         int[][] g = new int[10][target + 1];
         for (var e : f) {

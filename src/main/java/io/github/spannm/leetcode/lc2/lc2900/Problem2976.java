@@ -10,7 +10,7 @@ import java.util.Arrays;
 class Problem2976 extends LeetcodeProblem {
 
     long minimumCost(String _source, String _target, char[] _orig, char[] _changed, int[] _cost) {
-        final int inf = 1 << 29;
+        int inf = 1 << 29;
         int[][] g = new int[26][26];
         for (int i = 0; i < 26; i++) {
             Arrays.fill(g[i], inf);

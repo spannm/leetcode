@@ -13,7 +13,7 @@ class Problem0726 extends LeetcodeProblem {
 
     String countOfAtoms(String _formula) {
         if (_formula == null || _formula.isBlank() || _formula.length() > 1000) {
-            throw new IllegalArgumentException("Invalid formula: " + _formula);
+            throw new IllegalArgumentException(String.format("Invalid formula: %s", _formula));
         }
         String f = "(" + _formula + ")";
 
@@ -23,7 +23,7 @@ class Problem0726 extends LeetcodeProblem {
         // pattern to match the formula content found in parenthesis
         java.util.regex.Pattern pattContent1 = java.util.regex.Pattern.compile("([A-Z][a-z]*)([0-9]*)");
 
-        final Map<String, Integer> results = new TreeMap<>();
+        Map<String, Integer> results = new TreeMap<>();
 
         // resolve formulas inside out (resolve innermost formula first)
         java.util.regex.Matcher matcherParens = pattParens.matcher(f);

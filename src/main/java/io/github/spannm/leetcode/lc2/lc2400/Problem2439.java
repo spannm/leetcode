@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2439 extends LeetcodeProblem {
 
     int minimizeArrayValue(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         long sum = 0;
         int min = 0;
         for (int index = 0; index < len; ++index) {

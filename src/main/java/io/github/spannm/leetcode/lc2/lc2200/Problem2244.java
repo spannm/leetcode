@@ -23,7 +23,7 @@ class Problem2244 extends LeetcodeProblem {
         int rounds = 0;
         for (Map.Entry<Integer, Integer> e : taskCounts.entrySet()) {
             int count = e.getValue();
-            int diffRounds = 0;
+            int diffRounds;
 
             if (count == 2 || count == 3) {
                 diffRounds = 1;

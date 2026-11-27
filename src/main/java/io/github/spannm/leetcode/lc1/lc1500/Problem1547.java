@@ -11,12 +11,12 @@ class Problem1547 extends LeetcodeProblem {
 
     static int minCost(int _n, int[] _cuts) {
         // add two sentinel values to cuts: left and right edges of the stick
-        final int len = _cuts.length + 2;
-        final int[] cuts = Arrays.copyOf(_cuts, len);
+        int len = _cuts.length + 2;
+        int[] cuts = Arrays.copyOf(_cuts, len);
         cuts[len - 1] = _n;
         Arrays.sort(cuts);
 
-        final int[][] dp = new int[len][len];
+        int[][] dp = new int[len][len];
         for (int i = len - 1; i >= 0; i--) {
             for (int j = i + 1; j < len; j++) {
                 for (int k = i + 1; k < j; k++) {

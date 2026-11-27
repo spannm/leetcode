@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1987 extends LeetcodeProblem {
 
     int numberOfUniqueGoodSubsequences(String binary) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int f = 0;
         int g = 0;
         int ans = 0;

@@ -12,9 +12,9 @@ class Problem2328 extends LeetcodeProblem {
 
     static final int MOD = (int) Math.pow(10, 9) + 7;
 
-    static int countPaths(final int[][] _grid) {
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length;
+    static int countPaths(int[][] _grid) {
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length;
 
         int[][] dp = new int[rowCount][colCount];
         for (int[] row : dp) {
@@ -43,8 +43,8 @@ class Problem2328 extends LeetcodeProblem {
             return 0;
         }
 
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length;
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length;
 
         if (_row >= rowCount || _col >= colCount || _grid[_row][_col] <= _parent) {
             return 0;
@@ -52,12 +52,13 @@ class Problem2328 extends LeetcodeProblem {
             return _dp[_row][_col];
         }
 
-        final int down = calc(_row + 1, _col, _grid, _dp, _grid[_row][_col]) % MOD;
-        final int up = calc(_row - 1, _col, _grid, _dp, _grid[_row][_col]) % MOD;
-        final int right = calc(_row, _col + 1, _grid, _dp, _grid[_row][_col]) % MOD;
-        final int left = calc(_row, _col - 1, _grid, _dp, _grid[_row][_col]) % MOD;
+        int down = calc(_row + 1, _col, _grid, _dp, _grid[_row][_col]) % MOD;
+        int up = calc(_row - 1, _col, _grid, _dp, _grid[_row][_col]) % MOD;
+        int right = calc(_row, _col + 1, _grid, _dp, _grid[_row][_col]) % MOD;
+        int left = calc(_row, _col - 1, _grid, _dp, _grid[_row][_col]) % MOD;
 
-        return _dp[_row][_col] = (down + up + right + left + 1) % MOD;
+        _dp[_row][_col] = (down + up + right + left + 1) % MOD;
+        return _dp[_row][_col];
     }
 
 }

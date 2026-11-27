@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0880 extends LeetcodeProblem {
 
     String decodeAtIndex(String _s, int _k) {
-        final int len = _s.length();
+        int len = _s.length();
         long decodedSz = 0;
 
         // Calculate the total size of the decoded string

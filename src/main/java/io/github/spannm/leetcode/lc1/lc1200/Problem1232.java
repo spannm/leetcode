@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1232 extends LeetcodeProblem {
 
     boolean checkStraightLine(int[][] _co) {
-        final int len = _co.length;
+        int len = _co.length;
         if (len == 2) {
             return true;
         }

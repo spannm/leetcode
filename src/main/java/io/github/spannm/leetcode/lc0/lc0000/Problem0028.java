@@ -9,8 +9,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0028 extends LeetcodeProblem {
 
     int strStr(String _haystack, String _needle) {
-        final int needleLen = _needle.length();
-        final int haystackLen = _haystack.length();
+        int needleLen = _needle.length();
+        int haystackLen = _haystack.length();
         if (needleLen > haystackLen) {
             return -1;
         }

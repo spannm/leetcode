@@ -31,7 +31,8 @@ class Problem1420 extends LeetcodeProblem {
             ans = (ans + numOfArrays(_n, _m, _k, _index + 1, _cost, _prev, _dp)) % 1000000007;
         }
 
-        return _dp[_index][_prev][_cost] = (int) ans;
+        _dp[_index][_prev][_cost] = (int) ans;
+        return _dp[_index][_prev][_cost];
     }
 
 }

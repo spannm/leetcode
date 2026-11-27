@@ -8,10 +8,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0167 extends LeetcodeProblem {
 
-    int[] twoSum(final int[] _nums, final int _target) {
+    int[] twoSum(int[] _nums, int _target) {
         int idxLower = 0;
         int idxUpper = _nums.length - 1;
-        int sum = 0;
+        int sum;
 
         while (idxLower < idxUpper) {
             sum = _nums[idxLower] + _nums[idxUpper];

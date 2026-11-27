@@ -10,6 +10,7 @@ import java.util.*;
  */
 class Problem2385 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int amountOfTime(TreeNode _root, int _start) {
         Map<Integer, List<Integer>> g = new HashMap<>();
         dfs(_root, g);

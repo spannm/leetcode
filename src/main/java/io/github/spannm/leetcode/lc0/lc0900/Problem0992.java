@@ -26,10 +26,11 @@ class Problem0992 extends LeetcodeProblem {
             if (++cnt[_nums[i]] == 1) {
                 s++;
             }
-            for (; s > _k; j++) {
+            while (s > _k) {
                 if (--cnt[_nums[j]] == 0) {
                     s--;
                 }
+                j++;
             }
             pos[i] = j;
         }

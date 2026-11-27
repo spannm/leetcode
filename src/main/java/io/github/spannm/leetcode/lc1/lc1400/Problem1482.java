@@ -33,8 +33,8 @@ class Problem1482 extends LeetcodeProblem {
         int nbBouquets = 0;
         int count = 0;
 
-        for (int i = 0; i < _bloomDays.length; i++) {
-            if (_bloomDays[i] <= _mid) {
+        for (int bloomDay : _bloomDays) {
+            if (bloomDay <= _mid) {
                 count++;
                 if (count == _nbAdjFlowers) {
                     nbBouquets++;

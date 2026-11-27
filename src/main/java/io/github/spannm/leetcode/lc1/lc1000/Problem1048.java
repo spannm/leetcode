@@ -9,6 +9,7 @@ import java.util.*;
  */
 class Problem1048 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int longestStrChain(String[] _words) {
         // Sort the array in increasing order of word length
         List<String> words = Arrays.stream(_words).sorted(Comparator.comparingInt(String::length)).distinct().toList();

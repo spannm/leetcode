@@ -13,7 +13,7 @@ import java.util.Map;
 class Problem0747 extends LeetcodeProblem {
 
     int dominantIndex(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         Map<Integer, Integer> map = new HashMap<>(len);
         for (int i = 0; i < len; i++) {
             map.put(_nums[i], i);

@@ -12,16 +12,16 @@ import java.util.Queue;
 class Problem1091 extends LeetcodeProblem {
 
     int shortestPathBinaryMatrix(int[][] _grid) {
-        final int rowCount = _grid.length;
-        final int colCount = _grid[0].length;
+        int rowCount = _grid.length;
+        int colCount = _grid[0].length;
 
         if (_grid[0][0] == 1 || _grid[rowCount - 1][colCount - 1] == 1) {
             return -1;
         }
 
-        final int[][] dirs = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}, {1, 1}, {-1, -1}, {-1, 1}, {1, -1}};
+        int[][] dirs = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}, {1, 1}, {-1, -1}, {-1, 1}, {1, -1}};
 
-        final Queue<int[]> q = new LinkedList<>();
+        Queue<int[]> q = new LinkedList<>();
         q.add(new int[] {0, 0});
         int pathLen = 1;
 

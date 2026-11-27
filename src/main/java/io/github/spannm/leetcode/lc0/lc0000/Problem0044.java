@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0044 extends LeetcodeProblem {
 
     boolean isMatch(String _str, String _pattern) {
-        final int slen = _str.length();
-        final int plen = _pattern.length();
+        int slen = _str.length();
+        int plen = _pattern.length();
 
         boolean[][] match = new boolean[slen + 1][plen + 1];
         match[slen][plen] = true;

@@ -13,8 +13,8 @@ class Problem0207 extends LeetcodeProblem {
     private static final byte VISITING = 1;
     private static final byte VISITED  = 2;
 
-    boolean canFinish(final int _numCourses, final int[][] _prerequisites) {
-        final List<List<Integer>> courseGraph = new ArrayList<>(_numCourses);
+    boolean canFinish(int _numCourses, int[][] _prerequisites) {
+        List<List<Integer>> courseGraph = new ArrayList<>(_numCourses);
         for (int i = 0; i < _numCourses; i++) {
             courseGraph.add(new ArrayList<>(_numCourses));
         }
@@ -34,7 +34,7 @@ class Problem0207 extends LeetcodeProblem {
         return true;
     }
 
-    static boolean detectCycle(final int _course, final List<List<Integer>> _courseList, final byte[] _visitStatus) {
+    static boolean detectCycle(int _course, List<List<Integer>> _courseList, byte[] _visitStatus) {
         if (VISITING == _visitStatus[_course]) {
             return true;
         } else if (VISITED == _visitStatus[_course]) {

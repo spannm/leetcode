@@ -15,7 +15,7 @@ class Problem1477 extends LeetcodeProblem {
         d.put(0, 0);
         int n = arr.length;
         int[] f = new int[n + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         f[0] = inf;
         int s = 0;
         int ans = inf;

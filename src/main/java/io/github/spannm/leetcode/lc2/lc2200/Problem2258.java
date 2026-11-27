@@ -37,6 +37,7 @@ class Problem2258 extends LeetcodeProblem {
         return l == nbRows * nbCols ? 1000000000 : l;
     }
 
+    @SuppressWarnings("PMD.UnusedAssignment") // spread() is also called for its side effect on fire
     boolean check(int _t) {
         for (int i = 0; i < nbRows; i++) {
             Arrays.fill(fire[i], false);

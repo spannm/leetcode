@@ -13,7 +13,7 @@ class Problem1580 extends LeetcodeProblem {
         int n = warehouse.length;
         int[] left = new int[n];
         int[] right = new int[n];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         left[0] = inf;
         right[n - 1] = inf;
         for (int i = 1; i < n; i++) {

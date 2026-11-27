@@ -10,8 +10,7 @@ public abstract class Problem0278 extends LeetcodeProblem {
     abstract boolean isBadVersionImpl(int _version);
 
     boolean isBadVersion(int _version) {
-        boolean bad = isBadVersionImpl(_version);
-        return bad;
+        return isBadVersionImpl(_version);
     }
 
     int firstBadVersion(int _nbVersions) {

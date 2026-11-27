@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0903 extends LeetcodeProblem {
 
     int numPermsDISequence(String _s) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int n = _s.length();
         int[] f = new int[n + 1];
         f[0] = 1;

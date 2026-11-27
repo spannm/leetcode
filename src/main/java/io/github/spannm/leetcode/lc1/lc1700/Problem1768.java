@@ -13,16 +13,16 @@ class Problem1768 extends LeetcodeProblem {
         } else if (_word2 == null) {
             return _word1;
         }
-        final int len1 = _word1.length();
-        final int len2 = _word2.length();
+        int len1 = _word1.length();
+        int len2 = _word2.length();
         if (len1 == 0) {
             return _word2;
         } else if (len2 == 0) {
             return _word1;
         }
 
-        final int minLen = Math.min(len1, len2);
-        final StringBuilder sb = new StringBuilder(len1 + len2);
+        int minLen = Math.min(len1, len2);
+        StringBuilder sb = new StringBuilder(len1 + len2);
         int i = 0;
         for (; i < minLen; i++) {
             sb.append(_word1.charAt(i))

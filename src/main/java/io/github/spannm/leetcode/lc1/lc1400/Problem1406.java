@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1406 extends LeetcodeProblem {
 
-    static String stoneGameIII(final int[] _stoneValues) {
+    static String stoneGameIII(int[] _stoneValues) {
         int len = _stoneValues.length;
         Integer[] dp = new Integer[len + 1];
 
@@ -20,7 +20,7 @@ class Problem1406 extends LeetcodeProblem {
         return "Tie";
     }
 
-    static int dfs(final int _sta, final Integer[] _dp, final int[] _stoneValues, final int _len) {
+    static int dfs(int _sta, Integer[] _dp, int[] _stoneValues, int _len) {
         if (_sta == _len) {
             return 0;
         } else if (_dp[_sta] != null) {

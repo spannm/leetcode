@@ -21,10 +21,8 @@ class Problem2284 extends LeetcodeProblem {
             if (map.get(sender) > max) {
                 max = map.get(sender);
                 result = sender;
-            } else if (map.get(sender) == max) {
-                if (result.compareTo(sender) < 0) {
-                    result = sender;
-                }
+            } else if (map.get(sender) == max && result.compareTo(sender) < 0) {
+                result = sender;
             }
         }
         return result;

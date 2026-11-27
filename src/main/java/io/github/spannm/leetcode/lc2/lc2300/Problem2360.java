@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2360 extends LeetcodeProblem {
 
     int longestCycle(int[] _edges) {
-        final int nbEdges = _edges.length;
-        final int[] nodeVisitedAtTime = new int[nbEdges];
+        int nbEdges = _edges.length;
+        int[] nodeVisitedAtTime = new int[nbEdges];
 
         int longestCycleLen = -1;
         int timeStep = 1;
@@ -18,7 +18,7 @@ class Problem2360 extends LeetcodeProblem {
             if (nodeVisitedAtTime[currNode] > 0) {
                 continue;
             }
-            final int startTime = timeStep;
+            int startTime = timeStep;
             int u = currNode;
             while (u != -1 && nodeVisitedAtTime[u] == 0) {
                 nodeVisitedAtTime[u] = timeStep++;

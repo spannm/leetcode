@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc0.lc0800;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableSet;
 
 /**
  * 850. Rectangle Area II.
@@ -15,7 +16,7 @@ class Problem0850 extends LeetcodeProblem {
         int n = _rectangles.length;
         int[][] segs = new int[n << 1][4];
         int i = 0;
-        TreeSet<Integer> ts = new TreeSet<>();
+        NavigableSet<Integer> ts = new TreeSet<>();
         for (int[] rect : _rectangles) {
             int x1 = rect[0];
             int y1 = rect[1];
@@ -59,7 +60,7 @@ class Problem0850 extends LeetcodeProblem {
         private int length;
     }
 
-    static class SegmentTree {
+    static final class SegmentTree {
         private final Node[] tr;
         private final int[]  nums;
 

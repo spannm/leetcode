@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1513 extends LeetcodeProblem {
 
     int numSub(String s) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int ans = 0;
         int cnt = 0;
         for (int i = 0; i < s.length(); i++) {

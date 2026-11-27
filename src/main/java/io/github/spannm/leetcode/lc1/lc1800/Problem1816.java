@@ -8,10 +8,9 @@ class Problem1816 extends LeetcodeProblem {
         String[] words = _s.split(" ");
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < _k; i++) {
-            sb.append(words[i]);
-            sb.append(" ");
+            sb.append(words[i]).append(' ');
         }
-        return sb.substring(0, sb.toString().length() - 1);
+        return sb.substring(0, sb.length() - 1);
     }
 
 }

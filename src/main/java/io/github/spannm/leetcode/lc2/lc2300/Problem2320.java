@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem2320 extends LeetcodeProblem {
 
     int countHousePlacements(int n) {
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         int[] f = new int[n];
         int[] g = new int[n];
         f[0] = 1;

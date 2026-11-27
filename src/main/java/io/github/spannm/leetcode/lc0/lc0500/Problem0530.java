@@ -33,7 +33,7 @@ class Problem0530 extends LeetcodeProblem {
         return inorderTraversal(_root, Integer.MAX_VALUE);
     }
 
-    int inorderTraversal(final TreeNode _node, int _minDiff) {
+    int inorderTraversal(TreeNode _node, int _minDiff) {
         if (_node == null) {
             return _minDiff;
         } else if (_node.left != null) {

@@ -17,7 +17,7 @@ class Problem2129 extends LeetcodeProblem {
                 sb.append(Character.toUpperCase(tmp.charAt(0))).append(tmp.substring(1));
             }
             if (i < words.length - 1) {
-                sb.append(" ");
+                sb.append(' ');
             }
         }
         return sb.toString();

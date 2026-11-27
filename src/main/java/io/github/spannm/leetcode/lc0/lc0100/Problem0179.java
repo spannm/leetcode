@@ -18,7 +18,7 @@ class Problem0179 extends LeetcodeProblem {
             return "";
         }
 
-        final String[] strs = new String[len];
+        String[] strs = new String[len];
         for (int i = 0; i < len; i++) {
             strs[i] = Integer.toString(_nums[i]);
         }

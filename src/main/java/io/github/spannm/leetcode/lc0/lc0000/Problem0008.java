@@ -8,7 +8,7 @@ class Problem0008 extends LeetcodeProblem {
         if (_s == null || _s.isEmpty()) {
             return 0;
         }
-        final StringBuilder sb = new StringBuilder(_s);
+        StringBuilder sb = new StringBuilder(_s);
         while (sb.charAt(0) == ' ') {
             sb.deleteCharAt(0);
             if (sb.isEmpty()) {
@@ -30,7 +30,7 @@ class Problem0008 extends LeetcodeProblem {
                     break;
                 }
             }
-            final String digits = sb.toString();
+            String digits = sb.toString();
             if (digits.isEmpty()) {
                 return 0;
             }

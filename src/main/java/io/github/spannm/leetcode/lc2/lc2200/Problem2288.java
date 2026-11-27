@@ -12,7 +12,7 @@ class Problem2288 extends LeetcodeProblem {
                 try {
                     long num = Long.parseLong(word.substring(1));
                     double newNum = Math.round(num * (1 - _discount * 1.0 / 100) * 100.00) / 100.00;
-                    sb.append("$")
+                    sb.append('$')
                         .append(String.format("%.2f", newNum));
                 } catch (Exception _ex) {
                     sb.append(word);
@@ -20,7 +20,7 @@ class Problem2288 extends LeetcodeProblem {
             } else {
                 sb.append(word);
             }
-            sb.append(" ");
+            sb.append(' ');
         }
         return sb.substring(0, sb.length() - 1);
     }

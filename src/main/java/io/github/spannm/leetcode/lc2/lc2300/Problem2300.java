@@ -13,10 +13,10 @@ import java.util.stream.IntStream;
  */
 class Problem2300 extends LeetcodeProblem {
 
-    int[] successfulPairs(final int[] _spells, final int[] _potions, final long _success) {
-        final int spellCount = _spells.length;
-        final int potionCount = _potions.length;
-        final int[] results = new int[spellCount];
+    int[] successfulPairs(int[] _spells, int[] _potions, long _success) {
+        int spellCount = _spells.length;
+        int potionCount = _potions.length;
+        int[] results = new int[spellCount];
 
         Map<Integer, Integer> cache = new LinkedHashMap<>();
 

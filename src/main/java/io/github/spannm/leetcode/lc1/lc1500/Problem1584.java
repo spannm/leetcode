@@ -9,8 +9,9 @@ import java.util.Arrays;
  */
 class Problem1584 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int minCostConnectPoints(int[][] _points) {
-        final int nbPoints = _points.length;
+        int nbPoints = _points.length;
         int[] dist = new int[nbPoints];
         int minDist;
         int res = 0;
@@ -21,7 +22,8 @@ class Problem1584 extends LeetcodeProblem {
         int curr = 0;
         int nextPnt = 0;
         while (cntr-- > 1) { // since there are n-1 edges in MST
-            minDist = dist[curr] = Integer.MAX_VALUE;
+            minDist = Integer.MAX_VALUE;
+            dist[curr] = Integer.MAX_VALUE;
             for (int i = 0; i < nbPoints; i++) { // for each curr node, updating all other min distances
                 if (dist[i] != Integer.MAX_VALUE) { // marking visited nodes
                     dist[i] = Math.min(dist[i],

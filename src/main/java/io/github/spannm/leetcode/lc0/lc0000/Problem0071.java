@@ -18,11 +18,11 @@ class Problem0071 extends LeetcodeProblem {
         Deque<String> q = new ArrayDeque<>();
         // iterate over string and add path to q
         for (String s : _path.split(SLASH)) {
-            if (s.isEmpty() || s.equals(DOT)) {
+            if (s.isEmpty() || DOT.equals(s)) {
                 continue;
             }
 
-            if (s.equals(DOTDOT)) {
+            if (DOTDOT.equals(s)) {
                 if (!q.isEmpty()) {
                     q.removeLast();
                 }

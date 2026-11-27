@@ -5,6 +5,7 @@ import io.github.spannm.leetcode.dep.TreeNode;
 
 import java.util.Comparator;
 import java.util.PriorityQueue;
+import java.util.Queue;
 
 /**
  * 2792. Count Nodes That Are Great Enough.
@@ -20,7 +21,7 @@ class Problem2792 extends LeetcodeProblem {
         return ans;
     }
 
-    private PriorityQueue<Integer> dfs(TreeNode root) {
+    private Queue<Integer> dfs(TreeNode root) {
         if (root == null) {
             return new PriorityQueue<>(Comparator.reverseOrder());
         }

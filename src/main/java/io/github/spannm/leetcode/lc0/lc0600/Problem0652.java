@@ -25,7 +25,7 @@ class Problem0652 extends LeetcodeProblem {
         }
 
         // '-' for encoding null left and right children
-        final String key = _root.val + "-" + countDups(_root.left, _count, _dups) + "-" + countDups(_root.right, _count, _dups);
+        String key = _root.val + "-" + countDups(_root.left, _count, _dups) + "-" + countDups(_root.right, _count, _dups);
         _count.merge(key, 1, Integer::sum);
         // used to add the encoding to the count map. If the encoding already exists in the map, its count is
         // incremented by 1 using Integer::sum function. If it does not exist, a new entry is added with a count of 1
@@ -51,7 +51,7 @@ class Problem0652 extends LeetcodeProblem {
      * @param _map Map to collect into
      * @param _root the root of the tree
      */
-    static void collectSubTreesByValString(final Map<String, List<TreeNode>> _map, TreeNode _root) {
+    static void collectSubTreesByValString(Map<String, List<TreeNode>> _map, TreeNode _root) {
         if (_root == null) {
             return;
         }

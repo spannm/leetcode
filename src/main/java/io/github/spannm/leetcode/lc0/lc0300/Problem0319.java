@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0319 extends LeetcodeProblem {
 
-    int bulbSwitch(final int _nbBulbs) {
+    int bulbSwitch(int _nbBulbs) {
         return (int) Math.sqrt(_nbBulbs);
     }
 

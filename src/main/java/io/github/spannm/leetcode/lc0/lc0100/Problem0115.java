@@ -7,9 +7,10 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0115 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int numDistinct(String _s, String _t) {
-        final int slen = _s.length();
-        final int tlen = _t.length();
+        int slen = _s.length();
+        int tlen = _t.length();
 
         int[][] dp = new int[slen + 1][tlen + 1];
 

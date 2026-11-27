@@ -9,7 +9,7 @@ class Problem1131 extends LeetcodeProblem {
 
     int maxAbsValExpr(int[] _arr1, int[] _arr2) {
         int[] dirs = {1, -1, -1, 1, 1};
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         int ans = -inf;
         int n = _arr1.length;
         for (int k = 0; k < 4; k++) {

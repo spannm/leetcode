@@ -13,7 +13,7 @@ class Problem0269 extends LeetcodeProblem {
 
         Map<Character, Set<Character>> map = new HashMap<>();
         Map<Character, Integer> degree = new HashMap<>();
-        String result = "";
+        StringBuilder result = new StringBuilder();
         for (String s : _words) {
             for (char c : s.toCharArray()) {
                 degree.put(c, 0);
@@ -48,7 +48,7 @@ class Problem0269 extends LeetcodeProblem {
         }
         while (!queue.isEmpty()) {
             char curr = queue.poll();
-            result += curr;
+            result.append(curr);
             if (map.containsKey(curr)) {
                 for (char c : map.get(curr)) {
                     degree.put(c, degree.get(c) - 1);
@@ -58,10 +58,7 @@ class Problem0269 extends LeetcodeProblem {
                 }
             }
         }
-        if (result.length() != degree.size()) {
-            result = "";
-        }
-        return result;
+        return result.length() == degree.size() ? result.toString() : "";
     }
 
 }

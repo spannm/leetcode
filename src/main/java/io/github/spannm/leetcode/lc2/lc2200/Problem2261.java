@@ -15,13 +15,13 @@ class Problem2261 extends LeetcodeProblem {
         Set<String> s = new HashSet<>();
         for (int i = 0; i < n; i++) {
             int cnt = 0;
-            String t = "";
+            StringBuilder t = new StringBuilder();
             for (int j = i; j < n; j++) {
                 if (nums[j] % p == 0 && ++cnt > k) {
                     break;
                 }
-                t += nums[j] + ",";
-                s.add(t);
+                t.append(nums[j]).append(',');
+                s.add(t.toString());
             }
         }
         return s.size();

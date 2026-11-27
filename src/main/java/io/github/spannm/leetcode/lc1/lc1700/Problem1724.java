@@ -8,7 +8,8 @@ import java.util.Comparator;
 class Problem1724 extends LeetcodeProblem {
 
     static class PersistentUnionFind {
-        private final int   inf = 1 << 30;
+        private static final int INF = 1 << 30;
+
         private final int[] rank;
         private final int[] parent;
         private final int[] version;
@@ -19,7 +20,7 @@ class Problem1724 extends LeetcodeProblem {
             version = new int[_n];
             for (int i = 0; i < _n; i++) {
                 parent[i] = i;
-                version[i] = inf;
+                version[i] = INF;
             }
         }
 
@@ -28,8 +29,8 @@ class Problem1724 extends LeetcodeProblem {
         }
 
         boolean union(int _a, int _b, int _t) {
-            int pa = find(_a, inf);
-            int pb = find(_b, inf);
+            int pa = find(_a, INF);
+            int pb = find(_b, INF);
             if (pa == pb) {
                 return false;
             }

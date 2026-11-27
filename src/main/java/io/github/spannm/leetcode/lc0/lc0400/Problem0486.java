@@ -7,12 +7,12 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0486 extends LeetcodeProblem {
 
-    boolean predictTheWinner(final int[] _nums) {
-        final int len = _nums.length;
+    boolean predictTheWinner(int[] _nums) {
+        int len = _nums.length;
         return predict(_nums, 0, len - 1, len) >= 0;
     }
 
-    static int predict(final int[] _nums, int _l, int _r, int _len) {
+    static int predict(int[] _nums, int _l, int _r, int _len) {
         if (_l == _r) {
             return _nums[_l];
         }

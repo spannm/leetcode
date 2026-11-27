@@ -11,8 +11,9 @@ class Problem1024 extends LeetcodeProblem {
         int count = 0;
         int covered = 0;
         for (int i = 0, start = 0; start < _time; count++, start = covered) {
-            for (; i < _clips.length && _clips[i][0] <= start; i++) {
+            while (i < _clips.length && _clips[i][0] <= start) {
                 covered = Math.max(covered, _clips[i][1]);
+                i++;
             }
             if (start == covered) {
                 return -1;

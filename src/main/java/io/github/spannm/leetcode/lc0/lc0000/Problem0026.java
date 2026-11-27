@@ -9,7 +9,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0026 extends LeetcodeProblem {
 
     int removeDuplicates(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int i = 0;
         for (int j = 1; j < len; j++) {
             if (_nums[i] != _nums[j]) {

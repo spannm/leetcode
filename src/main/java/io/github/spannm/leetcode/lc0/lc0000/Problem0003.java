@@ -9,7 +9,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0003 extends LeetcodeProblem {
 
     int lengthOfLongestSubstring(String _s) {
-        final int strLen = _s == null ? 0 : _s.length();
+        int strLen = _s == null ? 0 : _s.length();
         if (strLen <= 1) {
             if (strLen == 0) {
                 return 0;
@@ -17,9 +17,9 @@ class Problem0003 extends LeetcodeProblem {
             return 1;
         }
 
-        final char[] arr = _s.toCharArray();
+        char[] arr = _s.toCharArray();
         // array of character counts (large enough for ascii table)
-        final int[] firstEncounters = new int[128];
+        int[] firstEncounters = new int[128];
         java.util.Arrays.fill(firstEncounters, -1);
 
         int subLen = 0;

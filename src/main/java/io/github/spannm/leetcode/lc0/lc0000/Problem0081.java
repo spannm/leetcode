@@ -8,7 +8,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0081 extends LeetcodeProblem {
 
     boolean search(int[] _nums, int _target) {
-        final int len = _nums.length;
+        int len = _nums.length;
         int pivot = 0;
         for (int i = 0; i < len - 1; i++) {
             if (_nums[i] > _nums[i + 1]) {

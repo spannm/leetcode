@@ -7,7 +7,7 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem1732 extends LeetcodeProblem {
 
-    int largestAltitude(final int[] _gain) {
+    int largestAltitude(int[] _gain) {
         int alt = 0;
         int max = 0;
         for (int g : _gain) {

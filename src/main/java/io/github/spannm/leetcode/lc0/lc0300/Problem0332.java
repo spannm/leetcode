@@ -9,22 +9,23 @@ import java.util.*;
  */
 class Problem0332 extends LeetcodeProblem {
 
-    List<String> findItinerary(final List<List<String>> _tickets) {
+    List<String> findItinerary(List<List<String>> _tickets) {
         Map<String, Queue<String>> flights = new HashMap<>();
         for (List<String> ticket : _tickets) {
             flights.computeIfAbsent(ticket.get(0), k -> new PriorityQueue<>())
                 .add(ticket.get(1));
         }
-        return dfs("JFK", flights, new LinkedList<>());
+        Deque<String> path = new ArrayDeque<>();
+        dfs("JFK", flights, path);
+        return new ArrayList<>(path);
     }
 
-    static List<String> dfs(String _departure, Map<String, Queue<String>> _flights, LinkedList<String> _path) {
+    static void dfs(String _departure, Map<String, Queue<String>> _flights, Deque<String> _path) {
         Queue<String> arrivals = _flights.get(_departure);
         while (arrivals != null && !arrivals.isEmpty()) {
             dfs(arrivals.poll(), _flights, _path);
         }
         _path.addFirst(_departure);
-        return _path;
     }
 
 }

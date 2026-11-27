@@ -5,7 +5,6 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1991 extends LeetcodeProblem {
 
     int findMiddleIndex(int[] _nums) {
-        int middleIndex = -1;
         long sum = 0;
         for (int num : _nums) {
             sum += num;
@@ -20,7 +19,7 @@ class Problem1991 extends LeetcodeProblem {
                 return i;
             }
         }
-        return middleIndex;
+        return -1;
     }
 
 }

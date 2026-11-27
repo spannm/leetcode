@@ -11,7 +11,7 @@ import java.util.List;
  */
 class Problem0092 extends LeetcodeProblem {
 
-    ListNode reverseBetween(final ListNode _head, int _left, int _right) {
+    ListNode reverseBetween(ListNode _head, int _left, int _right) {
         List<Integer> vals = new ArrayList<>();
 
         ListNode node = _head;

@@ -9,15 +9,15 @@ import java.util.Arrays;
  */
 class Problem0956 extends LeetcodeProblem {
 
-    final int tallestBillboard(final int[] _rods) {
-        final int sum = Arrays.stream(_rods).sum();
+    final int tallestBillboard(int[] _rods) {
+        int sum = Arrays.stream(_rods).sum();
 
-        final int[] dp = new int[sum + 1];
+        int[] dp = new int[sum + 1];
         Arrays.fill(dp, -1);
         dp[0] = 0;
 
         for (int rod : _rods) {
-            final int[] prev = dp.clone();
+            int[] prev = dp.clone();
 
             for (int diff = 0; diff <= sum - rod; diff++) {
                 if (prev[diff] >= 0) {

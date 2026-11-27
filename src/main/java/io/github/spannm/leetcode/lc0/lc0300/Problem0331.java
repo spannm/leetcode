@@ -23,7 +23,7 @@ class Problem0331 extends LeetcodeProblem {
             }
             stack.addLast(element);
         }
-        return stack.size() == 1 && stack.peekLast().equals("#");
+        return stack.size() == 1 && "#".equals(stack.peekLast());
     }
 
 }

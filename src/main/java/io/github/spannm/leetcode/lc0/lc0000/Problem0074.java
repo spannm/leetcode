@@ -8,8 +8,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem0074 extends LeetcodeProblem {
 
     boolean searchMatrix(int[][] _matrix, int _target) {
-        final int rowCount = _matrix.length;
-        final int colCount = _matrix[rowCount - 1].length;
+        int rowCount = _matrix.length;
+        int colCount = _matrix[rowCount - 1].length;
 
         int loRowIdx = 0;
         int hiRowIdx = rowCount - 1;

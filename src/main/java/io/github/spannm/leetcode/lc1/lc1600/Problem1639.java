@@ -10,11 +10,11 @@ class Problem1639 extends LeetcodeProblem {
 
     int numWays(String[] _words, String _target) {
 
-        final int mod = 1000000007;
-        final int len = _target.length();
-        final int max = _words[0].length();
+        int mod = 1000000007;
+        int len = _target.length();
+        int max = _words[0].length();
 
-        final int[][] charFreq = new int[max][26];
+        int[][] charFreq = new int[max][26];
 
         for (String word : _words) {
             for (int i = 0; i < max; i++) {
@@ -22,7 +22,7 @@ class Problem1639 extends LeetcodeProblem {
             }
         }
 
-        final long[][] dp = new long[len + 1][max + 1];
+        long[][] dp = new long[len + 1][max + 1];
         // filling first row of array with 1
         dp[0] = java.util.stream.LongStream.range(0, max + 1).map(e -> 1).toArray();
 

@@ -7,8 +7,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0852 extends LeetcodeProblem {
 
-    static int peakIndexInMountainArray(final int[] _arr) {
-        final int len = _arr.length;
+    static int peakIndexInMountainArray(int[] _arr) {
+        int len = _arr.length;
         int l = 0;
         int r = len - 1;
         int m;

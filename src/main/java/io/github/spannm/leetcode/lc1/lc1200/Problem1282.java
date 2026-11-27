@@ -13,8 +13,8 @@ import java.util.Map;
  */
 class Problem1282 extends LeetcodeProblem {
 
-    List<List<Integer>> groupThePeople(final int[] _groupSizes) {
-        final int nbGroups = _groupSizes.length;
+    List<List<Integer>> groupThePeople(int[] _groupSizes) {
+        int nbGroups = _groupSizes.length;
         Map<Integer, List<Integer>> map = new HashMap<>(nbGroups);
         for (int i = 0; i < nbGroups; i++) {
             List<Integer> list = map.getOrDefault(_groupSizes[i], new ArrayList<>());

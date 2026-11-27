@@ -27,7 +27,7 @@ class Problem0151 extends LeetcodeProblem {
         StringBuilder sb = new StringBuilder();
         while (!stack.isEmpty()) {
             sb.append(stack.pollLast())
-                .append(" ");
+                .append(' ');
         }
         return sb.substring(0, sb.length() - 1);
     }

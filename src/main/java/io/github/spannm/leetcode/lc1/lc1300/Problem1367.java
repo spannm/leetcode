@@ -14,10 +14,8 @@ class Problem1367 extends LeetcodeProblem {
         List<Integer> list = getList(_head);
         findAllPaths(_root, new ArrayList<>());
         for (List<Integer> path : paths) {
-            if (path.size() >= list.size()) {
-                if (find(list, path)) {
-                    return true;
-                }
+            if (path.size() >= list.size() && find(list, path)) {
+                return true;
             }
         }
         return false;

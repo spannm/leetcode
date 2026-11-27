@@ -13,8 +13,8 @@ class Problem0087 extends LeetcodeProblem {
     private final Map<String, Boolean> cache = new HashMap<>();
 
     boolean isScramble(String _str1, String _str2) {
-        final int len1 = _str1.length();
-        final int len2 = _str2.length();
+        int len1 = _str1.length();
+        int len2 = _str2.length();
 
         if (len1 != len2) {
             return false;
@@ -24,7 +24,7 @@ class Problem0087 extends LeetcodeProblem {
             return false;
         }
 
-        final String key = _str1 + " " + _str2;
+        String key = _str1 + " " + _str2;
 
         if (cache.containsKey(key)) {
             return cache.get(key);

@@ -3,13 +3,14 @@ package io.github.spannm.leetcode.lc1.lc1100;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableSet;
 
 class Problem1172 extends LeetcodeProblem {
 
     static class DinnerPlates {
         private final int                  capacity;
         private final List<Deque<Integer>> stacks  = new ArrayList<>();
-        private final TreeSet<Integer>     notFull = new TreeSet<>();
+        private final NavigableSet<Integer>     notFull = new TreeSet<>();
 
         DinnerPlates(int _capacity) {
             capacity = _capacity;

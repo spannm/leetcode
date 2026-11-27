@@ -31,7 +31,7 @@ class Problem2213 extends LeetcodeProblem {
         private char rc;
     }
 
-    static class SegmentTree {
+    static final class SegmentTree {
         private final String s;
         private final Node[] tr;
 

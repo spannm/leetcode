@@ -9,7 +9,8 @@ import java.util.*;
  */
 class Problem1615 extends LeetcodeProblem {
 
-    int maximalNetworkRank(final int _cityCount, int[][] _roads) {
+    @SuppressWarnings("PMD.UnusedAssignment")
+    int maximalNetworkRank(int _cityCount, int[][] _roads) {
 
         // number of road connected to city
         int[] cityRoadCount = new int[_cityCount];

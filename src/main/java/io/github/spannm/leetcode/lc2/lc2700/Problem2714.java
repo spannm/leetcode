@@ -23,7 +23,7 @@ class Problem2714 extends LeetcodeProblem {
         Queue<int[]> pq = new PriorityQueue<>(Comparator.comparingInt(a -> a[0]));
         pq.offer(new int[] {0, s, 0});
         int[][] dist = new int[n][k + 1];
-        final int inf = 1 << 30;
+        int inf = 1 << 30;
         for (int[] e : dist) {
             Arrays.fill(e, inf);
         }

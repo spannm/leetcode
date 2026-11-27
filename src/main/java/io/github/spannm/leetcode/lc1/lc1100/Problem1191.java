@@ -19,7 +19,7 @@ class Problem1191 extends LeetcodeProblem {
             mxSub = Math.max(mxSub, s - miPre);
         }
         long ans = mxSub;
-        final int mod = (int) 1e9 + 7;
+        int mod = (int) 1e9 + 7;
         if (_k == 1) {
             return (int) (ans % mod);
         }

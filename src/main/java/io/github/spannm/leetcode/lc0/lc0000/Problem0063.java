@@ -7,13 +7,14 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0063 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int uniquePathsWithObstacles(int[][] _grid) {
         if (_grid[0][0] == 1) {
             return 0;
         }
 
-        final int rows = _grid.length;
-        final int cols = _grid[0].length;
+        int rows = _grid.length;
+        int cols = _grid[0].length;
 
         int[][] dp = new int[rows][cols];
         for (int c = 0; c < cols && _grid[0][c] == 0; c++) {

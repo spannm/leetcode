@@ -7,9 +7,9 @@ import io.github.spannm.leetcode.LeetcodeProblem;
  */
 class Problem0038 extends LeetcodeProblem {
 
-    String countAndSay(final int _n) {
-        final StringBuilder curr = new StringBuilder("1");
-        final StringBuilder prev = new StringBuilder();
+    String countAndSay(int _n) {
+        StringBuilder curr = new StringBuilder("1");
+        StringBuilder prev = new StringBuilder();
         int count;
         char say;
         for (int i = 1; i < _n; i++) {

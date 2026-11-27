@@ -3,6 +3,7 @@ package io.github.spannm.leetcode.lc0.lc0900;
 import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.*;
+import java.util.NavigableMap;
 
 /**
  * 939. Minimum Area Rectangle.
@@ -10,7 +11,7 @@ import java.util.*;
 class Problem0939 extends LeetcodeProblem {
 
     int minAreaRect(int[][] _points) {
-        TreeMap<Integer, List<Integer>> d = new TreeMap<>();
+        NavigableMap<Integer, List<Integer>> d = new TreeMap<>();
         for (var p : _points) {
             int x = p[0];
             int y = p[1];

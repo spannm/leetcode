@@ -7,8 +7,9 @@ import java.util.Map;
 
 class Problem1814 extends LeetcodeProblem {
 
+    @SuppressWarnings("PMD.UnusedAssignment")
     int countNicePairs(int[] _nums) {
-        final int len = _nums.length;
+        int len = _nums.length;
         long[] reverses = new long[len];
         for (int i = 0; i < len; i++) {
             long reverse = 0;

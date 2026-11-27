@@ -47,11 +47,9 @@ class Problem2123 extends LeetcodeProblem {
 
     private int find(int i) {
         for (int j : g.get(i)) {
-            if (vis.add(j)) {
-                if (match[j] == -1 || find(match[j]) == 1) {
-                    match[j] = i;
-                    return 1;
-                }
+            if (vis.add(j) && (match[j] == -1 || find(match[j]) == 1)) {
+                match[j] = i;
+                return 1;
             }
         }
         return 0;

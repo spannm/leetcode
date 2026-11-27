@@ -4,12 +4,13 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.NavigableMap;
 import java.util.TreeMap;
 
 class Problem2155 extends LeetcodeProblem {
 
     List<Integer> maxScoreIndices(int[] _nums) {
-        TreeMap<Integer, List<Integer>> tmap = new TreeMap<>();
+        NavigableMap<Integer, List<Integer>> tmap = new TreeMap<>();
         int ones = 0;
         for (int num : _nums) {
             ones += num;

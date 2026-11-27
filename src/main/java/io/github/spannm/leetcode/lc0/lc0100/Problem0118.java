@@ -10,7 +10,7 @@ import java.util.List;
  */
 class Problem0118 extends LeetcodeProblem {
 
-    List<List<Integer>> generate(final int _numRows) {
+    List<List<Integer>> generate(int _numRows) {
         List<List<Integer>> rslt = new ArrayList<>(_numRows);
         for (int rowIdx = 0; rowIdx < _numRows; rowIdx++) {
             int nbCells = 1 + rowIdx;

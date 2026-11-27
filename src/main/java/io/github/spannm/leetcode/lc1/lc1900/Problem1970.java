@@ -13,8 +13,8 @@ import io.github.spannm.leetcode.LeetcodeProblem;
 class Problem1970 extends LeetcodeProblem {
 
     int latestDayToCross(int _rows, int _cols, int[][] _cells) {
-        final int[][] grid = new int[_rows][_cols];
-        final int days = _cells.length;
+        int[][] grid = new int[_rows][_cols];
+        int days = _cells.length;
         for (int day = 0; day < days; day++) {
             grid[_cells[day][0] - 1][_cells[day][1] - 1] = day + 1;
         }
